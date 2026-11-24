@@ -19,8 +19,8 @@
   position: absolute;
   width: 20cqw;     
   height: auto;
-  top: 46%;      
-  left: 58%;        
+  top: 54%;      
+  left: 54%;        
   z-index: 5;       
   filter: drop-shadow(0.15cqw 0.15cqw 0px rgba(0, 0, 0, 0.3));
 }
@@ -107,10 +107,10 @@
   margin-top: 1em;
 }
 .page-home .speech-bubble {
-  top: 39%;
+  top: 45%;
   left: 16%;
-  width: 39.5%;
-  font-size: 1.6cqw;
+  width: 33%;
+  font-size: 1.8cqw;
 }
 .page-home .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
@@ -223,7 +223,7 @@
   transform: scale(1.08);
 } 
 .page-home .button-learning {
-  top: 60.5%;        
+  top: 69.5%;        
   left: 31.5%;  
   width: 9cqw;
   height: 9cqw;  
@@ -234,7 +234,7 @@
 }
 .page-home .try-me {
   position: absolute;
-  top: 70.2%;
+  top: 79%;
   left: 32.5%;
   color: white;
   font-size: 1.8cqw;

@@ -151,6 +151,8 @@ nav a.active       { background-color: var(--color-slate-a30); }
   position: relative;
   z-index: 10;
 }
+
+.page-learning .portfolio    { margin-top: -17cqw; }
 .page-knowledge .portfolio    { margin-top: -10cqw; }
 .page-design .portfolio       { margin-top: -14cqw; }
 .page-awards .portfolio       { margin-top: -8cqw; }
@@ -162,6 +164,8 @@ nav a.active       { background-color: var(--color-slate-a30); }
   font-size: 2.5rem;
   text-align: center;
 }
+
+
 .portfolio h2 {
   font-family: var(--font-ui);
   font-weight: 100;

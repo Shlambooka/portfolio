@@ -64,7 +64,7 @@
   position: relative;
   top: 0.05em;
 }
-.w-title     { font-size: 2.75cqw; color: var(--color-turquoise); }
+.w-title     { font-size: 2.25cqw; color: var(--color-turquoise); }
 
 /*#endregion WELCOME HEADLINE */
 
@@ -76,7 +76,7 @@
   .w-hi                         { font-size: 6cqw; }
   .w-name                       { font-size: 6cqw; }
   .welcome-headline .w-nicole   { font-size: 17cqw; }
-  .w-title                      { font-size: 5cqw; }
+  .w-title                      { font-size: 4cqw; }
 
   .page-home .try-me {
     font-size: 4cqw;

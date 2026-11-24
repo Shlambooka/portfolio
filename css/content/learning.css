@@ -1,0 +1,150 @@
+.page-learning .portfolio h1 {
+  color: var(--color-orange-light);
+}
+
+.page-learning .portfolio h2 {
+  color: white;
+}
+
+.page-learning .portfolio h3 {
+  color: white;
+}
+
+.page-learning .portfolio p {
+    margin: auto;
+}
+
+
+
+/* =========================================
+   PILLARS — Single Block Interlocking Arrows
+   ========================================= */
+
+.pillars {
+  padding: 0 0 6cqw 0; 
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pillars h1, .pillars h2 { text-align: center; }
+.pillars h2 { margin-bottom: 3rem; max-width: 600px; margin-inline: auto; }
+
+/* --- Master Container --- */
+.pillars-grid {
+  display: flex;
+  flex-direction: row;
+  border-radius: 2rem;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  background-color: var(--color-yellow-hint); /* Fallback */
+}
+
+/* --- Card Base --- */
+.pillar {
+  position: relative;
+  flex: 1; /* Forces all three to be exact equal width */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--pillar-bg);
+  padding: 3.5rem 2.5rem; 
+}
+
+/* --- Typography --- */
+.portfolio .pillar-number {
+  position: relative;
+  z-index: 1;
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  line-height: 0.9;
+  color: var(--color-orange);
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.portfolio .pillars .pillar-title {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  color: var(--color-orange);
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+  text-align: left;
+}
+
+.pillar-description {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* =========================================
+   DESKTOP SHAPES & OVERLAPS
+   ========================================= */
+
+/* 1. First Block: Sticks out to the right */
+.pillar--research {
+  clip-path: polygon(0 0, calc(100% - 2.5rem) 0, 100% 50%, calc(100% - 2.5rem) 100%, 0 100%);
+  border-radius: 2rem 0 0 2rem;
+  padding-right: 4rem; 
+}
+
+/* 2. Second Block: Indent on left, sticks out on right */
+.pillar--visual {
+  clip-path: polygon(0 0, calc(100% - 2.5rem) 0, 100% 50%, calc(100% - 2.5rem) 100%, 0 100%, 2.5rem 50%);
+  margin-left: -2.5rem; 
+  padding-left: 4rem;   
+  padding-right: 4rem;  
+  border-radius: 0;
+  z-index: 2; 
+}
+
+/* 3. Third Block: Indent on left, flat right */
+.pillar--mobilization {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 2.5rem 50%);
+  margin-left: -2.5rem; 
+  padding-left: 4rem;
+  border-radius: 0 2rem 2rem 0;
+  z-index: 3; 
+}
+
+/* =========================================
+   PILLAR THEMES
+   ========================================= */
+.pillar--research { --pillar-bg: var(--color-yellow-hint); }
+.pillar--visual { --pillar-bg: var(--color-yellow); }
+.pillar--mobilization { --pillar-bg: var(--color-yellow-dark); }
+
+/* =========================================
+   MOBILE (Resets to clean vertical stack)
+   ========================================= */
+@media (max-width: 850px) {
+  .pillars {
+    padding: 3rem 1.5rem 4rem;
+  }
+
+  .pillars-grid {
+    flex-direction: column;
+  }
+
+  /* Strip away the desktop overlaps and shapes */
+  .pillar {
+    clip-path: none !important;
+    margin-left: 0 !important;
+    padding: 2.5rem 1.5rem !important;
+    border-radius: 0;
+  }
+
+  /* Re-apply rounded corners to the top and bottom of the stack */
+  .pillar--research { border-radius: 2rem 2rem 0 0; }
+  .pillar--mobilization { border-radius: 0 0 2rem 2rem; }
+
+  .pillar-title { font-size: 1.4rem; }
+  .pillar-number { font-size: 2.4rem; }
+}
