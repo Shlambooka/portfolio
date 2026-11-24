@@ -98,7 +98,7 @@
 }
 .speech-bubble p {
   margin: 0;
-  font-family: var(--font-ui);
+  font-family: var(--font-speech);
   color: var(--color-slate);
   text-align: left;
   line-height: 1.5;

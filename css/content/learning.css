@@ -3,7 +3,7 @@
 }
 
 .page-learning .portfolio h2 {
-  color: white;
+  color: var(--color-yellow-hint);
 }
 
 .page-learning .portfolio h3 {
