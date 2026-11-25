@@ -164,16 +164,16 @@
   height: 10cqw;       
 }
 .page-access .speech-bubble {
-  top: 50%;
-  left: 18%;
-  width: 40%;
+  top: 55%;
+  left: 28%;
+  width: 30%;
   font-size: 2cqw;
 }
 .page-access .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
-  top: 8.5cqw;   
+  top: 3.5cqw;   
   transform: scaleX(-1) translateX(-50%) rotate(270deg); 
-  left: 70%;              
+  left: 60%;              
   width: 5cqw;       
   height: 10cqw;    
 }

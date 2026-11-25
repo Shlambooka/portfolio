@@ -1,0 +1,140 @@
+/* =========================================
+   ACCESSIBILITY PAGE — ZIG-ZAG BLOCKS
+   ========================================= */
+
+.accessible-block {
+  margin: 6rem 0;
+  border-radius: var(--radius-bubble);
+  background-color: var(--color-turquoise-light); 
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.accessible-content {
+  display: flex;
+  align-items: stretch;
+  min-height: 320px;
+
+}
+
+/* Image column */
+.accessible-image {
+  flex: 0 0 40%; /* image takes 40% of the width */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.accessible-image img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+
+/* Text column */
+.accessible-text {
+  flex: 1;
+  padding: 2.5rem 2.5rem 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--color-pale-blue);
+}
+
+.accessible-text h3 {
+  font-family: var(--font-ui);
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  color: var(--color-navy); 
+  line-height: 1.2;
+}
+
+.accessible-text p {
+  font-family: var(--font-ui);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-slate);
+  margin: 0;
+}
+
+/* ---- Zig-Zag Layout ---- */
+
+/* Image on the left (default) */
+.accessible-block.image-left .accessible-content {
+  flex-direction: row;
+}
+
+/* Image on the right */
+.accessible-block.image-right .accessible-content {
+  flex-direction: row-reverse;
+}
+
+/* Adjust padding for the text when the image is on the right */
+.accessible-block.image-right .accessible-text {
+  padding: 2.5rem 2rem 2.5rem 2.5rem;
+}
+
+/* ---- Optional: subtle divider between blocks ---- */
+.accessible-block + .accessible-block {
+  margin-top: 1.5rem;
+}
+
+/* ---- Responsive: stack on small screens ---- */
+@media (max-width: 850px) {
+  .accessible-content {
+    flex-direction: column !important; /* override row and row-reverse */
+    min-height: auto;
+  }
+
+  .accessible-image {
+    flex: 1 1 auto;
+    width: 100%;
+    padding: 1.5rem;
+    background-color: transparent;
+  }
+
+  .accessible-image img {
+    max-width: 280px;
+  }
+
+  .accessible-text {
+    padding: 0 1.5rem 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .accessible-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .accessible-block.image-right .accessible-text {
+    padding: 0 1.5rem 2rem 1.5rem;
+  }
+
+  .accessible-block {
+    margin-bottom: 3rem;
+  }
+}
+
+/* ---- Optional: subtle entrance animation ---- */
+@media (prefers-reduced-motion: no-preference) {
+  .accessible-block {
+    animation: fadeUp 0.6s ease both;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

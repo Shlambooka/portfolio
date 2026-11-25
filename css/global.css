@@ -190,6 +190,14 @@ nav a.active       { background-color: var(--color-slate-a30); }
   font-size: 1.1rem;
   line-height: 1.6;
 }
+
+
+.page-learning .portfolio h1 {  color: var(--color-orange-light);  }
+.page-learning .portfolio h2 {  color: var(--color-yellow-hint);   }
+.page-learning .portfolio h3 {  color: white;  }
+.page-learning .portfolio p {   margin: auto;  }
+
+
 /*#endregion PORTFOLIO SHELL */
 
 /*#region SHOW MORE/LESS BUTTONS */
@@ -229,7 +237,8 @@ details[open] .closed-text { display: none; }
 details[open] .open-text   { display: inline-block; }
 /*#endregion SHOW MORE/LESS BUTTONS */
 
-/*#region FOOTER */
+
+
 footer {
   position: relative;
   padding: 2rem 1rem 6rem;
@@ -276,4 +285,3 @@ footer p {
   .page-design .portfolio       { margin-top: -5cqw; }
   .page-awards .portfolio       { margin-top: -50cqw; }
 }
-/*#endregion MEDIA QUERIES */
