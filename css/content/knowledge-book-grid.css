@@ -154,6 +154,9 @@ padding-top: 2.25rem;
   transform: scale(1.03);
 }
 
+.book-grid .mobile-duplicate {
+  display: none;
+}
 
 /* =========================================
    6. MOBILE LAYOUT
@@ -176,16 +179,9 @@ padding-top: 2.25rem;
     max-width: 400px; 
     margin: 0 auto;
   }
-  
-  /* Hide the 3rd and 4th books in the first grid */
-  .book-stream > .book-grid > img:nth-child(n+3) {
-    display: none;
-  }
-  
-  /* Show them when the details tag is opened */
-  .book-stream details[open] ~ .book-grid > img:nth-child(n+3) {
-    display: block;
-  }
+    
+  .book-stream > .book-grid > img:nth-child(n+3) { display: none; }
+  .book-stream details .book-grid > img:nth-child(n+1) { display: block; }
 
   .book-stream details .book-grid {
     padding-top: 1rem; 
