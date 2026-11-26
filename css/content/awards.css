@@ -1,29 +1,30 @@
+/* =========================================
+   1. PAGE-SPECIFIC COLOR OVERRIDES
+   ========================================= */
+.page-awards .portfolio h2 { color: var(--color-yellow); }
+.page-awards .portfolio h3 { color: white; }
+.page-awards .portfolio p  { color: white; margin: auto; }
 
-.page-awards .portfolio h2 {
-  color: var(--color-star-yellow);
+.portfolio a { color: var(--color-yellow); }
+.portfolio a:hover,
+.portfolio a:focus-visible { color: var(--color-orange); }
+
+/* Award Meta Data */
+.award-meta {
+  text-align: center;
+  margin-bottom: 3rem;
 }
 
-.page-awards .portfolio h3 {
-  color: white;
-}
-
-.page-awards .portfolio p {
-    color: white;
-    margin: auto;
+.award-meta p {
+  font-family: var(--font-ui);
+  margin: 0.25rem 0;
+  font-size: 1.1rem;
 }
 
 
-a {
-  color: var(--color-star-yellow);
-}
-
-a:hover,
-a:focus-visible {
-  color: var(--color-yellow);
-}
-
-
-
+/* =========================================
+   2. STATIC FLYERS
+   ========================================= */
 .flyer-hero {
   margin-top: 4rem;     
   margin-bottom: 4rem;  
@@ -38,13 +39,16 @@ a:focus-visible {
   border-radius: 8px;   
   box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15); 
 }
+
 .flyer-static:focus {
-  outline: 4px solid var(--color-pink, #fb497e);
+  outline: 4px solid var(--color-pink);
   outline-offset: 4px;
-  border-radius: 8px;
 }
 
-/* The dark background */
+
+/* =========================================
+   3. LOUPE VIEWER (Desktop)
+   ========================================= */
 .flyer-viewer {
   position: fixed;
   inset: 0;
@@ -57,11 +61,8 @@ a:focus-visible {
   padding: 2rem;
 }
 
-.flyer-viewer[hidden] {
-  display: none;
-}
+.flyer-viewer[hidden] { display: none; }
 
-/* The close button */
 .loupe-close {
   position: absolute;
   top: 1rem;
@@ -74,7 +75,6 @@ a:focus-visible {
   z-index: 10;
 }
 
-/* The Square Display on Top */
 .loupe-display {
   width: 60vw;         
   height: 60vw;        
@@ -83,15 +83,11 @@ a:focus-visible {
   border: 4px solid white; 
   border-radius: 12px;
   background-repeat: no-repeat;
-  
-  /* THIS IS THE MAGIC FIX */
   background-size: 800% auto; 
-  
   box-shadow: inset 0 0 20px rgba(0,0,0,0.5), 0 10px 30px rgba(0,0,0,0.6);
   margin-bottom: 1rem;
 }
 
-/* The Bottom Flyer Container */
 .loupe-trigger-container {
   width: 60vw;         
   max-width: 800px;    
@@ -102,10 +98,9 @@ a:focus-visible {
   border-radius: 8px;
   cursor: crosshair;
 }
-.loupe-trigger-container::-webkit-scrollbar {
-  display: none; /* Chrome/Safari */
-}
-/* The Flyer Image */
+
+.loupe-trigger-container::-webkit-scrollbar { display: none; }
+
 .loupe-image {
   height: 100%;  
   width: auto;   
@@ -113,48 +108,51 @@ a:focus-visible {
   display: block;
 }
 
-/* Hide the hint by default on desktop */
-.mobile-flyer-hint {
-  display: none;
+.desktop-flyer-hint {
+  color: white; 
+  font-family: var(--font-ui); 
+  margin-bottom: 1rem; 
+  font-size: 1.1rem; 
+  text-align: center;
 }
 
+.mobile-flyer-hint { display: none; }
 
-/* Mobile Fallback: Hide the loupe, just let them pinch-zoom the flyer */
+
+/* =========================================
+   4. MOBILE LAYOUT
+   ========================================= */
 @media (max-width: 850px) {
   .mobile-flyer-hint {
     display: block;
     color: white;
-    font-family: var(--font-ui, 'Open Sans', sans-serif);
+    font-family: var(--font-ui);
     text-align: center;
     font-size: 1rem;
-    margin-top: 3rem; /* Push it down so it doesn't hit the close button */
+    margin-top: 3rem; 
     margin-bottom: 1rem;
     opacity: 0.8;
   }
   
-  /* Hide the loupe display on mobile */
-  .loupe-display {
+  .desktop-flyer-hint,
+  .loupe-display { 
     display: none; 
   }
 
-  /* Force the container to scroll horizontally */
   .loupe-trigger-container {
     width: 100%;
-    height: auto;      /* Let it size to the image height */
-    overflow-x: auto;  /* Allow left/right scrolling */
-    overflow-y: hidden;
+    height: 60vh; 
+    overflow: auto; 
     border: none; 
     margin-top: 0;
   }
 
-  /* Make the image physically larger than the phone screen */
   .loupe-image {
-    height: 50vh;      /* Make it take up half the screen height */
-    width: auto;       /* Let the width stretch out to 3000px+ */
+    height: 50vh; 
+    width: auto;       
     max-width: none;
   }
 
-  /* Keep the close button fixed */
   .loupe-close {
     position: fixed;
     top: 1rem;
@@ -168,23 +166,9 @@ a:focus-visible {
     justify-content: center;
   }
 
-  /* Ensure the dark overlay doesn't scroll, only the container does */
   .flyer-viewer {
     display: flex;     
     padding: 0;   
     justify-content: center;
-  }
-
-  /* Hide the "move your mouse" text */
-  .desktop-flyer-hint {
-    display: none;
-  }
-  
-  .loupe-display {
-    display: none;
-  }
-  .loupe-trigger-container {
-    height: 60vh;
-    overflow: auto; /* Allow scrolling both ways on mobile */
   }
 }

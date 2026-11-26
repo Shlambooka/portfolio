@@ -1,15 +1,11 @@
 /* =========================================
-   1. GLOBAL RESETS & BASE STYLES
+   1. BOOK STREAM CONTAINER
    ========================================= */
-summary {
-  color: inherit;
-}
-
 .book-stream {
   margin-bottom: 3rem;
   text-align: center;
   border-radius: var(--radius-bubble);
-  background-color: var(--theme-bg); /* Driven by the theme */
+  background-color: var(--theme-bg);
 }
 
 .book-stream h3 {
@@ -18,7 +14,7 @@ summary {
   margin-top: 0;
   margin-bottom: 2rem;
   padding-top: 3rem;
-  color: var(--theme-heading); /* Driven by the theme */
+  color: var(--theme-heading);
 }
 
 .book-stream .tagline {
@@ -30,9 +26,8 @@ summary {
   margin: -1rem auto 2rem auto;
 }
 
-
 /* =========================================
-   2. THE TOGGLE BUTTON (Base Layout)
+   2. THE TOGGLE BUTTON
    ========================================= */
 .book-toggle {
   margin: 2rem 0 0 0;
@@ -47,86 +42,29 @@ summary {
   -webkit-tap-highlight-color: transparent;
   background-color: var(--theme-btn-bg);
   color: var(--theme-toggle-text);
+  cursor: pointer;
+  list-style: none;
 }
 
+.book-toggle::-webkit-details-marker { display: none; }
 
-/* =========================================
-   3. THE THEMES
-   ========================================= */
-.theme-learn {
-  --theme-bg: var(--color-cyan-hint);         
-  --theme-btn-bg: var(--color-turquoise-light); 
-  --theme-btn-hover: var(--color-turquoise-a95);      
-  --theme-heading: var(--color-turquoise);    
-  --theme-toggle-text: var(--color-navy); 
-  --theme-toggle-hover-text: var(--color-navy); /* Fixed: Turquoise-dark doesn't exist */
-}
-
-.theme-access {
-  --theme-bg: var(--color-yellow-hint);        
-  --theme-btn-bg: var(--color-yellow);    
-  --theme-btn-hover: var(--color-yellow-dark);  
-  --theme-heading: var(--color-orange); 
-  --theme-toggle-text: var(--color-orange-dark); 
-  --theme-toggle-hover-text: var(--color-orange);
-}
-
-.theme-systems {
-  --theme-bg: var(--color-green-hint);          
-  --theme-btn-bg: var(--color-green-light);      
-  --theme-btn-hover: var(--color-green);  
-  --theme-heading: var(--color-green);    
-  --theme-toggle-text: var(--color-green-dark); 
-  --theme-toggle-hover-text: var(--color-green-dark); 
-}
-
-
-/* =========================================
-   4. CHAPTER HEADINGS & THEME OVERRIDES
-   ========================================= */
-[class*="theme-"] h2 {
-  font-family: var(--font-display);
-  font-size: 2.2rem; 
-  color: #ffffff;
-  background-color: var(--theme-heading); 
-  padding: 1rem 2.5rem; 
-  /* border-radius: 50px;  */
-  border-radius: 15px; 
-  display: table; 
-  margin: 6rem auto 2rem auto; 
-  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1); /* A hard shadow gives it a physical "sticker" feel */
-  position: relative;
-  text-align: center;
-  z-index: 10; 
-  margin: 10rem auto 0 auto;
-}
-
-[class*="theme-"] h2 + .book-stream {
-margin-top: -2.25rem; 
-padding-top: 2.25rem; 
-}
-
-/* Target the summary specifically to beat global.css */
 [class*="theme-"] summary.book-toggle .closed-text,
 [class*="theme-"] summary.book-toggle .open-text {
   color: var(--theme-toggle-text);
 }
 
-/* Hover states (Desktop only) */
 @media (hover: hover) {
   [class*="theme-"] summary.book-toggle:hover {
     background-color: var(--theme-btn-hover); 
   }
-
   [class*="theme-"] summary.book-toggle:hover .closed-text,
   [class*="theme-"] summary.book-toggle:hover .open-text {
     color: var(--theme-toggle-hover-text); 
   }
 }
 
-
 /* =========================================
-   5. THE BOOK GRID (Desktop)
+   3. THE BOOK GRID (Desktop)
    ========================================= */
 .book-grid {
   display: grid;
@@ -154,12 +92,10 @@ padding-top: 2.25rem;
   transform: scale(1.03);
 }
 
-.book-grid .mobile-duplicate {
-  display: none;
-}
+.book-grid .mobile-duplicate { display: none; }
 
 /* =========================================
-   6. MOBILE LAYOUT
+   4. MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
   .book-stream {
@@ -180,23 +116,55 @@ padding-top: 2.25rem;
     margin: 0 auto;
   }
     
+  /* Hide the 3rd and 4th books on mobile */
   .book-stream > .book-grid > img:nth-child(n+3) { display: none; }
+  
+  /* Show all books when expanded */
   .book-stream details .book-grid > img:nth-child(n+1) { display: block; }
 
   .book-stream details .book-grid {
     padding-top: 1rem; 
     padding-bottom: 2rem;
   }
+}
+
+/* =========================================
+   5. CHAPTER HEADINGS (The Pills)
+   ========================================= */
+[class*="theme-"] h2 {
+  font-family: var(--font-display);
+  font-size: 2.2rem; 
+  color: #ffffff;
+  background-color: var(--theme-heading); 
+  padding: 1rem 2.5rem; 
+  border-radius: 15px; /* This creates the pill/sticker shape */
+  display: table; 
+  margin: 10rem auto 0 auto; 
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1); /* The physical sticker shadow */
+  position: relative;
+  text-align: center;
+  z-index: 10; 
+}
+
+/* Pulls the book stream up under the heading */
+[class*="theme-"] h2 + .book-stream {
+  margin-top: -2.25rem; 
+  padding-top: 2.25rem; 
+}
+
+/* Mobile adjustments for the pills */
+@media (max-width: 850px) {
   [class*="theme-"] h2 {
-    font-size: 1.6rem; /* Make the text smaller */
+    font-size: 1.6rem; 
     padding: 0.8rem 1.5rem; 
     margin: 8rem auto 0 auto;
     text-align: center;
     position: relative;
     z-index: 10;
   }
+
   [class*="theme-"] h2 + .book-stream {
-  margin-top: -2.25rem; 
-  padding-top: 2.25rem; 
+    margin-top: -2.25rem; 
+    padding-top: 2.25rem; 
   }
 }

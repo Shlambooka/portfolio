@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nicole Nascimento</title>
+  <title>Nicole Nascimento | Awards</title>
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/narrative.css">
-  <link rel="stylesheet" href="css/content/lightbox.css">
   <link rel="stylesheet" href="css/content/awards.css">
+  <link rel="stylesheet" href="css/content/gallery.css">
+  <link rel="stylesheet" href="css/content/lightbox.css">
+
   <script src="js/nav.js" defer></script>
   <script src="js/lightbox.js" defer></script>
   <script src="js/flyer.js" defer></script>
@@ -17,6 +19,7 @@
 </head>
 <body class="page-awards">
   <a href="#main-content" class="skip-link">Skip to main content</a>
+  
   <header>
     <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-haspopup="true">
         <span></span>
@@ -39,7 +42,7 @@
   <div class="page-column page-column-awards">
     <main id="main-content">
     
-      <section class="scene" aria-label="Welcome scene">
+      <section class="scene" aria-label="Awards scene">
        <picture>
           <source 
             media="(max-width: 850px)" 
@@ -56,9 +59,10 @@
             width="1600" 
             height="1600">
         </picture>
-        <img src="images//characters/character-awards-nicole-05.svg" alt="" class="scene-character character-nicole">
-        <img src="images//characters/character-awards-rocket-06.svg" alt="" class="scene-character character-rocket">
-        <img src="images//characters/character-awards-planet-04.svg" alt="" class="scene-character character-planet">
+        <img src="images/characters/character-awards-nicole-05.svg" alt="" class="scene-character character-nicole">
+        <img src="images/characters/character-awards-rocket-06.svg" alt="" class="scene-character character-rocket">
+        <img src="images/characters/character-awards-planet-04.svg" alt="" class="scene-character character-planet">
+        
         <div class="speech-bubble">
           <p>
             <span class="bubble-quote">“</span> Still not convinced?
@@ -67,6 +71,7 @@
             Take a look at this award winning consumer brochure! <span class="bubble-quote">”</span>
           </p>
         </div>
+        
         <a href="accessibility.html" class="scene-button button-access" aria-label="Go to Access">
           <span class="arrow">➜</span>
         </a>
@@ -77,54 +82,52 @@
 
       <section class="portfolio">
         <h1>Taking the Natural Path with your Pet</h1>
-        <p><strong>PB2: </strong>Brochure - Business-to-Consumer</p>
-        <p><strong>Company: </strong> LifeLearn Inc.</p>
-        <p><strong>Client: </strong>Ceva Animal Health</p>
+        
+        <div class="award-meta">
+          <p><strong>PB2:</strong> Brochure - Business-to-Consumer</p>
+          <p><strong>Company:</strong> LifeLearn Inc.</p>
+          <p><strong>Client:</strong> Ceva Animal Health</p>
+        </div>
+
         <div class="design-grid">
-          
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-01-thumb.jpg" 
                 data-full="images/awards-gallery/awards-01-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-01-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Front">
           </button>
-
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-02-thumb.jpg" 
                 data-full="images/awards-gallery/awards-02-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-02-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Acute Care">
           </button>
-
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-03-thumb.jpg" 
                 data-full="images/awards-gallery/awards-03-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-03-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Amino B-Plex">
           </button>
-
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-04-thumb.jpg" 
                 data-full="images/awards-gallery/awards-04-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-04-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Liquid Immuno">
           </button>
-
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-05-thumb.jpg" 
                 data-full="images/awards-gallery/awards-05-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-05-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Bio-Calm">
           </button>
-
           <button class="design-thumb">
             <img src="images/awards-gallery/awards-06-thumb.jpg" 
                 data-full="images/awards-gallery/awards-06-desktop.jpg" 
                 data-full-mobile="images/awards-gallery/awards-06-thumb.jpg" 
                 alt="Ceva Consumer Brochure - Summary">
           </button>
-
         </div>
+
         <div class="flyer-hero">        
           <img src="images/awards-gallery/flyer-unfolded-front-desktop.jpg" 
             alt="The full unfolded natural path flyer - Front" 
@@ -169,33 +172,21 @@
     </footer>
   </div> <!-- Closes .page-column -->
 
-
-
-
   <!-- The Flyer Loupe Viewer -->
-
   <div id="flyer-viewer" class="flyer-viewer" hidden>
     <button class="loupe-close" aria-label="Close">&times;</button>
     <p class="mobile-flyer-hint">Swipe left to right to view the flyer</p>
     
-    <!-- The Top Square (The Zoom Window) -->
     <div id="loupe-display" class="loupe-display"></div>
     
-    <!-- The Bottom Flyer (The Trigger) -->
-    <p class="desktop-flyer-hint" style="color: white; font-family: 'Open Sans', sans-serif; margin-bottom: 1rem; font-size: 1.1rem; text-align: center;">
-        Move your mouse over the flyer to magnify
-      </p>
+    <p class="desktop-flyer-hint">Move your mouse over the flyer to magnify</p>
 
     <div class="loupe-trigger-container">
-      <img id="loupe-image" src="images/awards-gallery/flyer-unfolded-front-desktop.jpg" 
-          alt="Flyer" 
-          class="loupe-image">
+      <img id="loupe-image" src="images/awards-gallery/flyer-unfolded-front-desktop.jpg" alt="Flyer" class="loupe-image">
     </div>
   </div>
 
-
-
-
+  <!-- The Lightbox -->
   <div id="lightbox" class="lightbox" hidden>
     <button class="lightbox-close" aria-label="Close">&times;</button>
     <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>

@@ -131,3 +131,115 @@
   .pillar-title { font-size: 1.4rem; }
   .pillar-number { font-size: 2.4rem; }
 }
+
+
+/* =========================================
+   CASE STUDY CARDS (Tall Columns)
+   ========================================= */
+.case-studies {
+  margin-top: 8rem;
+  text-align: center;
+}
+
+.case-studies h2 {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--color-yellow); /* Matching the learning page theme */
+  margin-bottom: 3rem;
+}
+
+.case-study-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* The Card */
+.case-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-yellow-hint);
+  border-radius: 2rem;
+  overflow: hidden;
+  text-decoration: none; /* Removes the default link underline */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on the whole card */
+.case-card:hover,
+.case-card:focus-visible {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* The "Hint of the design" Image */
+.case-image-wrapper {
+  width: 100%;
+  height: 400px; /* Increased from 250px to make the columns taller */
+  overflow: hidden;
+  background-color: var(--color-slate-a20); 
+}
+
+.case-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.case-card:hover .case-image-wrapper img {
+  transform: scale(1.05); /* Gentle zoom on hover */
+}
+
+/* The Text Content */
+.case-content {
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.case-content h3 {
+  font-family: var(--font-display);
+  color: var(--color-navy);
+  font-size: 1.6rem; /* Slightly larger to match the taller card */
+  margin: 0 0 1rem 0;
+}
+
+.case-content p {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0 0 2rem 0;
+  flex-grow: 1; /* This ensures the link gets pushed to the very bottom */
+}
+
+.read-more {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  color: var(--color-pink);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: auto; /* Ensures the link sticks to the bottom of the text block */
+}
+
+/* =========================================
+   MOBILE
+   ========================================= */
+@media (max-width: 850px) {
+  .case-study-grid {
+    grid-template-columns: 1fr; 
+    gap: 2rem;
+    padding: 0 1.5rem;
+  }
+  
+  .case-image-wrapper {
+    height: 250px; /* Shorter on mobile so the user isn't scrolling forever */
+  }
+}
