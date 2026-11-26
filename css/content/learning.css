@@ -243,3 +243,105 @@
     height: 250px; /* Shorter on mobile so the user isn't scrolling forever */
   }
 }
+
+
+
+/* =========================================
+   CASE STUDY SUB-PAGE LAYOUT (White Card)
+   ========================================= */
+.case-study-page {
+  padding: 6rem 1.5rem; 
+  display: flex;
+  justify-content: center;
+  /* Ensure the page background stays blue */
+  background-color: transparent; 
+}
+
+/* The White Container */
+.case-study-container {
+  background-color: white;
+  max-width: 800px; 
+  width: 100%;
+  border-radius: 2rem; 
+  padding: 4rem 5rem;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 10;
+}
+
+/* The "Back" Button */
+.back-link {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-slate);
+  text-decoration: none;
+  margin-bottom: 3rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  color: var(--color-orange);
+  transform: translateX(-5px); 
+}
+
+/* Header Area (Forcing it to behave) */
+.case-header {
+  margin-bottom: 4rem;
+  border-bottom: 2px solid var(--color-slate-a20); 
+  padding-bottom: 2rem;
+  background-color: transparent !important;
+}
+
+/* Force the H1 inside the container */
+.case-study-container h1 {
+  font-family: var(--font-display) !important;
+  font-size: 3.5rem !important;
+  color: var(--color-navy) !important; 
+  margin: 0 0 1rem 0 !important;
+  line-height: 1.1 !important;
+  text-align: left !important; 
+  background-color: transparent !important;
+}
+
+/* Force the Subtitle */
+.case-study-container .case-subtitle {
+  font-family: var(--font-ui) !important;
+  font-size: 1.25rem !important;
+  color: var(--color-slate) !important;
+  font-weight: 300 !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+  background-color: transparent !important;
+}
+
+/* Body Content */
+.case-study-container .case-body h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-orange);
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.case-study-container .case-body p {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--color-ink);
+  margin-bottom: 1.5rem;
+}
+
+.case-study-container .case-body img {
+  width: 100%;
+  border-radius: 1rem;
+  margin: 2rem 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#deep-dives {
+  scroll-margin-top: 100px; /* Pushes the scroll target down slightly so the nav bar doesn't cover it */
+}

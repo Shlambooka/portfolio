@@ -17,7 +17,6 @@
 
 /* Stack credential + title as blocks, left-aligned to each other */
 .welcome-headline .w-title {
-  display: block;
   text-align: left;
 }
 
@@ -54,6 +53,22 @@
   font-weight: 200;
 }
 
+.w-inline-title {
+  display: block; 
+  text-align: left;
+  margin-top: 0.5em; 
+}
+
+.w-i-am {
+  font-family: var(--font-ui); 
+  font-weight: 200;            
+  font-size: 2.65cqw;          
+  color: var(--color-turquoise);
+  font-style: normal;          
+  margin-right: 0.25em;        
+}
+
+
 /* Sizes / colours */
 .w-hi      { font-size: 3cqw;    color: var(--color-turquoise); }
 .w-name    { font-size: 2.75cqw; color: var(--color-turquoise); }
@@ -64,7 +79,13 @@
   position: relative;
   top: 0.05em;
 }
-.w-title     { font-size: 2.25cqw; color: var(--color-turquoise); }
+.w-title { 
+  display: inline;             
+  font-family: var(--font-display); 
+  font-size: 2.65cqw; 
+  color: var(--color-turquoise); 
+  vertical-align: baseline;    
+}
 
 /*#endregion WELCOME HEADLINE */
 
@@ -76,7 +97,10 @@
   .w-hi                         { font-size: 6cqw; }
   .w-name                       { font-size: 6cqw; }
   .welcome-headline .w-nicole   { font-size: 17cqw; }
-  .w-title                      { font-size: 4cqw; }
+  .w-i-am                       { font-size: 5cqw; }
+  .w-title                      { font-size: 5cqw; }
+
+
 
   .page-home .try-me {
     font-size: 4cqw;
