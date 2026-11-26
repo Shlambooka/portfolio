@@ -446,3 +446,36 @@ details[open] .open-text   { display: inline-block; }
   .copyright { margin-top: 2.5rem; }
 }
 /*#endregion FOOTER */
+
+/*#region MOBILE NAV */
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block;
+    width: 100%;
+    padding: 15px; /* Gives a nice clickable area */
+  }
+
+  nav ul {
+    display: none; /* Hides the links by default on mobile */
+  }
+
+  /* When JS adds the 'open' class, show the links */
+  nav.open ul {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-turquoise-a95);
+    padding: 10px 0;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  nav.open a {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adds a nice divider between links */
+  }
+}
+/*#endregion MOBILE NAV */
