@@ -121,13 +121,13 @@
   width: 5cqw;       
   height: 10cqw;      
 }
-.page-learning .speech-bubble {
+.page-research .speech-bubble {
   top: 60%;
   left: 27.5%;
   width: 50%;
   font-size: 2cqw;
 }
-.page-learning .speech-bubble::after {
+.page-research .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
   top: 40%;                    
   transform: translateY(-50%); 
@@ -222,13 +222,13 @@
   background-color: var(--color-pink-dark); 
   transform: scale(1.08);
 } 
-.page-home .button-learning {
+.page-home .button-research {
   top: 69.5%;        
   left: 31.5%;  
   width: 9cqw;
   height: 9cqw;  
 }
-.page-home .button-learning .arrow {
+.page-home .button-research .arrow {
   font-size: 5cqw; 
   transform: rotate(90deg) translateY(0.2cqw) translateX(-0.15cqw);
 }
@@ -240,25 +240,25 @@
   font-size: 1.8cqw;
   pointer-events: none;
 }
-.page-learning .button-home {
+.page-research .button-home {
   top: 21%;
   left: 22%;
 }
-.page-learning .button-home .arrow {
+.page-research .button-home .arrow {
   transform: rotate(-100deg) translateY(0.2cqw) translateX(0.15cqw); 
 }
-.page-learning .button-knowledge {
+.page-research .button-knowledge {
   top: 27%;
   left: 73%;
 }
-.page-learning .button-knowledge .arrow {
+.page-research .button-knowledge .arrow {
   transform: translateY(0.2cqw); 
 }
-.page-knowledge .button-learning {
+.page-knowledge .button-research {
   top: 48%;
   left: 13%;
 }
-.page-knowledge .button-learning .arrow {
+.page-knowledge .button-research .arrow {
   transform: rotate(-180deg) translateY(0.2cqw); 
 }
 .page-knowledge .button-design {
@@ -446,13 +446,13 @@
     width: 8cqw;             
     height: 16cqw;           
   }
-  .page-learning .speech-bubble {
+  .page-research .speech-bubble {
     font-size: 3.5cqw;
     top: 56%;
     left: 30%;
     width: 56%
   }
-  .page-learning .speech-bubble::after {
+  .page-research .speech-bubble::after {
     top: 30%;                    
     left: -3cqw;              
     width: 10cqw;       
@@ -516,24 +516,24 @@
   .arrow {
     font-size: 6.5cqw;
   }
-  .page-home .button-learning {
+  .page-home .button-research {
     top: 70.5%;       
     left: 30.5%; 
     width: 18cqw;   
     height: 18cqw; 
   }
-  .page-home .button-learning .arrow {
+  .page-home .button-research .arrow {
     font-size: 9cqw;
   }
-  .page-learning .button-home {
+  .page-research .button-home {
     top: 15%;       
     left: 14%;  
   }
-  .page-learning .button-knowledge {
+  .page-research .button-knowledge {
     top: 22%;       
     left: 67%;
   }
-  .page-knowledge .button-learning {
+  .page-knowledge .button-research {
     top: 31%;       
     left: 10%;
   }

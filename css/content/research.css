@@ -137,16 +137,15 @@
    CASE STUDY CARDS (Tall Columns)
    ========================================= */
 .case-studies {
-  margin-top: 8rem;
+  margin-top: 4rem;
   text-align: center;
 }
 
-.case-studies h2 {
-  font-family: var(--font-display);
-  font-size: 2.2rem;
-  color: var(--color-yellow); /* Matching the learning page theme */
+.case-studies h2{
   margin-bottom: 3rem;
+  text-align: center;
 }
+
 
 .case-study-grid {
   display: grid;
