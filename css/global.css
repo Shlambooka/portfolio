@@ -186,7 +186,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
 }
 
 .page-research .portfolio    { margin-top: -17cqw; }
-.page-knowledge .portfolio    { margin-top: -10cqw; }
+.page-library .portfolio    { margin-top: -6cqw; }
 .page-design .portfolio       { margin-top: -14cqw; }
 .page-awards .portfolio       { margin-top: -8cqw; }
 .page-column-design .portfolio { position: relative; z-index: 30; }
@@ -205,6 +205,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
   color: var(--color-slate);
   font-size: 1.5rem;
   text-align: center;
+  padding: 0 5rem;
 }
 
 .portfolio h3 {
@@ -227,7 +228,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
 
 .page-research .portfolio h1 {  color: var(--color-orange-light);  }
 .page-research .portfolio h2 {  color: var(--color-yellow-hint);   }
-.page-research .portfolio h3 {  color: var(--color-navy);  }
+.page-research .portfolio h3 {  color: var(--color-orange);  }
 .page-research .portfolio p {   margin: auto;  }
 
 .page-awards .portfolio h1 {  color: var(--color-orange-light);  }

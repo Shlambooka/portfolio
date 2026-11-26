@@ -135,13 +135,13 @@
   width: 5cqw;       
   height: 10cqw;    
 }
-.page-knowledge .speech-bubble {
+.page-library .speech-bubble {
   top: 72%;
   left: 18.5%;
   width: 60%;
   font-size: 2cqw;
 }
-.page-knowledge .speech-bubble::after {
+.page-library .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
   top: -4.5cqw;   
   transform: translateX(-50%) rotate(-270deg); 
@@ -247,32 +247,32 @@
 .page-research .button-home .arrow {
   transform: rotate(-100deg) translateY(0.2cqw) translateX(0.15cqw); 
 }
-.page-research .button-knowledge {
+.page-research .button-library {
   top: 27%;
   left: 73%;
 }
-.page-research .button-knowledge .arrow {
+.page-research .button-library .arrow {
   transform: translateY(0.2cqw); 
 }
-.page-knowledge .button-research {
+.page-library .button-research {
   top: 48%;
   left: 13%;
 }
-.page-knowledge .button-research .arrow {
+.page-library .button-research .arrow {
   transform: rotate(-180deg) translateY(0.2cqw); 
 }
-.page-knowledge .button-design {
+.page-library .button-design {
   top: 38%;
   left: 87%;
 }
-.page-knowledge .button-design .arrow {
+.page-library .button-design .arrow {
   transform: rotate(0deg) translateY(0.2cqw); 
 }
-.page-design .button-knowledge {
+.page-design .button-library {
   top: 35%;
   left: 11%;
 }
-.page-design .button-knowledge .arrow {
+.page-design .button-library .arrow {
   transform: rotate(210deg) translateY(0.2cqw); 
 }
 .page-design .button-access {
@@ -459,13 +459,13 @@
     height: 16cqw;    
   }
 
-  .page-knowledge .speech-bubble {
+  .page-library .speech-bubble {
     font-size: 3.5cqw;
     top: 55.5%;
     left: 10%;
     width: 75%;
   }
-  .page-knowledge .speech-bubble::after {
+  .page-library .speech-bubble::after {
     top: -6cqw;                             
     width: 10cqw;       
     height: 16cqw;    
@@ -529,19 +529,19 @@
     top: 15%;       
     left: 14%;  
   }
-  .page-research .button-knowledge {
+  .page-research .button-library {
     top: 22%;       
     left: 67%;
   }
-  .page-knowledge .button-research {
+  .page-library .button-research {
     top: 31%;       
     left: 10%;
   }
-  .page-knowledge .button-design {
+  .page-library .button-design {
     top: 26%;       
     left: 80%;
   }
-  .page-design .button-knowledge {
+  .page-design .button-library {
     top: 33%;       
     left: 21%;
   }

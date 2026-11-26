@@ -9,7 +9,7 @@
 }
 
 .pillars h1, .pillars h2 { text-align: center; }
-.pillars h2 { margin-bottom: 3rem; max-width: 600px; margin-inline: auto; }
+.pillars h2 { margin-bottom: 3rem; }
 
 /* --- Master Container --- */
 .pillars-grid {
@@ -47,13 +47,16 @@
 .portfolio .pillars .pillar-title {
   position: relative;
   z-index: 1;
-  font-family: var(--font-display);
-  color: var(--color-orange);
-  font-size: 1.6rem;
+  display: block;
+  font-family: var(--font-ui); 
+  font-weight: 700; 
+  text-transform: uppercase; 
+  letter-spacing: 1px;
+  color: var(--color-navy); 
+  font-size: 1rem; 
   line-height: 1.2;
-  margin: 0 0 1rem 0;
+  margin: 0 0 0.5rem 0; /* Decreased from 1.5rem to 0.5rem to pull the text up */
   text-align: left;
-  padding-right: 1cqw;
 }
 
 .pillar-description {
@@ -128,10 +131,33 @@
   .pillar--research { border-radius: 2rem 2rem 0 0; }
   .pillar--mobilization { border-radius: 0 0 2rem 2rem; }
 
-  .pillar-title { font-size: 1.4rem; }
+  /* FIXED: Target the action word to be smaller on mobile */
+  .portfolio .pillar-action { font-size: 1.5rem; } 
+  .pillar-title { font-size: 0.85rem; } /* Make the subtitle smaller */
   .pillar-number { font-size: 2.4rem; }
 }
 
+
+/* =========================================
+   PILLAR ACTION WORD (Investigate/Explain/Apply)
+   ========================================= */
+.portfolio .pillar-action {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display); /* Bevan */
+  color: var(--color-orange);
+  font-size: 2.5rem; /* Made it bigger */
+  line-height: 1.2;
+  margin: 0 0 1.25rem 0; /* Less space at the bottom */
+  text-align: left;
+}
+
+/* Mobile adjustment for the action word */
+@media (max-width: 850px) {
+  .portfolio .pillar-action {
+    font-size: 1.1rem;
+  }
+}
 
 /* =========================================
    CASE STUDY CARDS (Tall Columns)
