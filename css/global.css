@@ -450,14 +450,126 @@ details[open] .open-text   { display: inline-block; }
   color: var(--color-orange); /* Turns orange when hovered */
 }
 
+
+/* Container for the whole interaction */
+.frog-contact-details {
+  display: flex;
+  flex-direction: column-reverse; /* Puts the text ABOVE the frog visually */
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* The Frog Button (Summary) */
+.frog-toggle-btn {
+  list-style: none; /* Removes the default triangle arrow */
+  cursor: pointer;
+  display: block;
+  margin-top: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+/* Hide the webkit arrow */
+.frog-toggle-btn::-webkit-details-marker {
+  display: none;
+}
+
+/* Hover effect on the frog */
+.frog-toggle-btn:hover .footer-frog,
+.frog-toggle-btn:focus-visible .footer-frog {
+  transform: scale(105%);
+}
+
+/* Remove focus outline for mouse users, keep for keyboard */
+.frog-toggle-btn:focus-visible {
+  outline: 2px dashed white;
+  outline-offset: 4px;
+  border-radius: 1rem;
+}
+
+/* The Contact Details (Hidden by default) */
+.frog-contact-text {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 0.75rem;
+  align-items: center;
+  font-family: var(--font-ui);
+
+  /* Hiding Magic remains the same */
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* The Reveal State (When <details> is open) */
+details[open] .frog-contact-text {
+  max-height: 50px; /* Enough room for the text */
+  opacity: 1;
+  transform: translateY(0);
+  margin-bottom: 0.5rem; /* Pushes the frog down slightly */
+}
+
+/* Styling the actual links */
+.contact-link {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.contact-link:hover, 
+.contact-link:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.contact-divider {
+  color: white;
+  font-size: 0.5rem;
+  opacity: 0.5;
+}
+.contact-label {
+  text-align: center;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+details[open] .frog-contact-text {
+  max-height: 80px; /* Increased from 50px to fit the label + links */
+  opacity: 1;
+  transform: translateY(0);
+  margin-bottom: 0.5rem; 
+}
+
+/* UPDATE THIS: Make sure the height is tall enough for two lines */
+details[open] .frog-contact-text {
+  max-height: 80px; /* Increased from 50px to fit the label + links */
+  opacity: 1;
+  transform: translateY(0);
+  margin-bottom: 0.5rem; 
+}
+
+/* Frog styling */
 .footer-frog {
   display: block;
-  margin: 4rem auto 1.5rem auto;  
-  width: 180px;
+  width: clamp(150px, 40vw, 220px);
   height: auto;
-  position: relative;
-  z-index: 1;                 
 }
+
+/* Prevent the page from jumping when the menu opens */
+/* (Optional: this tells the browser to scroll smoothly if the footer moves) */
+html {
+  scroll-behavior: smooth;
+}
+
 
 /* Mobile Footer */
 @media (max-width: 850px) {
