@@ -231,7 +231,7 @@
 .case-content h3 {
   font-family: var(--font-display);
   color: var(--color-navy);
-  font-size: 1.6rem; /* Slightly larger to match the taller card */
+  font-size: 1.6rem; 
   margin: 0 0 1rem 0;
 }
 
@@ -269,3 +269,22 @@
   }
 }
 
+/* =========================================
+   PILLAR ICONS
+   ========================================= */
+.pillar-icon {
+  width: 250px; 
+  height: auto;
+  margin-bottom: 0.5rem; 
+  display: block;
+  position: relative;
+  z-index: 1; 
+
+}
+
+/* Mobile adjustment */
+@media (max-width: 850px) {
+  .pillar-icon {
+    width: 100px; 
+  }
+}

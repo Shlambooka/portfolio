@@ -429,9 +429,12 @@
     padding: 3cqw 4cqw;              
     border-radius: 4cqw;             
     filter: drop-shadow(0.4cqw 0.4cqw 0px rgba(0, 0, 0, 0.3));
+
+  }
+  .speech-bubble p {
+    font-size: 4cqw;
   }
   .page-home .speech-bubble {
-    font-size: 3.5cqw;
     top: 35%;
     left: 11%;
     width: 45%
@@ -447,7 +450,6 @@
     height: 16cqw;           
   }
   .page-research .speech-bubble {
-    font-size: 3.5cqw;
     top: 56%;
     left: 30%;
     width: 56%
@@ -460,10 +462,9 @@
   }
 
   .page-library .speech-bubble {
-    font-size: 3.5cqw;
     top: 55.5%;
-    left: 10%;
-    width: 75%;
+    left: 7%;
+    width: 85%;
   }
   .page-library .speech-bubble::after {
     top: -6cqw;                             
@@ -474,27 +475,25 @@
   }
 
   .page-design .speech-bubble {
-    font-size: 3.5cqw;
-    top: 48%;
-    left: 15%;
-    width: 70%
+    top: 47%;
+    left: 10%;
+    width: 80%;
   }
   .page-design .speech-bubble::after {
-    top: 20.5cqw;                             
+    top: 24.5cqw;                             
     width: 10cqw;       
     height: 16cqw;    
     transform: rotate(270deg);
-    left: 60%;                
+    left: 58%;                
   }
 
   .page-access .speech-bubble {
-    font-size: 3.5cqw;
-    top: 39%;
+    top: 45%;
     left: 45%;
     width: 43%
   }
   .page-access .speech-bubble::after {
-    top: 15cqw;                             
+    top: 5cqw;                             
     width: 10cqw;       
     height: 16cqw;    
     transform: rotate(360deg);
@@ -502,7 +501,6 @@
   }
 
   .page-awards .speech-bubble {
-    font-size: 3.5cqw;
     top: 38%;
     left: 35%;
     width: 46%

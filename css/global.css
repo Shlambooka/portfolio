@@ -228,8 +228,6 @@ nav a.active       { background-color: var(--color-slate-a30); }
 
 .page-research .portfolio h1 {  color: var(--color-orange-light);  }
 .page-research .portfolio h2 {  color: var(--color-yellow-hint);   }
-.page-research .portfolio h3 {  color: var(--color-orange);  }
-.page-research .portfolio p {   margin: auto;  }
 
 .page-awards .portfolio h1 {  color: var(--color-orange-light);  }
 .page-awards .portfolio h2 {  color: var(--color-yellow-hint);   }
@@ -454,7 +452,7 @@ details[open] .open-text   { display: inline-block; }
 }
 /*#endregion FOOTER */
 
-/*#region MOBILE NAV */
+/*#region MOBILE */
 @media (max-width: 850px) {
   .menu-toggle {
     display: block;
@@ -484,5 +482,14 @@ details[open] .open-text   { display: inline-block; }
     padding: 15px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adds a nice divider between links */
   }
+  .page-research .portfolio    { margin-top: -60cqw; }
+  .page-library .portfolio    { margin-top: -46cqw; }
+  .page-awards .portfolio    { margin-top: -46cqw; }
+
+  .page-research .portfolio h2,
+  .page-library .portfolio h2,
+  .page-design .portfolio h2,
+  .page-access .portfolio h2,
+  .page-awards .portfolio h2 {padding: 0 0.5rem; }
 }
-/*#endregion MOBILE NAV */
+/*#endregion MOBILE */
