@@ -397,7 +397,7 @@ details[open] .open-text   { display: inline-block; }
 /* The Wrapper for spacing */
 .award-link-wrapper {
   margin-top: 2rem;
-  margin-bottom: 0;
+  margin-bottom: 4rem;
   position: relative;
   z-index: 1;
 }
