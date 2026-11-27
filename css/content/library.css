@@ -154,16 +154,16 @@
 
 /* Mobile adjustments for the pills */
 @media (max-width: 850px) {
-  [class*="theme-"] h2 {
+  .portfolio [class*="theme-"] h2 {
     font-size: 1.6rem; 
-    padding: 0.8rem 1.5rem; 
+    padding: 1.2rem 2rem; 
     margin: 8rem auto 0 auto;
     text-align: center;
     position: relative;
     z-index: 10;
   }
 
-  [class*="theme-"] h2 + .book-stream {
+  .portfolio [class*="theme-"] h2 + .book-stream {
     margin-top: -2.25rem; 
     padding-top: 2.25rem; 
   }
