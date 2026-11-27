@@ -370,47 +370,19 @@ details[open] .open-text   { display: inline-block; }
   z-index: 1;
 }
 
-
 .closing-subtext {
-  font-family: var(--font-body);
-  color: white;
-  font-size: 1.5rem;
-  line-height: 1.6;
+  font-family: var(--font-body); /* Questrial looks sleeker than Open Sans here */
+  color: var(--color-white);
+  font-size: 1.25rem; /* Slightly smaller, more refined */
+  line-height: 1.7; /* Airier line height */
   margin-top: 1.5rem;
-  max-width: 700px;
+  margin-bottom: 3rem; /* Pushes the button down a bit */
+  max-width: 680px; /* Keeps the paragraph from stretching too wide */
   margin-left: auto;
   margin-right: auto;
   position: relative;
   z-index: 1;
-}
-
-.btn-wrapper {
-  margin-top: 0;
-  position: relative;
-  z-index: 1;
-}
-
-.adventure-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background-color: white;
-  color: var(--color-orange);
-  font-family: var(--font-ui);
-  text-decoration: none;
-  padding: 1rem 2rem;
-  border-radius: 50px;
-  font-size: 1.1rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-  margin-bottom: 2rem;
-}
-
-.adventure-btn:hover,
-.adventure-btn:focus-visible {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
-  color: var(--color-orange-dark); 
+  opacity: 0.95; /* Slightly softer white */
 }
 
 .copyright {
@@ -588,6 +560,55 @@ html {
   }
 }
 /*#endregion FOOTER */
+
+/*#region BACK TO TOP BUTTON */
+.btn-wrapper {
+  display: flex;
+  justify-content: center; /* Centers the button horizontally */
+  width: 100%;
+}
+
+.adventure-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--color-white);
+  color: var(--color-orange);
+  font-family: var(--font-ui);
+  font-weight: 700; /* Made bolder to match your UI text */
+  text-decoration: none;
+  padding: 1.25rem 2.5rem; /* Slightly more vertical padding */
+  border-radius: 2rem; /* Matches your .case-card and .stat-hero */
+  font-size: 1.1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Soft, deep shadow like your cards */
+  margin-bottom: 2rem;
+  border: none;
+}
+
+
+.adventure-btn .arrow {
+  color: var(--color-orange);
+  font-size: 1rem;
+  line-height: 1;
+  position: relative;
+  display: inline-block; 
+  transform: translateY(0.1rem) rotate(-90deg); 
+}
+
+.adventure-btn:hover,
+.adventure-btn:focus-visible {
+  transform: translateY(-4px); /* Slightly larger lift on hover */
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2); /* Deepens the shadow */
+  color: var(--color-orange-dark); 
+}
+
+/* Accessibility focus ring */
+.adventure-btn:focus-visible {
+  outline: 3px solid var(--color-pale-blue);
+  outline-offset: 4px;
+}
+/*#endregion BACK TO TOP BUTTON */
 
 /*#region MOBILE */
 @media (max-width: 850px) {
