@@ -116,7 +116,7 @@ a:focus-visible { color: black; }
   flex-direction: column;
 }
 
-.page-column-home    { background-color: var(--color-green); }
+.page-column-home    { background-color: var(--color-green-light); }
 .page-column-research { background-color: var(--color-navy); }
 .page-column-awards   { background-color: var(--color-navy); }
 .page-column-resume   { background-color: white; }
@@ -329,6 +329,16 @@ details[open] .open-text   { display: inline-block; }
 
 /*#region FOOTER */
 .reading-closing {
+  text-align: center;
+  padding: 6rem 2rem 3rem;
+  margin: 4rem 0 0 0; /* 4rem top gap, 0 on sides and bottom */
+  background-color: var(--color-orange);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-column-home .reading-closing {
   text-align: center;
   padding: 6rem 2rem 3rem;
   margin: 4rem 0 0 0; /* 4rem top gap, 0 on sides and bottom */

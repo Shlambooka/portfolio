@@ -377,8 +377,8 @@
   .scene-character {
     width: 50cqw;     
     height: auto;
-    top: 46%;      
-    left: 50%;        
+    top: 60%;      
+    left: 45%;        
   }
 
   /* CHARACTERS */
@@ -435,13 +435,13 @@
     font-size: 4cqw;
   }
   .page-home .speech-bubble {
-    top: 35%;
-    left: 11%;
-    width: 45%
+    top: 40%;
+    left: 10%;
+    width: 80%
   }
   .page-home .speech-bubble::after {
-    top: 77%;              
-    right: 20%;             
+    top: 82.5%;              
+    right: 50%;             
     bottom: auto;
     left: auto;
     margin-top: -0.8cqw;    
@@ -515,14 +515,15 @@
     font-size: 6.5cqw;
   }
   .page-home .button-research {
-    top: 70.5%;       
-    left: 30.5%; 
+    top: 79.5%;       
+    left: 24%; 
     width: 18cqw;   
     height: 18cqw; 
   }
   .page-home .button-research .arrow {
     font-size: 9cqw;
   }
+
   .page-research .button-home {
     top: 15%;       
     left: 14%;  
