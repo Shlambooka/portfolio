@@ -14,6 +14,7 @@
 /* --- Master Container --- */
 .pillars-grid {
   display: flex;
+  flex-wrap: wrap;
   flex-direction: row;
   border-radius: 2rem;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
@@ -24,11 +25,12 @@
 /* --- Card Base --- */
 .pillar {
   position: relative;
-  flex: 1; /* Forces all three to be exact equal width */
+  flex: 1 1 0; 
   display: flex;
   flex-direction: column;
   background-color: var(--pillar-bg);
   padding: 3.5rem 2.5rem; 
+  min-width: 0;
 }
 
 /* --- Typography --- */
@@ -39,7 +41,7 @@
   font-family: var(--font-display);
   font-size: 3.2rem;
   line-height: 0.9;
-  color: var(--color-orange);
+  color: var(--color-orange-light);
   margin-bottom: 1.25rem;
   text-align: left;
 }
@@ -146,7 +148,7 @@
   z-index: 1;
   font-family: var(--font-display); /* Bevan */
   color: var(--color-orange);
-  font-size: 2.5rem; /* Made it bigger */
+  font-size: 2.5rem; 
   line-height: 1.2;
   margin: 0 0 1.25rem 0; /* Less space at the bottom */
   text-align: left;
@@ -188,7 +190,7 @@
   background-color: var(--color-yellow-hint);
   border-radius: 2rem;
   overflow: hidden;
-  text-decoration: none; /* Removes the default link underline */
+  text-decoration: none;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -206,6 +208,7 @@
   height: 400px; /* Increased from 250px to make the columns taller */
   overflow: hidden;
   background-color: var(--color-slate-a20); 
+  border-bottom: 4px solid var(--color-orange-light);
 }
 
 .case-image-wrapper img {
@@ -230,9 +233,10 @@
 
 .case-content h3 {
   font-family: var(--font-display);
-  color: var(--color-navy);
+  color: var(--color-orange);
   font-size: 1.6rem; 
   margin: 0 0 1rem 0;
+  text-align: left;
 }
 
 .case-content p {
@@ -241,18 +245,33 @@
   font-size: 1rem;
   line-height: 1.5;
   margin: 0 0 2rem 0;
-  flex-grow: 1; /* This ensures the link gets pushed to the very bottom */
+  flex-grow: 1; 
 }
 
 .read-more {
   font-family: var(--font-ui);
   font-weight: 700;
-  color: var(--color-pink);
+  color: var(--color-orange-light);
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 1px;
   margin-top: auto; /* Ensures the link sticks to the bottom of the text block */
 }
+
+/* =========================================
+   PILLAR ICONS
+   ========================================= */
+.pillar-icon {
+  /* width: 250px;  */
+  height: auto;
+  margin-bottom: 0.5rem; 
+  display: block;
+  position: relative;
+  z-index: 1; 
+
+}
+
+
 
 /* =========================================
    MOBILE
@@ -263,28 +282,18 @@
     gap: 2rem;
     padding: 0 1.5rem;
   }
-  
   .case-image-wrapper {
     height: 250px; /* Shorter on mobile so the user isn't scrolling forever */
   }
-}
-
-/* =========================================
-   PILLAR ICONS
-   ========================================= */
-.pillar-icon {
-  width: 250px; 
-  height: auto;
-  margin-bottom: 0.5rem; 
-  display: block;
-  position: relative;
-  z-index: 1; 
-
-}
-
-/* Mobile adjustment */
-@media (max-width: 850px) {
   .pillar-icon {
-    width: 100px; 
+  width: 50cqw;
+  height: auto;
+  align-self: center; 
+  }
+  .pillar .pillar-action {
+    font-size: 6cqw;
+    align-self: center; 
+    margin-bottom: 3rem;
   }
 }
+

@@ -5,7 +5,6 @@
   padding: 6rem 1.5rem; 
   display: flex;
   justify-content: center;
-  background-color: transparent; 
 }
 
 .case-study-container {
@@ -60,7 +59,6 @@
   margin: 0;
   line-height: 1.5;
   text-align: left;
-  background-color: transparent;
 }
 
 /* =========================================
@@ -163,6 +161,7 @@
   max-width: 200px;
   height: auto;
   opacity: 0.15; 
+  box-shadow: none;
   display: block;
   transform: translate(-50px, 20px);
 }
