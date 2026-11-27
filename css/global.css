@@ -43,8 +43,8 @@
 /*#region THEMES */
 .theme-learn {
   --theme-bg: var(--color-slate-hint);        
-  --theme-btn-bg: var(--color-orange-light);    
-  --theme-btn-hover: var(--color-orange);  
+  --theme-btn-bg: var(--color-slate);    
+  --theme-btn-hover: var(--color-navy);  
   --theme-heading: var(--color-navy); 
   --theme-toggle-text: var(--color-white); 
   --theme-toggle-hover-text: var(--color-white);
@@ -54,15 +54,15 @@
   --theme-bg: var(--color-slate-hint);        
   --theme-btn-bg: var(--color-orange-light);    
   --theme-btn-hover: var(--color-orange);  
-  --theme-heading: var(--color-navy); 
+  --theme-heading: var(--color-orange); 
   --theme-toggle-text: var(--color-white); 
   --theme-toggle-hover-text: var(--color-white);
 }
 
 .theme-systems {
   --theme-bg: var(--color-slate-hint);        
-  --theme-btn-bg: var(--color-orange-light);    
-  --theme-btn-hover: var(--color-orange);  
+  --theme-btn-bg: var(--color-slate);    
+  --theme-btn-hover: var(--color-navy);  
   --theme-heading: var(--color-navy); 
   --theme-toggle-text: var(--color-white); 
   --theme-toggle-hover-text: var(--color-white);
