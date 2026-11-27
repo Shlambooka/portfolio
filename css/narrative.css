@@ -223,7 +223,7 @@
   transform: scale(1.08);
 } 
 .page-home .button-research {
-  top: 69.5%;        
+  top: 79.5%;        
   left: 31.5%;  
   width: 9cqw;
   height: 9cqw;  
@@ -234,7 +234,7 @@
 }
 .page-home .try-me {
   position: absolute;
-  top: 79%;
+  top: 89%;
   left: 32.5%;
   color: white;
   font-size: 1.8cqw;
@@ -524,6 +524,11 @@
     font-size: 9cqw;
   }
 
+  .page-home .try-me {
+    font-size: 4cqw;
+    top: 88.5%;
+    left: 25%;
+  }
   .page-research .button-home {
     top: 15%;       
     left: 14%;  

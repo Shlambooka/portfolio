@@ -385,7 +385,7 @@ details[open] .open-text   { display: inline-block; }
 }
 
 .btn-wrapper {
-  margin-top: 3rem;
+  margin-top: 0;
   position: relative;
   z-index: 1;
 }
@@ -450,6 +450,15 @@ details[open] .open-text   { display: inline-block; }
   color: var(--color-orange); /* Turns orange when hovered */
 }
 
+.footer-frog {
+  display: block;
+  margin: 4rem auto 1.5rem auto;  
+  width: 180px;
+  height: auto;
+  position: relative;
+  z-index: 1;                 
+}
+
 /* Mobile Footer */
 @media (max-width: 850px) {
   .reading-closing {
@@ -458,9 +467,13 @@ details[open] .open-text   { display: inline-block; }
   }
   .closing-statement { font-size: 1.8rem; }
   .closing-subtext { font-size: 1rem; margin-top: 1rem; }
-  .btn-wrapper { margin-top: 2rem; }
+  .btn-wrapper { margin-top: 0; }
   .adventure-btn { font-size: 1rem; padding: 0.8rem 1.5rem; }
   .copyright { margin-top: 2.5rem; }
+  .footer-frog {
+    width: 150px;
+    margin-bottom: 1rem;
+  }
 }
 /*#endregion FOOTER */
 
