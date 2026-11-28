@@ -157,7 +157,7 @@
 }
 .page-design .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
-  top: 40%;                    
+  top: 39%;                    
   transform: translateY(-50%); 
   left: -1.8cqw;              
   width: 5cqw;       
