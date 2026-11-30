@@ -63,8 +63,18 @@
    ========================================= */
 
 .story-icon {
-  font-size: 3rem; /* Made slightly larger to stand out */
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 1rem;
+  font-size: 3rem; 
+}
+
+.custom-icon {
+  width: 550px;  
+  height: auto; 
+  display: block;
+  object-fit: contain;
 }
 
 .story-pillar h2 {
@@ -102,5 +112,11 @@
 
   .pillar-number {
     display: none;
+  }
+   .custom-icon {
+    width: 100%; 
+    max-width: 400px; 
+    height: auto;
+    margin: 0 auto 1rem auto; 
   }
 }
