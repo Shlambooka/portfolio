@@ -1,140 +1,106 @@
 /* =========================================
-   ACCESSIBILITY PAGE — ZIG-ZAG BLOCKS
+   VERTICAL INTERLOCKING PILLARS
    ========================================= */
 
-.accessible-block {
-  margin: 6rem 0;
-  border-radius: var(--radius-bubble);
-  background-color: var(--color-turquoise-light); 
-  overflow: hidden;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
-}
-
-.accessible-content {
-  display: flex;
-  align-items: stretch;
-  min-height: 320px;
-
-}
-
-/* Image column */
-.accessible-image {
-  flex: 0 0 40%; /* image takes 40% of the width */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem;
-}
-
-.accessible-image img {
-  width: 100%;
-  max-width: 320px;
-  height: auto;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.12);
-  display: block;
-}
-
-/* Text column */
-.accessible-text {
-  flex: 1;
-  padding: 2.5rem 2.5rem 2.5rem 2rem;
+.story-stream {
+  max-width: 1000px;
+  margin: 4rem auto 0 auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  background-color: var(--color-pale-blue);
+  gap: 0; 
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.08));
 }
 
-.accessible-text h3 {
-  font-family: var(--font-ui);
-  font-size: 2rem;
-  margin-top: 0;
-  margin-bottom: 1.2rem;
-  color: var(--color-navy); 
-  line-height: 1.2;
+.story-pillar {
+  position: relative;
+  padding: 3rem 4rem;
+  /* CENTER THE CONTENT */
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;
+  
+  margin-bottom: -2rem; 
+  -webkit-backface-visibility: hidden;
 }
 
-.accessible-text p {
-  font-family: var(--font-ui);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  color: var(--color-slate);
+/* THE SHAPES (Arrows pointing down) + ROUNDED CORNERS */
+/* Step 1: Flat top (rounded), arrow pointing down */
+.pillar--1 {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), 50% 100%, 0 calc(100% - 2rem));
+  padding-bottom: 5rem; 
+  background-color: var(--color-white);
+  z-index: 4;
+  /* Rounding the top corners */
+  border-radius: var(--radius-bubble) var(--radius-bubble) 0 0;
+}
+
+/* Step 2 & 3: Indent on top, arrow pointing down */
+.pillar--2, .pillar--3 {
+  clip-path: polygon(0 0, 50% 2rem, 100% 0, 100% calc(100% - 2rem), 50% 100%, 0 calc(100% - 2rem));
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  z-index: 3;
+}
+
+.pillar--2 { background-color: var(--color-yellow-hint); z-index: 3; }
+.pillar--3 { background-color: var(--color-yellow); z-index: 2; }
+
+/* Step 4: Indent on top, flat bottom (rounded) */
+.pillar--4 {
+  clip-path: polygon(0 0, 50% 2rem, 100% 0, 100% 100%, 0 100%);
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+  background-color: var(--color-yellow-dark);
+  z-index: 1;
+  margin-bottom: 0; 
+  /* Rounding the bottom corners */
+  border-radius: 0 0 var(--radius-bubble) var(--radius-bubble);
+}
+
+/* =========================================
+   INNER CONTENT STYLING
+   ========================================= */
+
+.story-icon {
+  font-size: 3rem; /* Made slightly larger to stand out */
+  margin-bottom: 1rem;
+}
+
+.story-pillar h2 {
+  font-family: var(--font-display);
+  color: var(--color-navy);
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem 0;
+  text-align: center; /* Centered */
+}
+
+.story-pillar p {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  font-size: 1.1rem;
+  line-height: 1.6;
   margin: 0;
+  max-width: 600px; /* Prevents text from stretching too wide */
 }
 
-/* ---- Zig-Zag Layout ---- */
-
-/* Image on the left (default) */
-.accessible-block.image-left .accessible-content {
-  flex-direction: row;
-}
-
-/* Image on the right */
-.accessible-block.image-right .accessible-content {
-  flex-direction: row-reverse;
-}
-
-/* Adjust padding for the text when the image is on the right */
-.accessible-block.image-right .accessible-text {
-  padding: 2.5rem 2rem 2.5rem 2.5rem;
-}
-
-/* ---- Optional: subtle divider between blocks ---- */
-.accessible-block + .accessible-block {
-  margin-top: 1.5rem;
-}
-
-/* ---- Responsive: stack on small screens ---- */
+/* =========================================
+   MOBILE RESET (Stacks cleanly)
+   ========================================= */
 @media (max-width: 850px) {
-  .accessible-content {
-    flex-direction: column !important; /* override row and row-reverse */
-    min-height: auto;
+  .story-stream {
+    filter: none;
   }
 
-  .accessible-image {
-    flex: 1 1 auto;
-    width: 100%;
-    padding: 1.5rem;
-    background-color: transparent;
+  .story-pillar {
+    clip-path: none !important;
+    margin-bottom: 1rem;
+    padding: 2.5rem 1.5rem;
+    border-radius: var(--radius-bubble) !important; /* Rounds all corners on mobile */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   }
 
-  .accessible-image img {
-    max-width: 280px;
-  }
-
-  .accessible-text {
-    padding: 0 1.5rem 2rem 1.5rem;
-    text-align: center;
-  }
-
-  .accessible-text h3 {
-    font-size: 1.5rem;
-  }
-
-  .accessible-block.image-right .accessible-text {
-    padding: 0 1.5rem 2rem 1.5rem;
-  }
-
-  .accessible-block {
-    margin-bottom: 3rem;
-  }
-}
-
-/* ---- Optional: subtle entrance animation ---- */
-@media (prefers-reduced-motion: no-preference) {
-  .accessible-block {
-    animation: fadeUp 0.6s ease both;
-  }
-
-  @keyframes fadeUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+  .pillar-number {
+    display: none;
   }
 }
