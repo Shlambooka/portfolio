@@ -262,13 +262,12 @@
    PILLAR ICONS
    ========================================= */
 .pillar-icon {
-  /* width: 250px;  */
+  width: 150px; 
   height: auto;
   margin-bottom: 0.5rem; 
   display: block;
   position: relative;
   z-index: 1; 
-
 }
 
 
@@ -286,7 +285,7 @@
     height: 250px; /* Shorter on mobile so the user isn't scrolling forever */
   }
   .pillar-icon {
-  width: 50cqw;
+  width: 40cqw;
   height: auto;
   align-self: center; 
   }
