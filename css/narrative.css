@@ -80,6 +80,13 @@
   height: auto;
   z-index: 0;
 }
+.page-resume .character-nicole {
+  left: 70%;
+  top: 10%;
+  width: 20cqw;     
+  height: auto;
+  /* transform: scaleX(-1); */
+}
 /*#endregion CHARACTERS */
 
 /*#region SPEECH BUBBLES */
@@ -196,6 +203,22 @@
   top: -4.5cqw;   
   transform: scaleX(-1) translateX(-50%) rotate(-270deg); 
   left: 10%;              
+  width: 5cqw;       
+  height: 10cqw;    
+}
+
+.page-resume .speech-bubble {
+  top: 38%;
+  left: 22%;
+  width: 48%;
+  font-size: 2cqw;
+  z-index: 2;
+}
+.page-resume .speech-bubble::after {
+  background-image: url('../images/characters/speech-bubble-tail_side.svg');
+  top: 10%;   
+  transform: scaleX(-1) scaleY(-1); 
+  left: 93%;              
   width: 5cqw;       
   height: 10cqw;    
 }
@@ -355,13 +378,13 @@
   }
   .page-access .character-nicole {
     left: 8%;
-    top: 9%;
+    top: 18%;
     width: 40cqw;     
     transform: scaleX(-1);
   }
   .page-access .character-earth {
     left: 5%;
-    top: 65%;
+    top: 75%;
     width: 25cqw;     
   }
   .page-awards .character-nicole {
@@ -384,6 +407,11 @@
     left: -15%;
     top: 55%;
     width: 60cqw;     
+  }
+  .page-resume .character-nicole {
+    left: 60%;
+    top: 10%;
+    width: 30cqw;     
   }
   
   /* SPEECH BUBBLES */
@@ -458,7 +486,7 @@
     top: 5cqw;                             
     width: 10cqw;       
     height: 16cqw;    
-    transform: rotate(360deg);
+    transform: scaleY(-1) rotate(360deg);
     left: -7%;                
   }
 
@@ -471,6 +499,19 @@
     top: -4.5cqw;   
     transform: scaleX(1) translateX(-50%) rotate(-270deg); 
     left: 70%;                     
+  }
+
+  .page-resume .speech-bubble {
+    top: 40%;
+    left: 10%;
+    width: 48%
+  }
+  .page-resume .speech-bubble::after {
+    top: 30%;                             
+    width: 10cqw;       
+    height: 16cqw;    
+    /* transform: scaleY(-1) rotate(360deg); */
+    left: 85%;                
   }
 
   /* BUTTONS */
@@ -521,7 +562,7 @@
     left: 77.5%;
   }
   .page-access .button-design {
-    top: 65%;       
+    top: 75%;       
     left: 22%;
   }
   .page-access .button-awards {
