@@ -108,28 +108,24 @@
 }
 
 /* =========================================
-   MOBILE RESET (Stacks cleanly)
+   MOBILE
    ========================================= */
 @media (max-width: 850px) {
-  .story-stream {
-    filter: none;
+  .pillar-icon {
+  width: 40cqw;
+  height: auto;
+  align-self: center; 
+  }
+  .pillar .pillar-action {
+    font-size: 6cqw;
+    align-self: center; 
+    margin-bottom: 3rem;
+  }
+  .custom-icon {
+    width: 85cqw;
+  }
+  .story-pillar h2 {
+    font-size: 1.7rem;;
   }
 
-  .story-pillar {
-    clip-path: none !important;
-    margin-bottom: 1rem;
-    padding: 2.5rem 1.5rem;
-    border-radius: var(--radius-bubble) !important; /* Rounds all corners on mobile */
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-  }
-
-  .pillar-number {
-    display: none;
-  }
-   .custom-icon {
-    width: 100%; 
-    max-width: 400px; 
-    height: auto;
-    margin: 0 auto 1rem auto; 
-  }
 }
