@@ -1,5 +1,5 @@
 /* =========================================
-   1. PAGE-SPECIFIC COLOR OVERRIDES
+   1. PAGE-SPECIFIC COLOR OVERRIDES & META
    ========================================= */
 .page-awards .portfolio h2 { color: var(--color-yellow); }
 .page-awards .portfolio h3 { color: white; }
@@ -9,7 +9,6 @@
 .portfolio a:hover,
 .portfolio a:focus-visible { color: var(--color-orange); }
 
-/* Award Meta Data */
 .award-meta {
   text-align: center;
   margin-bottom: 3rem;
@@ -20,7 +19,6 @@
   margin: 0.25rem 0;
   font-size: 1.1rem;
 }
-
 
 /* =========================================
    2. STATIC FLYERS
@@ -45,9 +43,8 @@
   outline-offset: 4px;
 }
 
-
 /* =========================================
-   3. LOUPE VIEWER (Desktop)
+   3. LOUPE VIEWER (DESKTOP)
    ========================================= */
 .flyer-viewer {
   position: fixed;
@@ -118,9 +115,8 @@
 
 .mobile-flyer-hint { display: none; }
 
-
 /* =========================================
-   4. MOBILE LAYOUT
+   4. FLYER MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
   .mobile-flyer-hint {
@@ -174,7 +170,7 @@
 }
 
 /* =========================================
-   AWARD WINNER BANNER (PERFECT MATCH)
+   5. AWARD WINNER BANNER
    ========================================= */
 .award-banner {
   background-color: #000000;
@@ -183,17 +179,14 @@
   margin: 3rem auto;
   max-width: 1000px; 
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-  
   display: flex;
   align-items: center; 
   justify-content: space-between; 
   gap: 2rem; 
-
   position: relative;
   overflow: hidden;
 }
 
-/* The subtle star decoration you requested */
 .award-banner::before {
   content: "✦";
   position: absolute;
@@ -206,7 +199,6 @@
   z-index: 0;
 }
 
-/* Content Z-index */
 .award-logo-group,
 .award-winner-text,
 .award-trophy-container {
@@ -214,7 +206,6 @@
   z-index: 1;
 }
 
-/* --- Column 1: Logo Group --- */
 .award-logo-group {
   display: flex;
   align-items: center;
@@ -231,10 +222,9 @@
 .award-logo-text {
   display: flex;
   flex-direction: column;
-  /* Using Arial/Helvetica here because it is the closest web-safe match to their exact logo font */
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
   color: #ffffff;
-  line-height: 0.9; /* SUPER TIGHT stack */
+  line-height: 0.9; 
   letter-spacing: -0.02em;
 }
 
@@ -246,27 +236,23 @@
 
 .logo-line-2,
 .logo-line-3 {
-  font-size: 1.65rem; /* "Communicator" and "Awards" are identical in size */
+  font-size: 1.65rem; 
   font-weight: 400;
 }
 
-/* --- Column 2: Winner Text --- */
 .award-winner-text {
-  /* Switched to a slightly softer, lighter periwinkle blue */
   color: #7B96D4 !important; 
-  /* Using Arial/Helvetica for the body copy too, to match their clean corporate look */
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-size: 1.25rem; 
-  font-weight: 500; /* Medium weight */
+  font-weight: 500; 
   line-height: 1.5;
   margin: 0;
   text-transform: uppercase;
-  letter-spacing: 0.02em; /* Less spacing, tighter look */
+  letter-spacing: 0.02em; 
   text-align: left;
   flex-shrink: 0;
 }
 
-/* --- Column 3: Trophy --- */
 .award-trophy-container {
   display: flex;
   align-items: center;
@@ -284,7 +270,7 @@
 }
 
 /* =========================================
-   MOBILE LAYOUT
+   6. AWARD BANNER MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
   .award-banner {

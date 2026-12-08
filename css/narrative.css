@@ -55,10 +55,11 @@
   height: auto;
 }
 .page-awards .character-nicole {
-  left: 35%;
-  top: 12%;
+  left: 29%;
+  top: 35%;
   width: 13cqw;     
   height: auto;
+  transform: rotate(10deg); 
 }
 .page-awards .character-planet {
   left: 78%;
@@ -71,6 +72,13 @@
   top: 15.5%;
   width: 14cqw;     
   height: auto;
+}
+.page-awards .character-moon {
+  left: -15%;
+  top: 58%;
+  width: 40cqw;     
+  height: auto;
+  z-index: 0;
 }
 /*#endregion CHARACTERS */
 
@@ -178,16 +186,16 @@
   height: 10cqw;    
 }
 .page-awards .speech-bubble {
-  top: 30%;
-  left: 30%;
-  width: 30%;
+  top: 46%;
+  left: 38%;
+  width: 34%;
   font-size: 2cqw;
 }
 .page-awards .speech-bubble::after {
   background-image: url('../images/characters/speech-bubble-tail_side.svg');
   top: -4.5cqw;   
   transform: scaleX(-1) translateX(-50%) rotate(-270deg); 
-  left: 60%;              
+  left: 10%;              
   width: 5cqw;       
   height: 10cqw;    
 }
@@ -358,8 +366,9 @@
   }
   .page-awards .character-nicole {
     left: 48%;
-    top: 25%;
-    width: 20cqw;     
+    top: 32%;
+    width: 25cqw;   
+    transform: scaleX(1) rotate(190deg);  
   }
   .page-awards .character-rocket {
     left: 9%;
@@ -370,6 +379,11 @@
     left: 70%;
     top: 6%;
     width: 22cqw;     
+  }
+  .page-awards .character-moon {
+    left: -15%;
+    top: 70%;
+    width: 60cqw;     
   }
   
   /* SPEECH BUBBLES */
@@ -449,9 +463,14 @@
   }
 
   .page-awards .speech-bubble {
-    top: 38%;
-    left: 35%;
-    width: 46%
+    top: 50%;
+    left: 10%;
+    width: 68%
+  }
+  .page-awards .speech-bubble::after {
+    top: -4.5cqw;   
+    transform: scaleX(1) translateX(-50%) rotate(-270deg); 
+    left: 70%;                     
   }
 
   /* BUTTONS */
