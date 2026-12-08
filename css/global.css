@@ -242,9 +242,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
   .page-design .portfolio      { margin-top: -3rem; }
   .page-access .portfolio      { margin-top: -2rem; }
   .page-awards .portfolio      { margin-top: -12rem; }
-  .page-resume .resume-content { margin-top: -8rem; }
-  
-  /* ... Your other mobile rules (h2 padding, etc.) ... */
+  .page-resume .resume-content { margin-top: -30rem; }
 }
 
 /* =========================================
@@ -384,7 +382,6 @@ details[open] .open-text   { display: inline-block; }
 .reading-closing {
   text-align: center;
   padding: 6rem 2rem 3rem;
-  margin: 4rem 0 0 0; /* 4rem top gap, 0 on sides and bottom */
   background-color: var(--color-orange);
   width: 100%;
   position: relative;
@@ -600,7 +597,6 @@ html {
 @media (max-width: 850px) {
   .reading-closing {
     padding: 4rem 1.5rem 2rem;
-    margin-top: 3rem;
   }
   .closing-statement { font-size: 1.8rem; }
   .closing-subtext { font-size: 1rem; margin-top: 1rem; }

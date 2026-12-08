@@ -85,8 +85,35 @@
   top: 10%;
   width: 20cqw;     
   height: auto;
-  /* transform: scaleX(-1); */
 }
+.resume-bottom-scene {
+  position: relative;
+  display: flex;
+  justify-content: center; 
+  align-items: flex-end; 
+  overflow: visible;
+}
+
+.resume-bottom-scene {
+  position: relative; 
+  width: 100%;
+  container-type: inline-size; 
+  height: 400px; 
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: var(--color-slate-hint);
+}
+.page-resume .character-nicole-bottom {
+  position: absolute;
+  width: auto; 
+  height: 300px;
+  top: 20%; 
+  left: 70%; 
+  transform: translateX(-50%); 
+  z-index: 2; 
+}
+
 /*#endregion CHARACTERS */
 
 /*#region SPEECH BUBBLES */
@@ -208,8 +235,8 @@
 }
 
 .page-resume .speech-bubble {
-  top: 38%;
-  left: 22%;
+  top: 36%;
+  left: 24%;
   width: 48%;
   font-size: 2cqw;
   z-index: 2;
@@ -221,6 +248,20 @@
   left: 93%;              
   width: 5cqw;       
   height: 10cqw;    
+}
+
+.page-resume .bottom-bubble {
+  position: absolute;
+  top: 10%;
+  left: 24%; 
+  width: 40%; 
+  font-size: 2cqw; 
+  z-index: 3;
+}
+
+.page-resume .bottom-bubble::after {
+  top: 20%;
+  left: 92%;   
 }
 /*#endregion SPEECH BUBBLES */
 
@@ -413,6 +454,13 @@
     top: 10%;
     width: 30cqw;     
   }
+  .resume-bottom-scene {
+    height: 100cqw; 
+}
+  .page-resume .character-nicole-bottom {
+    top: 38%; 
+    left: 55%; 
+}
   
   /* SPEECH BUBBLES */
   .speech-bubble {
@@ -510,8 +558,30 @@
     top: 30%;                             
     width: 10cqw;       
     height: 16cqw;    
-    /* transform: scaleY(-1) rotate(360deg); */
     left: 85%;                
+  }
+  .page-resume .speech-bubble {
+    top: 24%;
+    left: 10%;
+    width: 50%;
+    z-index: 1;
+  }
+  .page-resume .speech-bubble::after {
+    top: 40%;   
+    transform: scaleX(1) scaleY(1) rotate18(0deg); 
+    left: 86%;                
+  }
+
+  .page-resume .bottom-bubble {
+    top: 10%;
+    left: 10%; 
+    width: 80%; 
+    z-index: 2;
+  }
+  .page-resume .bottom-bubble::after {
+    top: 71%;
+    left: 35%;   
+    transform: scaleX(1) scaleY(-1) rotate(90deg); 
   }
 
   /* BUTTONS */

@@ -36,9 +36,14 @@
   <div class="page-column page-column-resume">
     <main id="main-content">
       <section class="scene" aria-label="Resume scene">
-       <picture>
+        <picture>
+          <source 
+            media="(max-width: 850px)" 
+            srcset="images/scenes/scene-resume-mobile-750.png 750w,
+                    images/scenes/scene-resume-mobile-1125.png 1125w"
+            sizes="100vw">
           <img 
-            src="images/scenes/scene-access-1600.png"
+            src="images/scenes/scene-resume-1600.png"
             srcset="images/scenes/scene-resume-1600.png 1600w,
                     images/scenes/scene-resume-3200.png 3200w"
             sizes="(max-width: 1600px) 100vw, 1600px"
@@ -56,6 +61,7 @@
               There's even more to discover in my resume! <span class="bubble-quote">”</span>
             </p>
         </div>
+      
         <a href="awards.html" class="scene-button button-awards" aria-label="Go to Awards">
           <span class="arrow">➜</span>
         </a>
@@ -244,9 +250,20 @@
       </section>
       <!-- RESUME CONTENT ENDS HERE -->
 
+      <section class="resume-bottom-scene">
+        <div class="speech-bubble bottom-bubble">
+          <p>
+            <span class="bubble-quote">“</span> Unfortunately, this portfolio cannot contain my entire personality. 
+          </p>
+          <p>I'm much cooler in person, so you'll just have to meet me! <span class="bubble-quote">”</span></p>
+        </div>
+        <img src="images/characters/character-design-nicole-04.svg" alt="" class="character-nicole-bottom">
+      </section>
+      
     </main>
 
     <footer class="reading-closing">
+
       <h2 class="closing-statement">You need to call me. Right now.</h2>
       <p class="closing-subtext">You won't be disappointed.</p>
       <a href="mailto:elearning.nicole@gmail.com" class="contact-link">elearning.nicole@gmail.com</a>
