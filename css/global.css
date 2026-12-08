@@ -187,12 +187,6 @@ nav a.active       { background-color: var(--color-slate-a30); }
   z-index: 10;
 }
 
-.page-research .portfolio    { margin-top: -17cqw; }
-.page-library .portfolio    { margin-top: -6cqw; }
-.page-design .portfolio       { margin-top: -14cqw; }
-.page-awards .portfolio       { margin-top: -8cqw; }
-.page-column-design .portfolio { position: relative; z-index: 30; }
-
 .portfolio h1 {
   font-family: var(--font-display);
   color: var(--color-orange);
@@ -230,14 +224,67 @@ nav a.active       { background-color: var(--color-slate-a30); }
 
 .page-research .portfolio h1 {  color: var(--color-orange-light);  }
 .page-research .portfolio h2 {  color: var(--color-yellow-hint);   }
-
 .page-awards .portfolio h1 {  color: var(--color-orange-light);  }
 .page-awards .portfolio h2 {  color: var(--color-yellow-hint);   }
 .page-awards .portfolio h3 {  color: var(--color-navy);  }
 .page-awards .portfolio p {   margin: auto;  }
-
 .page-access .portfolio h1 {  color: var(--color-orange-light);  }
+
+
+
+/* =========================================
+   1. MOBILE (Up to 850px)
+   ========================================= */
+@media (max-width: 850px) {
+  /* Make sure these are REM, not CQW, so they don't break on iPads */
+  .page-research .portfolio    { margin-top: -13rem; } 
+  .page-library .portfolio     { margin-top: -9rem; }
+  .page-design .portfolio      { margin-top: -3rem; }
+  .page-access .portfolio      { margin-top: -2rem; }
+  .page-awards .portfolio      { margin-top: -15rem; }
+  
+  /* ... Your other mobile rules (h2 padding, etc.) ... */
+}
+
+/* =========================================
+   2. MID-SIZE (Tablets / Small Laptops 851px to 1199px)
+   ========================================= */
+@media (min-width: 851px) and (max-width: 1199px) {
+  .page-research .portfolio    { margin-top: -12rem; }
+  .page-library .portfolio     { margin-top: -4rem; }
+  .page-design .portfolio      { margin-top: -8rem; }
+  .page-access .portfolio      { margin-top: -4rem; }
+  .page-awards .portfolio      { margin-top: -15rem; }
+}
+
+/* =========================================
+   3. STANDARD DESKTOP (1200px to 1599px)
+   ========================================= */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  /* This is the block you just shared with me */
+  .page-research .portfolio    { margin-top: -19rem; }
+  .page-library .portfolio     { margin-top: -6rem; }
+  .page-design .portfolio      { margin-top: -12rem; }
+  .page-access .portfolio      { margin-top: -6rem; }
+  .page-awards .portfolio      { margin-top: -16rem; }
+}
+
+/* =========================================
+   4. LARGE MONITORS (1600px and up)
+   ========================================= */
+@media (min-width: 1600px) {
+  .page-research .portfolio    { margin-top: -25rem; }
+  .page-library .portfolio     { margin-top: -12rem; }
+  .page-design .portfolio      { margin-top: -16rem; }
+  .page-access .portfolio      { margin-top: -12rem; }
+  .page-awards .portfolio      { margin-top: -30rem; }
+}
+
+
+
 /*#endregion PORTFOLIO SHELL */
+
+
 
 /*#region SHOW MORE/LESS BUTTONS */
 summary.toggle-button {
@@ -642,9 +689,6 @@ html {
     padding: 15px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adds a nice divider between links */
   }
-  .page-research .portfolio    { margin-top: -60cqw; }
-  .page-library .portfolio    { margin-top: -46cqw; }
-  .page-awards .portfolio    { margin-top: -46cqw; }
 
   .page-research .portfolio h2,
   .page-library .portfolio h2,

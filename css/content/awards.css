@@ -172,3 +172,154 @@
     justify-content: center;
   }
 }
+
+/* =========================================
+   AWARD WINNER BANNER (PERFECT MATCH)
+   ========================================= */
+.award-banner {
+  background-color: #000000;
+  border-radius: 2rem;
+  padding: 2.5rem 3rem; 
+  margin: 3rem auto;
+  max-width: 1000px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 2rem; 
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* The subtle star decoration you requested */
+.award-banner::before {
+  content: "✦";
+  position: absolute;
+  top: -40px; 
+  right: -40px;
+  font-size: 15rem;
+  color: rgba(255, 255, 255, 0.08);
+  transform: rotate(15deg);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Content Z-index */
+.award-logo-group,
+.award-winner-text,
+.award-trophy-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Column 1: Logo Group --- */
+.award-logo-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
+  flex-shrink: 0; 
+}
+
+.award-logo-icon {
+  height: 75px; 
+  width: auto;
+  object-fit: contain;
+}
+
+.award-logo-text {
+  display: flex;
+  flex-direction: column;
+  /* Using Arial/Helvetica here because it is the closest web-safe match to their exact logo font */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+  color: #ffffff;
+  line-height: 0.9; /* SUPER TIGHT stack */
+  letter-spacing: -0.02em;
+}
+
+.logo-line-1 {
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 0.1rem;
+}
+
+.logo-line-2,
+.logo-line-3 {
+  font-size: 1.65rem; /* "Communicator" and "Awards" are identical in size */
+  font-weight: 400;
+}
+
+/* --- Column 2: Winner Text --- */
+.award-winner-text {
+  /* Switched to a slightly softer, lighter periwinkle blue */
+  color: #7B96D4 !important; 
+  /* Using Arial/Helvetica for the body copy too, to match their clean corporate look */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 1.25rem; 
+  font-weight: 500; /* Medium weight */
+  line-height: 1.5;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.02em; /* Less spacing, tighter look */
+  text-align: left;
+  flex-shrink: 0;
+}
+
+/* --- Column 3: Trophy --- */
+.award-trophy-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px; 
+  height: 110px;
+  flex-shrink: 0;
+}
+
+.award-trophy-icon {
+  height: 100% !important;
+  width: auto !important;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* =========================================
+   MOBILE LAYOUT
+   ========================================= */
+@media (max-width: 850px) {
+  .award-banner {
+    flex-direction: column; 
+    padding: 2.5rem 1.5rem; 
+    gap: 1.5rem; 
+    text-align: center; 
+  }
+
+  .award-logo-group {
+    flex-direction: row; 
+    justify-content: center;
+    width: 100%;
+  }
+
+  .award-logo-icon {
+    height: 55px; 
+  }
+
+  .award-logo-text {
+    text-align: left;
+  }
+
+  .logo-line-1 { font-size: 1.1rem; }
+  .logo-line-2, .logo-line-3 { font-size: 1.4rem; }
+
+  .award-winner-text {
+    width: 100%; 
+    font-size: 1rem;
+    margin: 0;
+    text-align: center;
+  }
+
+  .award-trophy-container {
+    width: 50px;
+    height: 70px;
+  }
+}
