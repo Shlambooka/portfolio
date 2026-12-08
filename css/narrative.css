@@ -452,7 +452,7 @@
   .page-resume .character-nicole {
     left: 60%;
     top: 10%;
-    width: 30cqw;     
+    width: 36cqw;     
   }
   .resume-bottom-scene {
     height: 100cqw; 
@@ -546,7 +546,7 @@
   .page-awards .speech-bubble::after {
     top: -4.5cqw;   
     transform: scaleX(1) translateX(-50%) rotate(-270deg); 
-    left: 70%;                     
+    left: 50%;                     
   }
 
   .page-resume .speech-bubble {
@@ -561,7 +561,7 @@
     left: 85%;                
   }
   .page-resume .speech-bubble {
-    top: 24%;
+    top: 28%;
     left: 10%;
     width: 50%;
     z-index: 1;
