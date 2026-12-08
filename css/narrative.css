@@ -55,9 +55,9 @@
   height: auto;
 }
 .page-awards .character-nicole {
-  left: 29%;
-  top: 35%;
-  width: 13cqw;     
+  left: 27%;
+  top: 32%;
+  width: 16cqw;     
   height: auto;
   transform: rotate(10deg); 
 }
@@ -365,9 +365,9 @@
     width: 25cqw;     
   }
   .page-awards .character-nicole {
-    left: 48%;
-    top: 32%;
-    width: 25cqw;   
+    left: 40%;
+    top: 36%;
+    width: 35cqw;   
     transform: scaleX(1) rotate(190deg);  
   }
   .page-awards .character-rocket {
@@ -377,12 +377,12 @@
   }
   .page-awards .character-planet {
     left: 70%;
-    top: 6%;
+    top: 9%;
     width: 22cqw;     
   }
   .page-awards .character-moon {
     left: -15%;
-    top: 70%;
+    top: 55%;
     width: 60cqw;     
   }
   
@@ -463,7 +463,7 @@
   }
 
   .page-awards .speech-bubble {
-    top: 50%;
+    top: 60%;
     left: 10%;
     width: 68%
   }
@@ -533,7 +533,7 @@
     left: 3%;
   }
   .page-awards .button-resume {
-    top: 12%;       
+    top: 16%;       
     left: 56%;
   }
   .adventure-btn {
@@ -546,6 +546,9 @@
   .adventure-btn .arrow {
     font-size: 1.2rem; 
   }
+  #main-content {
+  scroll-margin-top: 80px; 
+}
 }
 
 /*#endregion MEDIA QUERY */

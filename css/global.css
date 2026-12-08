@@ -266,7 +266,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
   .page-library .portfolio     { margin-top: -6rem; }
   .page-design .portfolio      { margin-top: -12rem; }
   .page-access .portfolio      { margin-top: -6rem; }
-  .page-awards .portfolio      { margin-top: -16rem; }
+  .page-awards .portfolio      { margin-top: -26rem; }
 }
 
 /* =========================================
@@ -277,7 +277,7 @@ nav a.active       { background-color: var(--color-slate-a30); }
   .page-library .portfolio     { margin-top: -12rem; }
   .page-design .portfolio      { margin-top: -16rem; }
   .page-access .portfolio      { margin-top: -12rem; }
-  .page-awards .portfolio      { margin-top: -30rem; }
+  .page-awards .portfolio      { margin-top: -35rem; }
 }
 
 

@@ -3,28 +3,28 @@
    ========================================= */
 .page-awards .portfolio h2 { color: var(--color-yellow); }
 .page-awards .portfolio h3 { color: white; }
-.page-awards .portfolio p  { color: white; margin: auto; }
+.page-awards .project-details { 
+  color: var(--color-yellow-hint);
+  margin: auto;
+  font-size: 1.1rem;
+  padding-bottom: 3rem;
+}
 
 .portfolio a { color: var(--color-yellow); }
 .portfolio a:hover,
 .portfolio a:focus-visible { color: var(--color-orange); }
 
-.award-meta {
-  text-align: center;
-  margin-bottom: 3rem;
-}
 
-.award-meta p {
-  font-family: var(--font-ui);
-  margin: 0.25rem 0;
-  font-size: 1.1rem;
+.page-awards .portfolio .instructions {
+  color: var(--color-yellow);
+  padding: 2rem;
+  margin-top: 2rem;
 }
 
 /* =========================================
    2. STATIC FLYERS
    ========================================= */
-.flyer-hero {
-  margin-top: 4rem;     
+.flyer-hero { 
   margin-bottom: 4rem;  
   display: flex;
   justify-content: center;
@@ -175,9 +175,9 @@
 .award-banner {
   background-color: #000000;
   border-radius: 2rem;
-  padding: 2.5rem 3rem; 
-  margin: 3rem auto;
-  max-width: 1000px; 
+  padding: 1rem 1rem 1rem 1rem; 
+  margin: 4rem auto;
+  max-width: 800px; 
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   display: flex;
   align-items: center; 
@@ -299,13 +299,13 @@
 
   .award-winner-text {
     width: 100%; 
-    font-size: 1rem;
+    font-size: 1.5rem;
     margin: 0;
+    padding: 2rem 0;
     text-align: center;
   }
 
   .award-trophy-container {
-    width: 50px;
-    height: 70px;
+    display: none;
   }
 }
