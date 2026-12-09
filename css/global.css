@@ -321,6 +321,10 @@ details .design-grid {
   margin-top: 2rem;
 }
 
+.design-grid {
+  margin-top: 3rem;
+}
+
 details[open] .closed-text { display: none; }
 details[open] .open-text   { display: inline-block; }
 /*#endregion SHOW MORE/LESS BUTTONS */

@@ -7,12 +7,14 @@
   color: var(--color-yellow-hint);
   margin: auto;
   font-size: 1.1rem;
-  padding-bottom: 3rem;
+  padding-bottom: 0.5rem;
 }
 
-.portfolio a { color: var(--color-yellow); }
+
+
+.portfolio a { color: var(--color-white); }
 .portfolio a:hover,
-.portfolio a:focus-visible { color: var(--color-orange); }
+.portfolio a:focus-visible { color: var(--color-navy); }
 
 
 .page-awards .portfolio .instructions {
