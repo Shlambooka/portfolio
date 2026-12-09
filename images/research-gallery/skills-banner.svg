@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="333px" height="400px" viewBox="0 0 333 400" enable-background="new 0 0 333 400" xml:space="preserve">
+<symbol  id="Barrier" viewBox="-9.75 -9.75 19.5 19.5">
+	<path fill="#FFFFFF" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" d="M0-9c-4.97,0-9,4.03-9,9s4.03,9,9,9
+		s9-4.03,9-9S4.97-9,0-9"/>
+	<line fill="#FFFFFF" stroke="#000000" stroke-width="1.5" stroke-miterlimit="10" x1="6.364" y1="6.364" x2="-6.364" y2="-6.364"/>
+</symbol>
+<symbol  id="Blockade" viewBox="-16.688 -15.143 33.375 30.287">
+	<g>
+		<g>
+			<polygon points="-13.112,-14.242 -15.112,-14.242 -15.112,12.722 -13.112,12.722 			"/>
+		</g>
+		<path d="M-11.536-14.242c0-0.498-1.153-0.901-2.576-0.901s-2.576,0.404-2.576,0.901s1.153,0.901,2.576,0.901
+			S-11.536-13.744-11.536-14.242z"/>
+		<path fill="#FFFFFF" stroke="#000000" stroke-miterlimit="10" d="M-12.298,12.843c0,0.995-0.806,1.801-1.801,1.801
+			s-1.801-0.806-1.801-1.801s0.806-1.801,1.801-1.801S-12.298,11.848-12.298,12.843z"/>
+	</g>
+	<g>
+		<g>
+			<polygon points="14.92,-14.242 12.92,-14.242 12.92,12.722 14.92,12.722 			"/>
+		</g>
+		<path d="M16.496-14.242c0-0.498-1.153-0.901-2.576-0.901s-2.576,0.404-2.576,0.901s1.153,0.901,2.576,0.901
+			S16.496-13.744,16.496-14.242z"/>
+		<path fill="#FFFFFF" stroke="#000000" stroke-miterlimit="10" d="M15.734,12.843c0,0.995-0.806,1.801-1.801,1.801
+			s-1.801-0.806-1.801-1.801s0.806-1.801,1.801-1.801S15.734,11.848,15.734,12.843z"/>
+	</g>
+	<path d="M16.681,3.836c0-1.65-1.35-3-3-3h-27.343c-1.65,0-3,1.35-3,3v2.29c0,1.65,1.35,3,3,3h27.343c1.65,0,3-1.35,3-3V3.836z"/>
+	<polygon stroke="#FFFFFF" stroke-miterlimit="10" points="-2.375,-0.228 -5.4,2.797 -5.4,7.076 -2.375,10.101 1.904,10.101 
+		4.929,7.076 4.929,2.797 1.904,-0.228 	"/>
+	<g>
+		<defs>
+			<path id="SVGID_1_" d="M16.681,3.836c0-1.65-1.35-3-3-3h-27.343c-1.65,0-3,1.35-3,3v2.29c0,1.65,1.35,3,3,3h27.343
+				c1.65,0,3-1.35,3-3V3.836z"/>
+		</defs>
+		<clipPath id="SVGID_2_">
+			<use xlink:href="#SVGID_1_"  overflow="visible"/>
+		</clipPath>
+		<g clip-path="url(#SVGID_2_)">
+			<polygon fill="#FFFFFF" points="11.335,-1.966 6.833,9.926 8.703,10.634 13.206,-1.258 			"/>
+		</g>
+		<g clip-path="url(#SVGID_2_)">
+			<polygon fill="#FFFFFF" points="-8.407,-1.966 -12.91,9.926 -11.04,10.634 -6.537,-1.258 			"/>
+		</g>
+	</g>
+	<polygon fill="none" points="16.687,2.457 -16.665,2.457 -16.665,6.044 16.687,6.044 	"/>
+	<text transform="matrix(1 0 0 -1 -3.8569 3.7969)" fill="#FFFFFF" font-family="'Lato-Black'" font-size="3">STOP</text>
+</symbol>
+<symbol  id="Repetition" viewBox="-15.423 -14.004 30.847 28">
+	<path d="M-15.037-0.071h3.152c0.413,0,0.512,0.238,0.22,0.53l-0.633,0.633l-0.633,0.633l-0.53,0.53l-0.53-0.53l-0.633-0.633
+		l-0.633-0.633C-15.547,0.167-15.448-0.071-15.037-0.071z"/>
+	<path d="M15.036,0.059l-3.152,0c-0.411,0-0.51-0.239-0.22-0.53l0.633-0.633l0.633-0.633l0.53-0.53l0.53,0.53l0.633,0.633
+		l0.633,0.633C15.548-0.179,15.449,0.059,15.036,0.059z"/>
+	<path fill="none" stroke="#000000" stroke-miterlimit="10" d="M13.478-0.003c0,1.727-0.329,3.454-0.987,5.079
+		C11.83,6.7,10.841,8.224,9.522,9.542c-1.316,1.318-2.839,2.306-4.465,2.965s-3.352,0.989-5.08,0.989s-3.454-0.33-5.08-0.989
+		c-1.624-0.659-3.147-1.647-4.465-2.965c-1.318-1.318-2.307-2.841-2.966-4.467"/>
+	<path fill="none" stroke="#000000" stroke-miterlimit="10" d="M-13.522-0.005c0-1.727,0.33-3.454,0.989-5.079
+		c0.659-1.625,1.647-3.148,2.966-4.466c1.317-1.318,2.841-2.306,4.465-2.965c1.626-0.659,3.352-0.989,5.08-0.989
+		s3.454,0.33,5.08,0.989c1.626,0.659,3.148,1.647,4.465,2.965c1.318,1.318,2.309,2.841,2.968,4.467"/>
+</symbol>
+<symbol  id="human" viewBox="-6.649 -18.48 13.298 36.96">
+	<g>
+		<g>
+			<path fill="#FFFFFF" stroke="#000000" stroke-width="0.9604" stroke-miterlimit="10" d="M-5.281-11.177v7.041
+				c0,3.979,1.303,7.203,5.282,7.203c3.979,0,5.282-3.225,5.282-7.203v-7.041H-5.281z"/>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.9604" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+				M5.283-18v13.864c0,3.979-1.304,7.203-5.282,7.203c-3.979,0-5.282-3.225-5.282-7.203V-18"/>
+		</g>
+		<path d="M0-0.965c0,0,1.402,1.405,2.413,0.112C3.726-2.533,0-4.784,0-4.784s-3.725,2.251-2.413,3.931C-1.402,0.44,0-0.965,0-0.965
+			z"/>
+	</g>
+	<path fill="#FFFFFF" stroke="#000000" stroke-width="0.9604" stroke-miterlimit="10" d="M6.169,11.831
+		C6.169,15.238,3.407,18,0.001,18c-3.407,0-6.17-2.762-6.17-6.169c0-3.408,2.763-6.17,6.17-6.17
+		C3.407,5.661,6.169,8.423,6.169,11.831z"/>
+</symbol>
+<symbol  id="larger_checkbox" viewBox="-9.5 -9.5 19 19">
+	<g>
+		<polygon fill="#FFFFFF" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="9,-9 
+			-9,-9 -9,9 9,9 		"/>
+		<polyline fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" points="
+			-4.498,-0.336 -1.725,-3.111 4.498,3.111 		"/>
+	</g>
+</symbol>
+<g>
+	<rect x="49.804" y="71.949" fill="none" width="233.393" height="29.41"/>
+	<text transform="matrix(1 0 0 1 74.7129 80.791)"><tspan x="0" y="0" font-family="'Lato-Regular'" font-size="12">NEURODIVERGENT EXPERIENCE</tspan><tspan x="41.772" y="12" font-family="'Lato-Regular'" font-size="7">(Following mainstream methods)</tspan></text>
+	<g>
+		<g>
+			
+				<path fill="none" stroke="#000000" stroke-width="0.1355" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.3293,2.3293" d="
+				M283.02,323.051c0,2.75-2.25,5-5,5H54.805c-2.75,0-5-2.25-5-5v-206c0-2.75,2.25-5,5-5H278.02c2.75,0,5,2.25,5,5V323.051z"/>
+		</g>
+		<g>
+			
+				<use xlink:href="#human"  width="13.298" height="36.96" x="-6.649" y="-18.48" transform="matrix(0.974 0 0 -0.974 173.082 142.6074)" overflow="visible"/>
+			<path fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" d="M156.455,150.036
+				c0,0-20.511-4.935-31.46,4.704s-9.003,31.629-9.003,31.629"/>
+			<path fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" d="M101.111,203.583
+				c-18.108,0-29.908,30.195-17.389,62.813c12.518,32.618,53.071,28.738,53.071,5.642s8.852-21.334,14.987-21.334"/>
+			
+				<use xlink:href="#Blockade"  width="33.375" height="30.287" id="XMLID_5_" x="-16.688" y="-15.143" transform="matrix(1 0 0 -1 237.6113 149.6606)" overflow="visible"/>
+			<g>
+				<path d="M175.003,186.285H170.8c-0.55,0-0.682,0.318-0.293,0.707l0.844,0.844l0.844,0.844l0.707,0.707l0.707-0.707l0.844-0.844
+					l0.844-0.844C175.685,186.604,175.553,186.285,175.003,186.285z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="172.99" y1="170.296" x2="172.989" y2="186.701"/>
+			</g>
+			<g>
+				<path d="M118.255,186.323h-4.203c-0.55,0-0.682,0.318-0.293,0.707l0.844,0.844l0.844,0.844l0.707,0.707l0.707-0.707l0.844-0.844
+					l0.844-0.844C118.937,186.642,118.805,186.323,118.255,186.323z"/>
+			</g>
+			<g>
+				<path d="M208.229,148.195v4.203c0,0.55,0.318,0.682,0.707,0.293l0.844-0.844l0.844-0.844l0.707-0.707l-0.707-0.707l-0.844-0.844
+					l-0.844-0.844C208.547,147.514,208.229,147.646,208.229,148.195z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="192.238" y1="150.208" x2="208.645" y2="150.209"/>
+			</g>
+			<g>
+				<path d="M151.666,248.203v4.203c0,0.55,0.318,0.682,0.707,0.293l0.844-0.844l0.844-0.844l0.707-0.707l-0.707-0.707l-0.844-0.844
+					l-0.844-0.844C151.984,247.521,151.666,247.653,151.666,248.203z"/>
+			</g>
+			<g>
+				<path d="M208.916,247.453v4.203c0,0.55,0.318,0.682,0.707,0.293l0.844-0.844l0.844-0.844l0.707-0.707l-0.707-0.707l-0.844-0.844
+					l-0.844-0.844C209.234,246.771,208.916,246.903,208.916,247.453z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="192.926" y1="249.466" x2="209.332" y2="249.467"/>
+			</g>
+			<g>
+				<path d="M118.253,234.035h-4.203c-0.55,0-0.682,0.318-0.293,0.707l0.844,0.844l0.844,0.844l0.707,0.707l0.707-0.707l0.844-0.844
+					l0.844-0.844C118.935,234.354,118.803,234.035,118.253,234.035z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="116.24" y1="218.046" x2="116.239" y2="234.451"/>
+			</g>
+			<g>
+				<path d="M151.819,201.047v4.203c0,0.55,0.318,0.682,0.707,0.293l0.844-0.844l0.844-0.844l0.707-0.707l-0.707-0.707l-0.844-0.844
+					l-0.844-0.844C152.138,200.365,151.819,200.497,151.819,201.047z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="135.83" y1="203.06" x2="152.235" y2="203.061"/>
+			</g>
+			
+				<use xlink:href="#larger_checkbox"  width="19" height="19" id="XMLID_6_" x="-9.5" y="-9.5" transform="matrix(1 0 0 -1 115.748 203.4668)" overflow="visible"/>
+			
+				<use xlink:href="#Barrier"  width="19.5" height="19.5" id="XMLID_4_" x="-9.75" y="-9.75" transform="matrix(1 0 0 -1 173.248 203.4668)" overflow="visible"/>
+			
+				<use xlink:href="#larger_checkbox"  width="19" height="19" id="XMLID_3_" x="-9.5" y="-9.5" transform="matrix(1 0 0 -1 173.832 249.8838)" overflow="visible"/>
+			
+				<use xlink:href="#Barrier"  width="19.5" height="19.5" id="XMLID_8_" x="-9.75" y="-9.75" transform="matrix(1 0 0 -1 115.998 249.8838)" overflow="visible"/>
+			
+				<use xlink:href="#Barrier"  width="19.5" height="19.5" id="XMLID_16_" x="-9.75" y="-9.75" transform="matrix(1 0 0 -1 231.748 249.8838)" overflow="visible"/>
+			<g>
+				<path d="M176.977,278.532h-4.203c-0.551,0-0.682,0.318-0.293,0.707l0.844,0.844l0.844,0.844l0.707,0.707l0.707-0.707
+					l0.844-0.844l0.844-0.844C177.658,278.851,177.525,278.532,176.977,278.532z"/>
+				
+					<line fill="none" stroke="#000000" stroke-width="1.0214" stroke-linecap="round" stroke-linejoin="round" x1="174.963" y1="262.543" x2="174.963" y2="278.948"/>
+			</g>
+			
+				<use xlink:href="#larger_checkbox"  width="19" height="19" id="XMLID_17_" x="-9.5" y="-9.5" transform="matrix(1 0 0 -1 173.9707 295.8838)" overflow="visible"/>
+		</g>
+	</g>
+</g>
+</svg>

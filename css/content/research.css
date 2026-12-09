@@ -230,6 +230,17 @@
   flex-grow: 1;
   text-align: left;
 }
+.case-format {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--color-orange-light);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
 
 .case-content h3 {
   font-family: var(--font-display);
