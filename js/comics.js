@@ -160,21 +160,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const comicOrder = [...comicButtons].map(btn => btn.getAttribute('data-story'));
 
-  function buildPanels(comicId) {
+  // Helper function to build panels and jump to a specific index
+  function buildPanels(comicId, startAtIndex = 0) {
     const comic = comicLibrary[comicId];
     if (!comic) return;
 
     container.innerHTML = '';
     endCard.classList.remove('active');
     allPanels = comic.panels;
-    currentSlideIndex = 0;
+    currentSlideIndex = startAtIndex;
 
     allPanels.forEach((src, index) => {
       const img = document.createElement('img');
       img.src = src;
       img.alt = `${comic.title} - Panel ${index + 1}`; 
       
-      if (index === 0) {
+      if (index === currentSlideIndex) {
         img.classList.add('active');
       }
       container.appendChild(img);
@@ -203,15 +204,32 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // ==========================================
+  // UPDATED PREV BUTTON LOGIC
+  // ==========================================
   prevBtn.addEventListener('click', () => {
+    // 1. If on End Card, go back to the last panel of the current comic
     if (endCard.classList.contains('active')) {
       endCard.classList.remove('active');
       return;
     }
-    if (currentSlideIndex > 0) {
-      currentSlideIndex--;
-      updateSlide();
+
+    // 2. If on the first panel, go to the PREVIOUS comic
+    if (currentSlideIndex === 0) {
+      if (currentComicIndex > 0) {
+        currentComicIndex--;
+        const prevComicId = comicOrder[currentComicIndex];
+        const prevComic = comicLibrary[prevComicId];
+        
+        // Load the previous comic, but jump to its last panel
+        buildPanels(prevComicId, prevComic.panels.length - 1);
+      }
+      return;
     }
+
+    // 3. Otherwise, just go back a panel
+    currentSlideIndex--;
+    updateSlide();
   });
 
   nextBtn.addEventListener('click', () => {
