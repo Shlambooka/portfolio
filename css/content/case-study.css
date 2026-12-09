@@ -266,3 +266,268 @@
     transform: translate(0px, 30px);
   }
 }
+
+
+/* =========================================
+   COMIC GALLERY GRID
+   ========================================= */
+.comic-gallery {
+  margin: 4rem auto;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.comic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.comic-card {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.comic-card:hover, 
+.comic-card:focus-visible {
+  transform: translateY(-5px);
+  outline: 3px solid var(--color-turquoise);
+  outline-offset: 4px;
+  border-radius: 1rem;
+}
+
+.comic-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  display: block;
+}
+
+.comic-title {
+  display: block;
+  margin-top: 1rem;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+/* =========================================
+   COMIC GALLERY GRID
+   ========================================= */
+.comic-gallery {
+  margin: 4rem auto;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.comic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.comic-card {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.comic-card:hover, 
+.comic-card:focus-visible {
+  transform: translateY(-5px);
+  outline: 3px solid var(--color-turquoise);
+  outline-offset: 4px;
+  border-radius: 1rem;
+}
+
+.comic-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  display: block;
+}
+
+.comic-title {
+  display: block;
+  margin-top: 1rem;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-navy);
+}
+/* =========================================
+   COMIC MODAL & CROSSFADE STACK
+   ========================================= */
+.comic-modal {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.95); /* Slightly darker to hide any edge flashes */
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.comic-modal[hidden] { display: none; }
+
+.comic-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The window that holds the stack */
+.comic-slides-window {
+  width: 100%;
+  height: 100%;
+  position: relative; 
+}
+
+/* The container for the images */
+#comic-panels {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  /* background-color: white; <- You can delete this now */
+}
+
+/* EVERY image is stacked perfectly on top of each other */
+#comic-panels img {
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  
+  /* Hide the image and push it back */
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+  
+  /* NO TRANSITIONS. Just a hard cut. */
+}
+
+/* ONLY the active image is visible */
+#comic-panels img.active {
+  opacity: 1;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+/* =========================================
+   NAVIGATION & CLOSE BUTTONS
+   ========================================= */
+.comic-close {
+  position: absolute;
+  top: -10px; right: -10px;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 3rem;
+  cursor: pointer;
+  z-index: 10;
+  padding: 10px;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.comic-close:hover { color: var(--color-orange); }
+
+.comic-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid white;
+  color: white;
+  font-size: 2rem;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.comic-nav-btn:hover,
+.comic-nav-btn:focus-visible {
+  background: white;
+  color: black;
+  outline: none;
+}
+
+.comic-nav-btn.prev { left: -70px; }
+.comic-nav-btn.next { right: -70px; }
+
+@media (max-width: 900px) {
+  .comic-nav-btn.prev { left: 10px; }
+  .comic-nav-btn.next { right: 10px; }
+  
+  .comic-close { 
+    top: 10px; right: 10px; 
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    width: 44px; height: 44px;
+    display: flex; justify-content: center; align-items: center;
+  }
+}
+
+
+
+/* Add this to your case-study.css or wherever your comic CSS lives */
+
+.comic-end-card {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: var(--color-bg-dark);
+  color: white;
+  opacity: 0;
+  z-index: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.comic-end-card.active {
+  opacity: 1;
+  z-index: 3; 
+  pointer-events: auto;
+}
+
+.comic-end-card h3 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--color-orange);
+  margin: 0 0 1rem 0;
+  border-bottom: none;
+}
+
+.comic-end-card p {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
