@@ -73,6 +73,20 @@ document.addEventListener('DOMContentLoaded', () => {
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P06_OWL_S10.png"
       ]
     },
+    "avoid-conflict": {
+      title: "Avoid Conflict",
+      panels: [
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S01.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S02.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S03.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S04.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S05.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S06.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S07.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S08.png",
+        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S09.png"
+      ]
+    },
     "coping-mechanism": {
       title: "Coping Mechanism",
       panels: [
@@ -92,7 +106,6 @@ document.addEventListener('DOMContentLoaded', () => {
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P08_MOON_S01.png",
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P08_MOON_S02.png",
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P08_MOON_S03.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P08_MOON_S04.png",
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P08_MOON_S05.png"
       ]
     },
@@ -140,20 +153,6 @@ document.addEventListener('DOMContentLoaded', () => {
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P13_LMA_S05.png",
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P13_LMA_S06.png",
         "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P13_LMA_S07.png"
-      ]
-    },
-    "avoid-conflict": {
-      title: "Avoid Conflict",
-      panels: [
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S01.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S02.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S03.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S04.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S05.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S06.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S07.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S08.png",
-        "images/research-gallery/people-pleasing-comic/LMA_WormMoon2024_P16_LWR_S09.png"
       ]
     }
   };

@@ -1,24 +1,23 @@
 /* =========================================
-   CASE STUDY SUB-PAGE LAYOUT (White Card)
+   CASE STUDY PAGE & CONTAINER
    ========================================= */
 .case-study-page {
-  padding: 6rem 1.5rem; 
+  padding: 6rem 1.5rem;
   display: flex;
   justify-content: center;
 }
 
 .case-study-container {
   background-color: white;
-  max-width: 800px; 
+  max-width: 800px;
   width: 100%;
-  border-radius: 2rem; 
+  border-radius: 2rem;
   padding: 4rem 5rem;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
   position: relative;
   z-index: 10;
 }
 
-/* The "Back" Button */
 .back-link {
   display: inline-block;
   font-family: var(--font-ui);
@@ -32,23 +31,25 @@
 .back-link:hover,
 .back-link:focus-visible {
   color: var(--color-orange);
-  transform: translateX(-5px); 
+  transform: translateX(-5px);
 }
 
-/* Header Area */
+/* =========================================
+   CASE HEADER
+   ========================================= */
 .case-header {
   margin-bottom: 4rem;
-  border-bottom: 2px solid var(--color-slate-a20); 
+  border-bottom: 2px solid var(--color-slate-a20);
   padding-bottom: 2rem;
 }
 
 .case-study-container h1 {
   font-family: var(--font-display);
   font-size: 3.5rem;
-  color: var(--color-navy); 
+  color: var(--color-navy);
   margin: 0 0 1rem 0;
   line-height: 1.1;
-  text-align: left; 
+  text-align: left;
 }
 
 .case-study-container .case-subtitle {
@@ -62,33 +63,11 @@
 }
 
 /* =========================================
-   CASE STUDY STEPS (Investigate, Explain, Apply)
+   CASE STUDY STEPS
    ========================================= */
 .case-step {
   margin-bottom: 5rem;
   position: relative;
-}
-
-.case-step .step-number {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 3.5rem;
-  color: var(--color-slate-a20); 
-  line-height: 0.8;
-  margin-bottom: -0.5rem; 
-  position: relative;
-  z-index: 1;
-}
-
-.case-study-container .case-step h2 {
-  font-family: var(--font-display);
-  font-size: 2.5rem;
-  color: var(--color-orange);
-  margin: 0 0 0.5rem 0;
-  text-align: left;
-  position: relative;
-  z-index: 2;
-  border-bottom: none;
 }
 
 .case-step .step-label {
@@ -123,23 +102,27 @@
    ========================================= */
 .step-header {
   display: grid;
-  grid-template-columns: auto 1fr; 
-  grid-template-rows: auto auto; 
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
   align-items: end;
   margin-bottom: 1.5rem;
   position: relative;
   z-index: 1;
 }
 
-/* 1. The Number (Top Left) */
 .case-step .step-number {
   grid-column: 1;
   grid-row: 1;
-  margin: 0 0 0.5rem 0; 
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--color-slate-a20);
   line-height: 1;
+  margin: 0 0 0.5rem 0;
+  position: relative;
+  z-index: 1;
 }
 
-/* 2. The Title (Bottom Left) */
 .case-study-container .case-step h2 {
   grid-column: 1;
   grid-row: 2;
@@ -148,43 +131,43 @@
   color: var(--color-orange);
   margin: 0;
   text-align: left;
+  position: relative;
+  z-index: 2;
   border-bottom: none;
 }
 
-/* 3. The Icon (Right Side, spans both rows) */
 .case-step .step-icon {
   grid-column: 2;
-  grid-row: 1 / span 2; 
-  justify-self: end; 
-  align-self: center; 
-  width: 175px; 
+  grid-row: 1 / span 2;
+  justify-self: end;
+  align-self: center;
+  width: 175px;
   max-width: 200px;
   height: auto;
-  opacity: 0.15; 
+  opacity: 0.15;
   box-shadow: none;
   display: block;
   transform: translate(-50px, 20px);
 }
 
-/* Container for the black banner */
+/* =========================================
+   DOCUMENT BANNER
+   ========================================= */
 .document-banner {
   background-color: #000000;
-  /* Matches your .stat-hero and .adventure-btn radius */
-  border-radius: 2rem; 
+  border-radius: 2rem;
   padding: 4rem 2rem;
   text-align: center;
   margin: 4rem 0;
-  /* Matches your .stat-hero shadow */
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 
-/* The top title */
 .case-step .document-banner .banner-title {
-   font-family: 'Montserrat', var(--font-ui);
+  font-family: 'Montserrat', var(--font-ui);
   color: #ffffff;
   font-size: 3rem;
   font-weight: 600;
@@ -193,18 +176,15 @@
   letter-spacing: -0.02em;
 }
 
-/* The subtitle */
 .banner-subtitle {
-  font-family: 'Montserrat', var(--font-ui); 
+  font-family: 'Montserrat', var(--font-ui);
   color: #ffffff;
   font-size: 2rem;
-  /* Matches the ultra-thin weight in your image */
-  font-weight: 300; 
+  font-weight: 300;
   margin: 0.5rem 0 2.5rem 0;
   line-height: 1.2;
 }
 
-/* The Ghost Button - adapted from your .award-link */
 .ghost-button {
   display: inline-flex;
   align-items: center;
@@ -216,14 +196,14 @@
   text-decoration: none;
   padding: 0.75rem 2rem;
   border: 2px solid white;
-  border-radius: 50px; /* Pill shape */
+  border-radius: 50px;
   transition: all 0.2s ease;
 }
 
 .ghost-button:hover,
 .ghost-button:focus-visible {
   background-color: white;
-  color: black; /* Inverts to match the banner */
+  color: black;
 }
 
 .ghost-button:focus-visible {
@@ -231,90 +211,12 @@
   outline-offset: 4px;
 }
 
-/* The arrow */
 .ghost-button .arrow {
   font-size: 1.1rem;
   line-height: 1;
   position: relative;
   display: inline-block;
-  transform: translateY(0.1rem); 
-}
-
-/* Responsive adjustments for mobile */
-@media (max-width: 850px) {
-  .document-banner {
-    padding: 3rem 1.5rem;
-    margin: 3rem 0;
-  }
-  .banner-title {
-    font-size: 2.2rem;
-  }
-  .banner-subtitle {
-    font-size: 1.4rem;
-  }
-}
-
-/* Mobile adjustments for the Sub-page */
-@media (max-width: 850px) {
-  .case-study-page { padding: 2rem 1rem; }
-  .case-study-container { padding: 2.5rem 1.5rem; border-radius: 1.5rem; }
-  .case-study-container h1 { font-size: 3rem }
-  .case-study-container .case-subtitle { font-size: 1.1rem }
-  .case-study-container .case-step h2 { font-size: 2rem; }
-  .case-step .step-icon {
-    width: 85px; 
-    transform: translate(0px, 30px);
-  }
-}
-
-
-/* =========================================
-   COMIC GALLERY GRID
-   ========================================= */
-.comic-gallery {
-  margin: 4rem auto;
-  max-width: 1000px;
-  text-align: center;
-}
-
-.comic-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
-}
-
-.comic-card {
-  background: none;
-  border: none;
-  padding: 0;
-  cursor: pointer;
-  text-align: center;
-  transition: transform 0.2s ease;
-}
-
-.comic-card:hover, 
-.comic-card:focus-visible {
-  transform: translateY(-5px);
-  outline: 3px solid var(--color-turquoise);
-  outline-offset: 4px;
-  border-radius: 1rem;
-}
-
-.comic-card img {
-  width: 100%;
-  height: auto;
-  border-radius: 1rem;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-  display: block;
-}
-
-.comic-title {
-  display: block;
-  margin-top: 1rem;
-  font-family: var(--font-ui);
-  font-weight: 600;
-  color: var(--color-navy);
+  transform: translateY(0.1rem);
 }
 
 /* =========================================
@@ -342,7 +244,7 @@
   transition: transform 0.2s ease;
 }
 
-.comic-card:hover, 
+.comic-card:hover,
 .comic-card:focus-visible {
   transform: translateY(-5px);
   outline: 3px solid var(--color-turquoise);
@@ -354,7 +256,7 @@
   width: 100%;
   height: auto;
   border-radius: 1rem;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
   display: block;
 }
 
@@ -365,13 +267,17 @@
   font-weight: 600;
   color: var(--color-navy);
 }
+
 /* =========================================
    COMIC MODAL & CROSSFADE STACK
    ========================================= */
 .comic-modal {
   position: fixed;
-  top: 0; left: 0; width: 100%; height: 100%;
-  background: rgba(0, 0, 0, 0.95); /* Slightly darker to hide any edge flashes */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
   backdrop-filter: blur(5px);
   z-index: 1000;
   display: flex;
@@ -379,7 +285,9 @@
   align-items: center;
 }
 
-.comic-modal[hidden] { display: none; }
+.comic-modal[hidden] {
+  display: none;
+}
 
 .comic-modal-content {
   position: relative;
@@ -391,39 +299,30 @@
   justify-content: center;
 }
 
-/* The window that holds the stack */
 .comic-slides-window {
   width: 100%;
   height: 100%;
-  position: relative; 
+  position: relative;
 }
 
-/* The container for the images */
 #comic-panels {
   width: 100%;
   height: 100%;
   position: relative;
-  /* background-color: white; <- You can delete this now */
 }
 
-/* EVERY image is stacked perfectly on top of each other */
 #comic-panels img {
-  position: absolute; 
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: contain; 
-  
-  /* Hide the image and push it back */
+  object-fit: contain;
   opacity: 0;
   z-index: 1;
   pointer-events: none;
-  
-  /* NO TRANSITIONS. Just a hard cut. */
 }
 
-/* ONLY the active image is visible */
 #comic-panels img.active {
   opacity: 1;
   z-index: 2;
@@ -435,7 +334,8 @@
    ========================================= */
 .comic-close {
   position: absolute;
-  top: -10px; right: -10px;
+  top: -10px;
+  right: -10px;
   background: none;
   color: white;
   border: none;
@@ -447,7 +347,9 @@
   line-height: 1;
 }
 
-.comic-close:hover { color: var(--color-orange); }
+.comic-close:hover {
+  color: var(--color-orange);
+}
 
 .comic-nav-btn {
   position: absolute;
@@ -475,44 +377,34 @@
   outline: none;
 }
 
-.comic-nav-btn.prev { left: -70px; }
-.comic-nav-btn.next { right: -70px; }
-
-@media (max-width: 900px) {
-  .comic-nav-btn.prev { left: 10px; }
-  .comic-nav-btn.next { right: 10px; }
-  
-  .comic-close { 
-    top: 10px; right: 10px; 
-    background: rgba(0,0,0,0.5);
-    border-radius: 50%;
-    width: 44px; height: 44px;
-    display: flex; justify-content: center; align-items: center;
-  }
+.comic-nav-btn.prev {
+  left: -70px;
 }
 
+.comic-nav-btn.next {
+  right: -70px;
+}
 
-
-/* Add this to your case-study.css or wherever your comic CSS lives */
-
+/* =========================================
+   COMIC END CARD
+   ========================================= */
 .comic-end-card {
-  /* Change from absolute full-width to a centered square */
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%); 
+  transform: translate(-50%, -50%);
   width: 100%;
   aspect-ratio: 1 / 1;
-  max-width: 600px; 
-  max-height: 100%; 
+  max-width: 600px;
+  max-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  background-color: var(--color-bg-dark); 
-  border-radius: 1rem; 
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+  background-color: var(--color-bg-dark);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   color: white;
   opacity: 0;
   z-index: 0;
@@ -522,7 +414,7 @@
 
 .comic-end-card.active {
   opacity: 1;
-  z-index: 3; 
+  z-index: 3;
   pointer-events: auto;
 }
 
@@ -539,4 +431,229 @@
   font-family: var(--font-body);
   font-size: 1.2rem;
   margin-bottom: 2rem;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 850px) {
+  .case-study-page {
+    padding: 2rem 1rem;
+  }
+
+  .case-study-container {
+    padding: 2.5rem 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .case-study-container h1 {
+    font-size: 3rem;
+  }
+
+  .case-study-container .case-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .case-study-container .case-step h2 {
+    font-size: 2rem;
+  }
+
+  .case-step .step-icon {
+    width: 85px;
+    transform: translate(0px, 30px);
+  }
+
+  .document-banner {
+    padding: 3rem 1.5rem;
+    margin: 3rem 0;
+  }
+
+  .banner-title {
+    font-size: 2.2rem;
+  }
+
+  .banner-subtitle {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .comic-nav-btn.prev {
+    left: 10px;
+  }
+
+  .comic-nav-btn.next {
+    right: 10px;
+  }
+
+  .comic-close {
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+
+/* =========================================
+   POSTER PAGE & FINAL PIECE
+   ========================================= */
+
+/* The container for the final piece */
+.final-piece-step {
+  text-align: center;
+  border-top: 2px solid var(--color-slate-a20, #eee); /* Uses your site's color variable, falls back to light grey */
+  padding-top: 3rem;
+  margin-top: 4rem;
+}
+
+.final-piece-step h2 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--color-orange);
+  margin-bottom: 1.5rem;
+  border-bottom: none; /* Ensures it overrides the default step header style */
+}
+
+/* The lightbox trigger button */
+.poster-lightbox-trigger {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+  width: 100%;
+  display: block;
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Keyboard and Hover states for the button */
+.poster-lightbox-trigger:hover,
+.poster-lightbox-trigger:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  outline: 3px solid var(--color-turquoise, #4ecdc4); /* Matches your site's focus states */
+  outline-offset: 4px;
+}
+
+/* The preview image itself */
+.poster-preview-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.poster-lightbox-trigger:hover .poster-preview-img {
+  transform: scale(1.03);
+}
+
+/* The overlay text on top of the poster */
+.poster-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-family: var(--font-ui, 'Open Sans', sans-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.poster-lightbox-trigger:hover .poster-overlay {
+  opacity: 1;
+}
+
+.poster-overlay span {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  backdrop-filter: blur(4px); /* Gives it a nice frosted glass look */
+}
+
+/* The text below the poster */
+.poster-caption {
+  margin-top: 1.5rem;
+  font-family: var(--font-body, 'Open Sans', sans-serif);
+  color: #555;
+}
+
+.poster-caption p {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 850px) {
+  .poster-overlay {
+    opacity: 1; /* Keep visible on mobile since there is no hover */
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 40%);
+    align-items: flex-end;
+    padding-bottom: 2rem;
+  }
+  
+  .poster-overlay span {
+    background: none;
+    backdrop-filter: none;
+    font-size: 1rem;
+  }
+}
+
+/* =========================================
+   HIDE LIGHTBOX ARROWS FOR SINGLE IMAGES
+   ========================================= */
+/* This targets ONLY the lightbox with the 'lightbox--single' class */
+.lightbox--single .lightbox-prev,
+.lightbox--single .lightbox-next {
+  display: none !important;
+}
+
+
+/* =========================================
+   POSTER HIGH-RES CALL TO ACTION
+   ========================================= */
+
+/* Spacing for the wrapper */
+.poster-cta {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* 
+   Recolor the ghost button to work on the white case study background. 
+   We use .case-study-container to ensure this only applies to the white cards, 
+   protecting your black .document-banner buttons.
+*/
+.case-study-container .poster-cta .ghost-button {
+  color: var(--color-navy);
+  border-color: var(--color-navy);
+}
+
+/* The Hover State */
+.case-study-container .poster-cta .ghost-button:hover,
+.case-study-container .poster-cta .ghost-button:focus-visible {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+/* Fix the arrow color so it turns white on hover alongside the text */
+.case-study-container .poster-cta .ghost-button:hover .arrow,
+.case-study-container .poster-cta .ghost-button:focus-visible .arrow {
+  color: var(--color-white); 
 }
