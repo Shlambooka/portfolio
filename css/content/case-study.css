@@ -657,3 +657,48 @@
 .case-study-container .poster-cta .ghost-button:focus-visible .arrow {
   color: var(--color-white); 
 }
+
+/* =========================================
+   REFERENCES SECTION
+   ========================================= */
+.case-references {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--color-slate-a20, #eee);
+}
+
+.case-references h2 {
+  font-family: var(--font-ui);
+  font-size: 1.1rem;
+  color: var(--color-slate);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.reference-list {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-slate);
+  line-height: 1.6;
+  padding-left: 1.5rem; /* Indents the numbers nicely */
+}
+
+.reference-list li {
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+}
+
+/* Style the links to match your site's aesthetic */
+.reference-list a {
+  color: var(--color-turquoise-dark);
+  text-decoration: none;
+  word-break: break-all; /* Prevents long URLs from breaking the layout on mobile */
+  transition: color 0.2s ease;
+}
+
+.reference-list a:hover,
+.reference-list a:focus-visible {
+  color: var(--color-orange);
+  text-decoration: underline;
+}
