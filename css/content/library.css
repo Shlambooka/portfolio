@@ -139,7 +139,7 @@
   padding: 1rem 2.5rem; 
   border-radius: 15px; /* This creates the pill/sticker shape */
   display: table; 
-  margin: 10rem auto 0 auto; 
+  margin: 8rem auto 0 auto; 
   box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1); /* The physical sticker shadow */
   position: relative;
   text-align: center;
