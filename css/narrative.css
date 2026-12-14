@@ -407,6 +407,10 @@
   }
 
   /* CHARACTERS */
+
+  .page-home .scene-character {
+    width: 45cqw;
+}
   .page-design .character-monster {
     left: 14%;
     top: 65%;
