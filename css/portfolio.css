@@ -60,11 +60,11 @@
 
 /* 1. MOBILE (Up to 850px) */
 @media (max-width: 850px) {
-  .page-research .portfolio    { margin-top: -13rem; }
+  .page-research .portfolio    { margin-top: -10rem; }
   .page-library .portfolio     { margin-top: -9rem; }
-  .page-design .portfolio      { margin-top: -3rem; }
-  .page-access .portfolio      { margin-top: -2rem; }
-  .page-awards .portfolio      { margin-top: -12rem; }
+  .page-design .portfolio      { margin-top: 0rem; }
+  .page-access .portfolio      { margin-top: 0rem; }
+  .page-awards .portfolio      { margin-top: -10rem; }
   .page-resume .resume-content { margin-top: -30rem; }
 }
 
@@ -97,6 +97,26 @@
   .page-awards .portfolio      { margin-top: -30rem; }
   .page-resume .resume-content { margin-top: -36rem; }
 }
+
+
+
+
+
+@media (max-width: 850px) {
+  .portfolio h1 {
+    font-size: 1.85rem;
+    line-height: 1.1;
+    margin: 0 0 0.75rem 0;
+  }
+
+  .portfolio h2 {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0 auto 2.5rem auto;
+    padding: 0 1rem;
+  }
+}
+
 /*#endregion PORTFOLIO SHELL */
 
 
