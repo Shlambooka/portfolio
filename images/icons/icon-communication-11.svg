@@ -6,8 +6,6 @@
 <g id="Manifest_Icons">
 	<g id="Joyschool_Icon">
 	</g>
-	
-		<line fill="none" stroke="#3D7187" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="9.822" y1="92.774" x2="143.079" y2="92.774"/>
 </g>
 <g id="Layer_32">
 </g>
@@ -92,7 +90,7 @@
 			<line fill="none" stroke="#FFFFFF" stroke-width="1.0522" stroke-miterlimit="10" x1="145.537" y1="46.681" x2="160.566" y2="46.681"/>
 		<g>
 			
-				<path fill="none" stroke="#EB8665" stroke-width="0.1426" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.4717,2.4717" d="
+				<path fill="none" stroke="#EB8665" stroke-width="0.1426" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2.4718,2.4718" d="
 				M180.414,68.77c0,2.432-1.989,4.421-4.421,4.421h-45.415c-2.432,0-4.421-1.989-4.421-4.421V9.401
 				c0-2.432,1.989-4.421,4.421-4.421h45.415c2.432,0,4.421,1.989,4.421,4.421V68.77z"/>
 		</g>
@@ -208,5 +206,7 @@
 				<line fill="none" stroke="#FFFFFF" stroke-width="1.5345" stroke-miterlimit="10" x1="119.074" y1="51.434" x2="140.992" y2="51.434"/>
 		</g>
 	</g>
+	
+		<line fill="none" stroke="#3D7187" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="9.822" y1="92.774" x2="143.079" y2="92.774"/>
 </g>
 </svg>

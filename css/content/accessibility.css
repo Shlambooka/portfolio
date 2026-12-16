@@ -111,7 +111,8 @@
 }
 
 /* =========================================
-   MOBILE — Stacked
+   MOBILE — Exact match with Research
+   01 → centered big icon → centered title → label → prose
    ========================================= */
 @media (max-width: 850px) {
   .page-access .editorial-column {
@@ -122,31 +123,40 @@
     column-gap: 0;
   }
 
+  /* 1. Number on top */
   .page-access .editorial-column::before {
     order: 1;
     font-size: 1.85rem;
-    margin: 0 0 0.5rem 0;
+    margin: 0 0 1rem 0;
   }
 
+  /* 2. Big centered icon */
   .page-access .editorial-icon {
     order: 2;
-    max-width: 140px;
-    margin: 0 0 1rem 0;
-    align-self: flex-start;
+    width: 40cqw;
+    max-width: 180px; /* allows the wide 3-person icon to breathe */
+    height: auto;
+    align-self: center;
+    margin: 0 0 1.5rem 0;
   }
 
+  /* 3. Centered title */
   .page-access .editorial-column h3 {
     order: 3;
-    font-size: 1.55rem;
-    margin: 0 0 0.5rem 0;
+    font-size: clamp(1.2rem, 6cqw, 1.55rem); /* stops COMMUNICATION from crowding */
+    align-self: center;
+    text-align: center;
+    margin: 0 0 1.5rem 0;
   }
 
+  /* 4. Small label */
   .page-access .editorial-column .editorial-label {
     order: 4;
     font-size: 0.68rem;
     margin: 0 0 0.5rem 0;
   }
 
+  /* 5. Description */
   .page-access .editorial-column p {
     order: 5;
     font-size: 0.95rem;
