@@ -179,9 +179,6 @@ nav a.active       { background-color: var(--color-slate-a30); }
 /*#endregion NAV BAR */
 
 
-
-
-
 /*#region SHOW MORE/LESS BUTTONS */
 summary.toggle-button {
   display: block;
@@ -588,10 +585,6 @@ html {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adds a nice divider between links */
   }
 
-  .page-research .portfolio h2,
-  .page-library .portfolio h2,
-  .page-design .portfolio h2,
-  .page-access .portfolio h2,
-  .page-awards .portfolio h2 {padding: 0 0.5rem; }
+
 }
 /*#endregion MOBILE */

@@ -4,6 +4,8 @@
    ========================================= */
 
 .page-access .portfolio {
+  --page-title:    var(--color-orange-light);
+  --page-subtitle: var(--color-slate);
   --ed-number:      var(--color-slate-a30);
   --ed-title:       var(--color-navy);
   --ed-label:       var(--color-slate);

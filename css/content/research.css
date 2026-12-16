@@ -5,6 +5,8 @@
    ========================================= */
 
 .page-research .portfolio {
+  --page-title:    var(--color-orange-light);
+  --page-subtitle: var(--color-yellow-hint);
   --ed-number:      rgba(255, 255, 255, 0.28);
   --ed-title:       #ffffff;
   --ed-label:       rgba(255, 255, 255, 0.72);
