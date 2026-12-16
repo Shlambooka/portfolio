@@ -7,7 +7,7 @@
   --ed-number:      var(--color-slate-a30);
   --ed-title:       var(--color-navy);
   --ed-label:       var(--color-slate);
-  --ed-prose:       var(--color-ink);
+  --ed-prose:       var(--color-slate);
   --ed-divider:     var(--color-slate-a20);
   --ed-icon-filter: none;
 }
