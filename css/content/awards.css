@@ -1,35 +1,107 @@
 /* =========================================
-   1. PAGE-SPECIFIC COLOR OVERRIDES & META
+   AWARDS PAGE — Editorial + Loupe + Banner
+   Shared shell lives in css/portfolio.css
    ========================================= */
-.page-awards .portfolio h2 { color: var(--color-yellow); }
-.page-awards .portfolio h3 { color: white; }
-.page-awards .project-details { 
-  color: var(--color-yellow-hint);
-  margin: auto;
-  font-size: 1.1rem;
-  padding-bottom: 0.5rem;
-}
 
-
-
-.portfolio a { color: var(--color-white); }
-.portfolio a:hover,
-.portfolio a:focus-visible { color: var(--color-navy); }
-
-
-.page-awards .portfolio .instructions {
-  color: var(--color-yellow);
-  padding: 2rem;
-  margin-top: 2rem;
+/* --- Page header variables --- */
+.page-awards .portfolio {
+  --page-title:    var(--color-orange-light);
+  --page-subtitle: var(--color-yellow-hint);
 }
 
 /* =========================================
-   2. STATIC FLYERS
+   1. METADATA — Label / Value Grid
+   ========================================= */
+.page-awards .award-meta {
+  max-width: 720px;
+  margin: 0 auto 3.5rem auto;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.page-awards .award-meta > div {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1.5rem;
+  align-items: baseline;
+}
+
+.page-awards .award-meta dt {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0;
+}
+
+.page-awards .award-meta dd {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+/* =========================================
+   2. CHAPTER HEADINGS — Light on Navy
+   ========================================= */
+.page-awards .portfolio .chapter-heading {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.72);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+  margin: 4rem auto 2rem auto;
+  padding: 0.5rem 0;
+  max-width: 720px;
+  text-align: left;
+}
+
+/* =========================================
+   3. GALLERY & INSTRUCTIONS
+   ========================================= */
+.page-awards .design-grid {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.page-awards .portfolio .instructions {
+  max-width: 720px;
+  margin: 1.25rem auto 2rem auto; /* top: 1.25rem from art; bottom: 2rem before next chapter */
+  padding: 0;
+  text-align: left;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-yellow);
+}
+
+/* =========================================
+   4. STATIC FLYERS
    ========================================= */
 .flyer-hero { 
-  margin-bottom: 4rem;  
+  max-width: 720px;
+  margin: 0 auto 0 auto; /* was 0 auto 3rem auto — remove bottom margin so it doesn't push the label */
   display: flex;
   justify-content: center;
+}
+
+.flyer-hero:first-of-type {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  padding-top: 1.5rem;
+}
+
+.flyer-hero + .flyer-hero {
+  margin-top: 1.5rem; /* small gap between the front and back flyers */
 }
 
 .flyer-static {
@@ -38,6 +110,7 @@
   display: block;
   border-radius: 8px;   
   box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15); 
+  cursor: zoom-in;
 }
 
 .flyer-static:focus {
@@ -46,7 +119,7 @@
 }
 
 /* =========================================
-   3. LOUPE VIEWER (DESKTOP)
+   5. LOUPE VIEWER (DESKTOP)
    ========================================= */
 .flyer-viewer {
   position: fixed;
@@ -118,7 +191,7 @@
 .mobile-flyer-hint { display: none; }
 
 /* =========================================
-   4. FLYER MOBILE LAYOUT
+   6. FLYER MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
   .mobile-flyer-hint {
@@ -171,34 +244,27 @@
   }
 }
 
+
 /* =========================================
-   5. AWARD WINNER BANNER
+   7. AWARD WINNER BANNER — Editorial on Navy
    ========================================= */
 .award-banner {
-  background-color: #000000;
-  border-radius: 2rem;
-  padding: 1rem 1rem 1rem 1rem; 
-  margin: 4rem auto;
-  max-width: 800px; 
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 0;
+  padding: 1.5rem 2rem;
+  margin: 3rem auto 2rem auto;
+  max-width: 720px;
+  box-shadow: none;
   display: flex;
-  align-items: center; 
-  justify-content: space-between; 
-  gap: 2rem; 
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
   position: relative;
-  overflow: hidden;
 }
 
 .award-banner::before {
-  content: "✦";
-  position: absolute;
-  top: -40px; 
-  right: -40px;
-  font-size: 15rem;
-  color: rgba(255, 255, 255, 0.08);
-  transform: rotate(15deg);
-  pointer-events: none;
-  z-index: 0;
+  content: none; /* removes the faint ✦ star */
 }
 
 .award-logo-group,
@@ -211,12 +277,12 @@
 .award-logo-group {
   display: flex;
   align-items: center;
-  gap: 1rem; 
-  flex-shrink: 0; 
+  gap: 1rem;
+  flex-shrink: 0;
 }
 
 .award-logo-icon {
-  height: 75px; 
+  height: 60px;
   width: auto;
   object-fit: contain;
 }
@@ -224,43 +290,46 @@
 .award-logo-text {
   display: flex;
   flex-direction: column;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+  font-family: var(--font-ui);
   color: #ffffff;
-  line-height: 0.9; 
-  letter-spacing: -0.02em;
+  line-height: 1;
+  letter-spacing: 0.02em;
 }
 
 .logo-line-1 {
-  font-size: 1.3rem;
-  font-weight: 400;
-  margin-bottom: 0.1rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-bottom: 0.15rem;
 }
 
 .logo-line-2,
 .logo-line-3 {
-  font-size: 1.65rem; 
-  font-weight: 400;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 .award-winner-text {
-  color: #7B96D4 !important; 
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  font-size: 1.25rem; 
-  font-weight: 500; 
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 700;
   line-height: 1.5;
   margin: 0;
   text-transform: uppercase;
-  letter-spacing: 0.02em; 
-  text-align: left;
-  flex-shrink: 0;
+  letter-spacing: 0.12em;
+  text-align: center;
+  flex: 1;
 }
 
 .award-trophy-container {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 80px; 
-  height: 110px;
+  width: 60px;
+  height: 72px;
   flex-shrink: 0;
 }
 
@@ -269,41 +338,42 @@
   width: auto !important;
   max-width: 100%;
   object-fit: contain;
+  filter: brightness(0) invert(1); /* turns the trophy white */
 }
 
 /* =========================================
-   6. AWARD BANNER MOBILE LAYOUT
+   8. AWARD BANNER MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
   .award-banner {
-    flex-direction: column; 
-    padding: 2.5rem 1.5rem; 
-    gap: 1.5rem; 
-    text-align: center; 
+    flex-direction: column;
+    padding: 1.5rem 1.25rem;
+    gap: 1rem;
+    text-align: center;
   }
 
   .award-logo-group {
-    flex-direction: row; 
+    flex-direction: row;
     justify-content: center;
     width: 100%;
   }
 
   .award-logo-icon {
-    height: 55px; 
+    height: 48px;
   }
 
   .award-logo-text {
     text-align: left;
   }
 
-  .logo-line-1 { font-size: 1.1rem; }
-  .logo-line-2, .logo-line-3 { font-size: 1.4rem; }
+  .logo-line-1 { font-size: 0.6rem; }
+  .logo-line-2, .logo-line-3 { font-size: 0.9rem; }
 
   .award-winner-text {
-    width: 100%; 
-    font-size: 1.5rem;
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 0;
     margin: 0;
-    padding: 2rem 0;
     text-align: center;
   }
 

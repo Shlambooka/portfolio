@@ -84,7 +84,7 @@
   .page-library .portfolio     { margin-top: -6rem; }
   .page-design .portfolio      { margin-top: -12rem; }
   .page-access .portfolio      { margin-top: -6rem; }
-  .page-awards .portfolio      { margin-top: -26rem; }
+  .page-awards .portfolio      { margin-top: -20rem; }
   .page-resume .resume-content { margin-top: -36rem; }
 }
 
@@ -94,7 +94,7 @@
   .page-library .portfolio     { margin-top: -12rem; }
   .page-design .portfolio      { margin-top: -16rem; }
   .page-access .portfolio      { margin-top: -12rem; }
-  .page-awards .portfolio      { margin-top: -35rem; }
+  .page-awards .portfolio      { margin-top: -30rem; }
   .page-resume .resume-content { margin-top: -36rem; }
 }
 /*#endregion PORTFOLIO SHELL */
