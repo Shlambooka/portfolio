@@ -1,7 +1,19 @@
 /* =========================================
-   PILLARS — Navy BG, Centered + Spaced
+   RESEARCH PAGE
+   Theme variables for the editorial rows
+   + Case Study cards
    ========================================= */
 
+.page-research .portfolio {
+  --ed-number:      rgba(255, 255, 255, 0.28);
+  --ed-title:       #ffffff;
+  --ed-label:       rgba(255, 255, 255, 0.72);
+  --ed-prose:       rgba(255, 255, 255, 0.88);
+  --ed-divider:     rgba(255, 255, 255, 0.16);
+  --ed-icon-filter: brightness(0) invert(1);
+}
+
+/* --- Page headings above the rows --- */
 .pillars {
   padding: 0 0 5rem 0;
   max-width: 1200px;
@@ -17,168 +29,6 @@
   letter-spacing: 0.01em;
 }
 
-/* --- Transparent stack, centered narrower measure --- */
-.pillars-grid {
-  display: flex;
-  flex-direction: column;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  border-radius: 0;
-  overflow: visible;
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-/* --- Row: wider gap, vertically centered --- */
-.pillar {
-  position: relative;
-  display: grid;
-  grid-template-columns: 5.5rem 1fr;
-  grid-template-rows: auto auto auto auto;
-  column-gap: 7rem; /* more breathing room between icon and text */
-  align-items: center; /* visually centers icon with the text block */
-  background: transparent;
-  padding: 3rem 0;
-  border: none;
-}
-
-.pillar + .pillar {
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-}
-
-.pillar::before,
-.pillar::after { content: none; }
-
-/* --- Icon: centered inside a fixed square rail --- */
-.pillar-icon {
-  grid-column: 1;
-  grid-row: 1 / span 4;
-  justify-self: center;
-  align-self: center;
-  width: 72px;
-  height: 72px;
-  padding: 0;
-  margin: 0;
-  display: block;
-  background: transparent;
-  border: none;
-  border-radius: 0;
-  object-fit: contain;
-  opacity: 0.9;
-  filter: brightness(0) invert(1);
-}
-
-/* --- Number --- */
-.portfolio .pillar-number {
-  grid-column: 2;
-  grid-row: 1;
-  display: block;
-  font-family: var(--font-display);
-  font-size: 2.25rem;
-  color: rgba(255, 255, 255, 0.28);
-  line-height: 1;
-  margin: 0 0 0.2rem 0;
-  text-align: left;
-}
-
-/* --- Action word: bright white Bevan --- */
-.portfolio .pillar-action {
-  grid-column: 2;
-  grid-row: 2;
-  display: block;
-  font-family: var(--font-display);
-  color: #ffffff;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 1.3rem;
-  line-height: 1.1;
-  margin: 0.5 0 0.75rem 0;
-  text-align: left;
-}
-
-/* --- Label --- */
-.portfolio .pillars .pillar-title {
-  grid-column: 2;
-  grid-row: 3;
-  display: block;
-  font-family: var(--font-ui);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: rgba(255, 255, 255, 0.72);
-  font-size: 0.76rem;
-  line-height: 1.3;
-  margin: 0 0 0.6rem 0;
-  text-align: left;
-}
-
-/* --- Description --- */
-.pillar-description {
-  grid-column: 2;
-  grid-row: 4;
-  display: block;
-  font-family: var(--font-body);
-  color: rgba(255, 255, 255, 0.88);
-  font-size: 1rem;
-  line-height: 1.65;
-  margin: 0;
-  max-width: 62ch;
-  text-align: left;
-}
-
-/* =========================================
-   MOBILE — Stacked: Icon above text
-   ========================================= */
-@media (max-width: 850px) {
-  .pillars {
-    padding: 2rem 1.5rem 3rem;
-  }
-
-  .pillar {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 2rem 0;
-    column-gap: 0;
-  }
-
-  /* Preserve cascade: 01 → icon → Investigate → label → prose */
-  .portfolio .pillar-number {
-    order: 1;
-    font-size: 1.85rem;
-    margin: 0 0 0.5rem 0;
-  }
-
-  .pillar-icon {
-    order: 2;
-    width: 64px;
-    height: auto;
-    max-width: 100%;
-    object-fit: contain;
-    margin: 0 0 1rem 0;
-  }
-
-  .portfolio .pillar-action {
-    order: 3;
-    font-size: 1.55rem;
-    margin: 0 0 0.5rem 0;
-  }
-
-  .portfolio .pillars .pillar-title {
-    order: 4;
-    font-size: 0.68rem;
-    margin: 0 0 0.5rem 0;
-  }
-
-  .pillar-description {
-    order: 5;
-    font-size: 0.95rem;
-  }
-}
-
-
-
 /* =========================================
    CASE STUDY CARDS (Tall Columns)
    ========================================= */
@@ -187,11 +37,10 @@
   text-align: center;
 }
 
-.case-studies h2{
+.case-studies h2 {
   margin-bottom: 3rem;
   text-align: center;
 }
-
 
 .case-study-grid {
   display: grid;
@@ -201,31 +50,28 @@
   margin: 0 auto;
 }
 
-/* The Card */
 .case-card {
   display: flex;
   flex-direction: column;
   background-color: var(--color-slate-hint);
   border-radius: 2rem;
   overflow: hidden;
-  text-decoration: none; 
+  text-decoration: none;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
-/* Hover effect on the whole card */
 .case-card:hover,
 .case-card:focus-visible {
   transform: translateY(-8px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 }
 
-/* The "Hint of the design" Image */
 .case-image-wrapper {
   width: 100%;
-  height: 400px; /* Increased from 250px to make the columns taller */
+  height: 400px;
   overflow: hidden;
-  background-color: var(--color-slate-a20); 
+  background-color: var(--color-slate-a20);
   border-bottom: 3px solid var(--color-slate);
 }
 
@@ -237,10 +83,9 @@
 }
 
 .case-card:hover .case-image-wrapper img {
-  transform: scale(1.05); /* Gentle zoom on hover */
+  transform: scale(1.05);
 }
 
-/* The Text Content */
 .case-content {
   padding: 2rem 1.5rem;
   display: flex;
@@ -248,6 +93,7 @@
   flex-grow: 1;
   text-align: left;
 }
+
 .case-format {
   font-family: var(--font-ui);
   font-size: 0.75rem;
@@ -259,11 +105,10 @@
   display: block;
 }
 
-
 .case-content h3 {
   font-family: var(--font-display);
   color: var(--color-navy);
-  font-size: 1.6rem; 
+  font-size: 1.6rem;
   margin: 0 0 1rem 0;
   text-align: left;
 }
@@ -274,7 +119,7 @@
   font-size: 1rem;
   line-height: 1.5;
   margin: 0 0 2rem 0;
-  flex-grow: 1; 
+  flex-grow: 1;
 }
 
 .read-more {
@@ -284,44 +129,21 @@
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  margin-top: auto; /* Ensures the link sticks to the bottom of the text block */
+  margin-top: auto;
 }
 
 /* =========================================
-   PILLAR ICONS
-   ========================================= */
-.pillar-icon {
-  width: 150px; 
-  height: auto;
-  margin-bottom: 0.5rem; 
-  display: block;
-  position: relative;
-  z-index: 1; 
-}
-
-
-
-/* =========================================
-   MOBILE
+   MOBILE — Case studies only
+   (Editorial rows handle their own mobile)
    ========================================= */
 @media (max-width: 850px) {
   .case-study-grid {
-    grid-template-columns: 1fr; 
+    grid-template-columns: 1fr;
     gap: 2rem;
     padding: 0 1.5rem;
   }
+
   .case-image-wrapper {
-    height: 250px; /* Shorter on mobile so the user isn't scrolling forever */
-  }
-  .pillar-icon {
-  width: 40cqw;
-  height: auto;
-  align-self: center; 
-  }
-  .pillar .pillar-action {
-    font-size: 6cqw;
-    align-self: center; 
-    margin-bottom: 3rem;
+    height: 250px;
   }
 }
-

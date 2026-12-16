@@ -1,0 +1,137 @@
+/* =========================================
+   PORTFOLIO — Shared Editorial Rows
+   Icon positioned in left rail (out of flow)
+   ========================================= */
+
+/* --- Row container --- */
+.portfolio .editorial-column {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 3rem 0 3rem 15rem; /* 15rem left padding makes room for the icon rail */
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  background: transparent;
+  border: none;
+}
+
+/* Hairline between rows */
+.portfolio .editorial-column + .editorial-column {
+  border-top: 1px solid var(--ed-divider);
+}
+
+/* --- Icon in left rail (out of flow so it never stretches text) --- */
+.portfolio .editorial-icon {
+  position: absolute;
+  left: 0;
+  bottom: 3rem;               /* matches bottom padding = roots to paragraph bottom */
+  width: 11rem;
+  height: 185px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  display: block;
+  margin: 0;
+  opacity: 0.95;
+  filter: var(--ed-icon-filter, none);
+}
+
+/* --- 01 / 02 / 03 --- */
+.portfolio .editorial-number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1;
+  color: var(--ed-number);
+  margin: 0 0 0.2rem 0;
+  text-align: left;
+}
+
+/* --- Action word (Investigate / Energy) --- */
+.portfolio .editorial-action {
+  display: block;
+  font-family: var(--font-display);
+  color: var(--ed-title);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 1.3rem;
+  line-height: 1.1;
+  margin: 1rem 0 0 0;
+  text-align: left;
+}
+
+/* --- Small uppercase label --- */
+.portfolio .editorial-label {
+  display: block;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ed-label);
+  font-size: 0.76rem;
+  line-height: 1.3;
+  margin: 1rem 0 0.25rem 0;
+  text-align: left;
+}
+
+/* --- Description prose --- */
+.portfolio .editorial-description {
+  display: block;
+  font-family: var(--font-body);
+  color: var(--ed-prose);
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 62ch;
+  text-align: left;
+}
+
+/* =========================================
+   MOBILE — Stacked, centered icon + action
+   ========================================= */
+@media (max-width: 850px) {
+  .portfolio .editorial-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 1.25rem;
+  }
+
+  .portfolio .editorial-number {
+    order: 1;
+    font-size: 1.85rem;
+    margin: 0 0 0.75rem 0;
+  }
+
+  .portfolio .editorial-icon {
+    position: static;         /* back into normal flow on mobile */
+    order: 2;
+    width: 40cqw;
+    height: auto;
+    max-width: 180px;
+    align-self: center;
+    margin: 0 0 1.25rem 0;
+    object-position: center;
+  }
+
+  .portfolio .editorial-action {
+    order: 3;
+    font-size: clamp(1.2rem, 6cqw, 1.55rem);
+    align-self: center;
+    text-align: center;
+    margin: 0 0 1rem 0;
+  }
+
+  .portfolio .editorial-label {
+    order: 4;
+    font-size: 0.68rem;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .portfolio .editorial-description {
+    order: 5;
+    font-size: 0.95rem;
+  }
+}
