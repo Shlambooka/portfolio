@@ -1,89 +1,139 @@
 /* =========================================
+   LIBRARY PAGE COLUMN
+   ========================================= */
+.page-library .portfolio {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* =========================================
+   CHAPTER HEADINGS — Grey Parent Bar
+   Matches shelf width (720px), left tick
+   ========================================= */
+[class*="theme-"] h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-slate);
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-slate);
+  margin: 8rem auto 2rem auto;
+  padding: 0.5rem 0rem;
+  /* border-radius: 0.35rem; */
+  text-align: left;
+  max-width: 720px;
+  box-sizing: border-box;
+}
+
+/* =========================================
    1. BOOK STREAM CONTAINER
+   Centered 720px column, text left-aligned
    ========================================= */
 .book-stream {
-  margin-bottom: 3rem;
-  text-align: center;
-  border-radius: var(--radius-bubble);
-  background-color: var(--theme-bg);
+  max-width: 720px;
+  margin: 0 auto 4rem auto;
+  padding: 0;
+  text-align: left;
+  background-color: transparent;
+  border-radius: 0;
 }
 
 .book-stream h3 {
   font-family: var(--font-ui);
-  font-size: 1.8rem;
-  margin-top: 0;
-  margin-bottom: 2rem;
-  padding-top: 3rem;
-  color: var(--theme-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-navy);
+  margin: 0 0 0.5rem 0;
+  text-align: left;
 }
 
 .book-stream .tagline {
-  font-family: var(--font-ui);
+  font-family: var(--font-body);
   color: var(--color-slate);
-  font-size: 1.05rem;
-  line-height: 1.5;
-  max-width: 600px;
-  margin: -1rem auto 2rem auto;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  max-width: 58ch;
+  margin: 0 0 1.75rem 0;
+  text-align: left;
 }
 
 /* =========================================
-   2. THE TOGGLE BUTTON
+   2. THE TOGGLE BUTTON — Thin Orange Bar
+   White text, borderless, no chevron
    ========================================= */
-.book-toggle {
-  margin: 2rem 0 0 0;
-  padding: 1.5rem 2rem;
+.book-toggle,
+summary.book-toggle,
+[class*="theme-"] summary.book-toggle {
+  display: block;
+  width: 100%;
+  margin: 1rem 0 0 0;
+  padding: 0.35rem 1rem;
+  background-color: var(--color-slate-hint);
+  color: #ffffff;
   font-family: var(--font-ui);
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   text-align: center;
-  border-radius: 0 0 var(--radius-bubble) var(--radius-bubble);
-  display: block; 
-  transition: background-color 0.3s ease, color 0.3s ease;
-  -webkit-tap-highlight-color: transparent;
-  background-color: var(--theme-btn-bg);
-  color: var(--theme-toggle-text);
   cursor: pointer;
   list-style: none;
+  border: none;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
 }
 
 .book-toggle::-webkit-details-marker { display: none; }
 
 [class*="theme-"] summary.book-toggle .closed-text,
 [class*="theme-"] summary.book-toggle .open-text {
-  color: var(--theme-toggle-text);
+  color: var(--color-navy);
 }
 
 @media (hover: hover) {
   [class*="theme-"] summary.book-toggle:hover {
-    background-color: var(--theme-btn-hover); 
+    background-color: var(--color-orange);
   }
   [class*="theme-"] summary.book-toggle:hover .closed-text,
   [class*="theme-"] summary.book-toggle:hover .open-text {
-    color: var(--theme-toggle-hover-text); 
+    color: #ffffff;
   }
+}
+
+.book-stream details {
+  align-items: stretch;
 }
 
 /* =========================================
    3. THE BOOK GRID (Desktop)
+   Fills the 720px stream width evenly
    ========================================= */
 .book-grid {
   display: grid;
-  grid-template-columns: repeat(4, 160px);
-  gap: 2rem;
-  justify-content: center;
-  justify-items: center;
-  max-width: 1000px;
-  margin: 0 auto;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.75rem;
+  width: 100%;
+  margin: 0;
 }
 
 .book-grid img {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 2 / 3;
+  height: auto;
   object-fit: cover;
   object-position: center;
   display: block;
-  border-radius: 6px;
-  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  border: 1px solid var(--color-slate-a20);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   transition: transform 0.3s ease;
   filter: grayscale(100%);
 }
@@ -98,73 +148,44 @@
    4. MOBILE LAYOUT
    ========================================= */
 @media (max-width: 850px) {
-  .book-stream {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+  .page-library .portfolio {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
   }
 
-  .book-toggle {
-    margin-left: -1.5rem;
-    margin-right: -1.5rem;
+  [class*="theme-"] h2 {
+    font-size: 1rem;
+    margin: 3rem auto 1.5rem auto;
   }
-  
+
+  .book-stream {
+    margin-bottom: 4rem;
+    padding-left: 0.5rem;
+  }
+
   .book-grid {
-    grid-template-columns: repeat(2, 1fr); 
+    grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
     padding: 0;
-    max-width: 400px; 
-    margin: 0 auto;
   }
-    
-  /* Hide the 3rd and 4th books on mobile */
+
   .book-stream > .book-grid > img:nth-child(n+3) { display: none; }
-  
-  /* Show all books when expanded */
   .book-stream details .book-grid > img:nth-child(n+1) { display: block; }
 
   .book-stream details .book-grid {
-    padding-top: 1rem; 
+    padding-top: 1rem;
     padding-bottom: 2rem;
   }
-}
 
-/* =========================================
-   5. CHAPTER HEADINGS (The Pills)
-   ========================================= */
-[class*="theme-"] h2 {
-  font-family: var(--font-display);
-  font-size: 2.2rem; 
-  color: #ffffff;
-  background-color: var(--theme-heading); 
-  padding: 1rem 2.5rem; 
-  border-radius: 15px; /* This creates the pill/sticker shape */
-  display: table; 
-  margin: 8rem auto 0 auto; 
-  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1); /* The physical sticker shadow */
-  position: relative;
-  text-align: center;
-  z-index: 10; 
-}
-
-/* Pulls the book stream up under the heading */
-[class*="theme-"] h2 + .book-stream {
-  margin-top: -2.25rem; 
-  padding-top: 2.25rem; 
-}
-
-/* Mobile adjustments for the pills */
-@media (max-width: 850px) {
-  .portfolio [class*="theme-"] h2 {
-    font-size: 1.6rem; 
-    padding: 1.2rem 2rem; 
-    margin: 8rem auto 0 auto;
-    text-align: center;
-    position: relative;
-    z-index: 10;
+  .book-toggle,
+  summary.book-toggle,
+  [class*="theme-"] summary.book-toggle {
+    padding: 0.3rem 0.75rem;
+    font-size: 0.64rem;
   }
 
-  .portfolio [class*="theme-"] h2 + .book-stream {
-    margin-top: -2.25rem; 
-    padding-top: 2.25rem; 
-  }
+  .book-stream .tagline {
+  margin: 0 0 2rem 0;
+}
+
 }
