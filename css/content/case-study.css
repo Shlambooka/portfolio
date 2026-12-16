@@ -1,5 +1,6 @@
 /* =========================================
    CASE STUDY PAGE & CONTAINER
+   Editorial typography inside the white card
    ========================================= */
 .case-study-page {
   padding: 6rem 1.5rem;
@@ -21,7 +22,10 @@
 .back-link {
   display: inline-block;
   font-family: var(--font-ui);
-  font-weight: 600;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
   color: var(--color-slate);
   text-decoration: none;
   margin-bottom: 3rem;
@@ -31,22 +35,30 @@
 .back-link:hover,
 .back-link:focus-visible {
   color: var(--color-orange);
-  transform: translateX(-5px);
+  transform: translateX(-4px);
 }
 
 /* =========================================
-   CASE HEADER
+   CASE HEADER — editorial h1 + subtitle
    ========================================= */
 .case-header {
   margin-bottom: 4rem;
-  border-bottom: 2px solid var(--color-slate-a20);
-  padding-bottom: 2rem;
+  padding-bottom: 0;     
+  border-bottom: none;
+}
+.case-step + .case-step {
+  border-top: 1px solid var(--color-slate-a20);
+  margin-top: 5rem;
+}
+.case-step {
+  margin-bottom: 0;   /* spacing now comes from the margin-top of the next step */
 }
 
 .case-study-container h1 {
   font-family: var(--font-display);
-  font-size: 3.5rem;
-  color: var(--color-navy);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--color-orange-light);
   margin: 0 0 1rem 0;
   line-height: 1.1;
   text-align: left;
@@ -54,7 +66,7 @@
 
 .case-study-container .case-subtitle {
   font-family: var(--font-ui);
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   color: var(--color-slate);
   font-weight: 300;
   margin: 0;
@@ -74,18 +86,18 @@
   font-family: var(--font-ui);
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--color-navy);
-  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: var(--color-slate);
+  font-size: 0.76rem;
   margin-bottom: 1.5rem;
   display: block;
 }
 
 .case-step p {
   font-family: var(--font-body);
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: var(--color-ink);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-slate);
   margin-bottom: 1.5rem;
 }
 
@@ -93,12 +105,17 @@
   width: 100%;
   border-radius: 1rem;
   margin: 0 0 0.5rem 0;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-slate-a20); 
   display: block;
 }
 
+.page-skill-study .case-step img {
+  border: none;
+}
+
 /* =========================================
-   CASE STUDY STEP HEADER (Grid Layout)
+   STEP HEADER — number + action + watermark icon
+   Matches editorial-action / editorial-number scale
    ========================================= */
 .step-header {
   display: grid;
@@ -115,10 +132,10 @@
   grid-row: 1;
   display: block;
   font-family: var(--font-display);
-  font-size: 3.5rem;
-  color: var(--color-slate-a20);
+  font-size: 2.25rem;
+  color: var(--color-slate-a30);
   line-height: 1;
-  margin: 0 0 0.5rem 0;
+  margin: 0 0 0.2rem 0;
   position: relative;
   z-index: 1;
 }
@@ -127,8 +144,11 @@
   grid-column: 1;
   grid-row: 2;
   font-family: var(--font-display);
-  font-size: 2.5rem;
-  color: var(--color-orange);
+  font-size: 1.3rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-navy);
   margin: 0;
   text-align: left;
   position: relative;
@@ -151,76 +171,107 @@
 }
 
 /* =========================================
-   DOCUMENT BANNER
+   DOCUMENT BANNER — editorial callout
+   No black plate; hairline + ghost button
    ========================================= */
 .document-banner {
-  background-color: #000000;
-  border-radius: 2rem;
-  padding: 4rem 2rem;
+  background-color: transparent;
+  border-bottom: 1px solid var(--color-slate-a20);
+  border-radius: 0;
+  padding: 2.5rem 0;
   text-align: center;
   margin: 4rem 0;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 1.5rem;
 }
 
-.case-step .document-banner .banner-title {
-  font-family: 'Montserrat', var(--font-ui);
-  color: #ffffff;
-  font-size: 3rem;
-  font-weight: 600;
+.banner-label {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-slate);
   margin: 0;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
 }
 
-.banner-subtitle {
-  font-family: 'Montserrat', var(--font-ui);
-  color: #ffffff;
-  font-size: 2rem;
-  font-weight: 300;
-  margin: 0.5rem 0 2.5rem 0;
-  line-height: 1.2;
-}
-
-.ghost-button {
+/* Ghost button inside the banner — navy hairline on white */
+.document-banner .ghost-button {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   font-family: var(--font-ui);
-  color: white;
-  font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-navy);
+  background-color: transparent;
   text-decoration: none;
-  padding: 0.75rem 2rem;
-  border: 2px solid white;
-  border-radius: 50px;
-  transition: all 0.2s ease;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid var(--color-navy);
+  border-radius: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.ghost-button:hover,
-.ghost-button:focus-visible {
-  background-color: white;
-  color: black;
+.document-banner .ghost-button:hover,
+.document-banner .ghost-button:focus-visible {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  border-color: var(--color-navy);
 }
 
-.ghost-button:focus-visible {
-  outline: 3px solid var(--color-pale-blue);
+.document-banner .ghost-button:focus-visible {
+  outline: 2px solid var(--color-navy);
   outline-offset: 4px;
 }
 
-.ghost-button .arrow {
-  font-size: 1.1rem;
+.document-banner .ghost-button .arrow {
+  color: inherit;
+  font-size: 1rem;
   line-height: 1;
-  position: relative;
   display: inline-block;
-  transform: translateY(0.1rem);
+  transform: translateY(0.05rem);
+}
+
+/* Book cover thumbnail inside the document banner */
+.document-banner .banner-cover {
+  display: block;
+  max-width: 200px;
+  max-height: 260px;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0.25rem;
+  border: 1px solid var(--color-slate-a20);
+}
+
+.banner-cover-link {
+  display: inline-block;
+  line-height: 0;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.banner-cover-link:hover,
+.banner-cover-link:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+  outline: none;
+}
+
+.banner-cover-link:focus-visible .banner-cover {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 4px;
 }
 
 /* =========================================
-   COMIC GALLERY GRID
+   COMIC GALLERY GRID (unchanged)
    ========================================= */
 .comic-gallery {
   margin: 4rem auto;
@@ -256,7 +307,7 @@
   width: 100%;
   height: auto;
   border-radius: 1rem;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-slate-a20);
   display: block;
 }
 
@@ -269,7 +320,7 @@
 }
 
 /* =========================================
-   COMIC MODAL & CROSSFADE STACK
+   COMIC MODAL & CROSSFADE STACK (unchanged)
    ========================================= */
 .comic-modal {
   position: fixed;
@@ -330,7 +381,7 @@
 }
 
 /* =========================================
-   NAVIGATION & CLOSE BUTTONS
+   NAVIGATION & CLOSE BUTTONS (unchanged)
    ========================================= */
 .comic-close {
   position: absolute;
@@ -386,7 +437,7 @@
 }
 
 /* =========================================
-   COMIC END CARD
+   COMIC END CARD (unchanged)
    ========================================= */
 .comic-end-card {
   position: absolute;
@@ -447,15 +498,19 @@
   }
 
   .case-study-container h1 {
-    font-size: 3rem;
+    font-size: 1.85rem;
   }
 
   .case-study-container .case-subtitle {
-    font-size: 1.1rem;
+    font-size: 1rem;
   }
 
   .case-study-container .case-step h2 {
-    font-size: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .case-step .step-number {
+    font-size: 1.85rem;
   }
 
   .case-step .step-icon {
@@ -499,15 +554,12 @@
   }
 }
 
-
 /* =========================================
-   POSTER PAGE & FINAL PIECE
+   POSTER PAGE & FINAL PIECE (unchanged)
    ========================================= */
-
-/* The container for the final piece */
 .final-piece-step {
   text-align: center;
-  border-top: 2px solid var(--color-slate-a20, #eee); /* Uses your site's color variable, falls back to light grey */
+  border-top: 1px solid var(--color-slate-a20, #eee);
   padding-top: 3rem;
   margin-top: 4rem;
 }
@@ -517,10 +569,9 @@
   font-size: 2.5rem;
   color: var(--color-orange);
   margin-bottom: 1.5rem;
-  border-bottom: none; /* Ensures it overrides the default step header style */
+  border-bottom: none;
 }
 
-/* The lightbox trigger button */
 .poster-lightbox-trigger {
   background: none;
   border: none;
@@ -531,20 +582,18 @@
   position: relative;
   border-radius: 1rem;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Keyboard and Hover states for the button */
 .poster-lightbox-trigger:hover,
 .poster-lightbox-trigger:focus-visible {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-  outline: 3px solid var(--color-turquoise, #4ecdc4); /* Matches your site's focus states */
+  outline: 3px solid var(--color-turquoise, #4ecdc4);
   outline-offset: 4px;
 }
 
-/* The preview image itself */
 .poster-preview-img {
   width: 100%;
   height: auto;
@@ -556,7 +605,6 @@
   transform: scale(1.03);
 }
 
-/* The overlay text on top of the poster */
 .poster-overlay {
   position: absolute;
   top: 0;
@@ -584,10 +632,9 @@
   background: rgba(0, 0, 0, 0.7);
   padding: 0.75rem 1.5rem;
   border-radius: 50px;
-  backdrop-filter: blur(4px); /* Gives it a nice frosted glass look */
+  backdrop-filter: blur(4px);
 }
 
-/* The text below the poster */
 .poster-caption {
   margin-top: 1.5rem;
   font-family: var(--font-body, 'Open Sans', sans-serif);
@@ -599,10 +646,9 @@
   font-size: 1rem;
 }
 
-/* Mobile adjustments */
 @media (max-width: 850px) {
   .poster-overlay {
-    opacity: 1; /* Keep visible on mobile since there is no hover */
+    opacity: 1;
     background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 40%);
     align-items: flex-end;
     padding-bottom: 2rem;
@@ -618,61 +664,76 @@
 /* =========================================
    HIDE LIGHTBOX ARROWS FOR SINGLE IMAGES
    ========================================= */
-/* This targets ONLY the lightbox with the 'lightbox--single' class */
 .lightbox--single .lightbox-prev,
 .lightbox--single .lightbox-next {
   display: none !important;
 }
 
-
 /* =========================================
    POSTER HIGH-RES CALL TO ACTION
+   Editorial square button (matches Award link)
    ========================================= */
-
-/* Spacing for the wrapper */
 .poster-cta {
   margin-top: 2rem;
   margin-bottom: 2rem;
 }
 
-/* 
-   Recolor the ghost button to work on the white case study background. 
-   We use .case-study-container to ensure this only applies to the white cards, 
-   protecting your black .document-banner buttons.
-*/
 .case-study-container .poster-cta .ghost-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
   color: var(--color-navy);
-  border-color: var(--color-navy);
+  background-color: transparent;
+  text-decoration: none;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid var(--color-navy);
+  border-radius: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-/* The Hover State */
 .case-study-container .poster-cta .ghost-button:hover,
 .case-study-container .poster-cta .ghost-button:focus-visible {
   background-color: var(--color-navy);
   color: var(--color-white);
+  border-color: var(--color-navy);
 }
 
-/* Fix the arrow color so it turns white on hover alongside the text */
-.case-study-container .poster-cta .ghost-button:hover .arrow,
-.case-study-container .poster-cta .ghost-button:focus-visible .arrow {
-  color: var(--color-white); 
+.case-study-container .poster-cta .ghost-button:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 4px;
+}
+
+.case-study-container .poster-cta .ghost-button .arrow {
+  color: inherit;
+  font-size: 1rem;
+  line-height: 1;
+  display: inline-block;
+  transform: translateY(0.05rem);
 }
 
 /* =========================================
-   REFERENCES SECTION
+   REFERENCES SECTION — editorial label style
    ========================================= */
 .case-references {
   margin-top: 4rem;
   padding-top: 2rem;
-  border-top: 2px solid var(--color-slate-a20, #eee);
+  border-top: 1px solid var(--color-slate-a20, #eee);
 }
 
 .case-references h2 {
-  font-family: var(--font-ui);
-  font-size: 1.1rem;
-  color: var(--color-slate);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.14em;
+  color: var(--color-navy);
+  border-bottom: 1px solid var(--color-navy);
+  padding-bottom: 0.5rem;
   margin-bottom: 1.5rem;
 }
 
@@ -681,7 +742,7 @@
   font-size: 0.9rem;
   color: var(--color-slate);
   line-height: 1.6;
-  padding-left: 1.5rem; /* Indents the numbers nicely */
+  padding-left: 1.5rem;
 }
 
 .reference-list li {
@@ -689,11 +750,10 @@
   padding-left: 0.5rem;
 }
 
-/* Style the links to match your site's aesthetic */
 .reference-list a {
   color: var(--color-turquoise-dark);
   text-decoration: none;
-  word-break: break-all; /* Prevents long URLs from breaking the layout on mobile */
+  word-break: break-all;
   transition: color 0.2s ease;
 }
 
@@ -702,3 +762,5 @@
   color: var(--color-orange);
   text-decoration: underline;
 }
+
+

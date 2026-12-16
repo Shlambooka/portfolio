@@ -216,3 +216,56 @@
     font-size: 0.68rem;
   }
 }
+
+
+
+/* FOR IF YOU WANT TO PRINT THE RESUME */
+
+@media print {
+  header,
+  .scene,
+  .resume-bottom-scene,
+  .reading-closing,
+  .skip-link {
+    display: none !important;
+  }
+
+  body,
+  .page-column {
+    background: white !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .portfolio,
+  .resume-content {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .resume-content h2,
+  .resume-content h3,
+  .resume-content h4,
+  .resume-content p,
+  .resume-content li,
+  .resume-content a {
+    color: #000 !important;
+  }
+
+  .resume-content h2 {
+    border-bottom: 1px solid #000 !important;
+  }
+
+  .resume-content a {
+    text-decoration: none !important;
+  }
+
+  /* Prevent awkward breaks inside job entries */
+  .job-header,
+  .job-role,
+  .resume-section > div {
+    break-inside: avoid;
+  }
+}
