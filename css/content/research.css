@@ -1,165 +1,181 @@
 /* =========================================
-   PILLARS — Single Block Interlocking Arrows
+   PILLARS — Navy BG, Centered + Spaced
    ========================================= */
 
 .pillars {
-  padding: 0 0 6cqw 0; 
+  padding: 0 0 5rem 0;
   max-width: 1200px;
   margin: 0 auto;
 }
 
-.pillars h1, .pillars h2 { text-align: center; }
-.pillars h2 { margin-bottom: 3rem; }
+.pillars h1,
+.pillars h2 { text-align: center; }
 
-/* --- Master Container --- */
+.pillars h2 {
+  margin-bottom: 3.5rem;
+  font-size: 1.1rem;
+  letter-spacing: 0.01em;
+}
+
+/* --- Transparent stack, centered narrower measure --- */
 .pillars-grid {
   display: flex;
-  flex-wrap: wrap;
-  flex-direction: row;
-  border-radius: 2rem;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-  overflow: hidden;
-  background-color: var(--color-yellow-hint); /* Fallback */
+  flex-direction: column;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
-/* --- Card Base --- */
+/* --- Row: wider gap, vertically centered --- */
 .pillar {
   position: relative;
-  flex: 1 1 0; 
-  display: flex;
-  flex-direction: column;
-  background-color: var(--pillar-bg);
-  padding: 3.5rem 2.5rem; 
-  min-width: 0;
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  grid-template-rows: auto auto auto auto;
+  column-gap: 7rem; /* more breathing room between icon and text */
+  align-items: center; /* visually centers icon with the text block */
+  background: transparent;
+  padding: 3rem 0;
+  border: none;
 }
 
-/* --- Typography --- */
+.pillar + .pillar {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.pillar::before,
+.pillar::after { content: none; }
+
+/* --- Icon: centered inside a fixed square rail --- */
+.pillar-icon {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+  justify-self: center;
+  align-self: center;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  margin: 0;
+  display: block;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  object-fit: contain;
+  opacity: 0.9;
+  filter: brightness(0) invert(1);
+}
+
+/* --- Number --- */
 .portfolio .pillar-number {
-  position: relative;
-  z-index: 1;
+  grid-column: 2;
+  grid-row: 1;
   display: block;
   font-family: var(--font-display);
-  font-size: 3.2rem;
-  line-height: 0.9;
-  color: var(--color-orange-light);
-  margin-bottom: 1.25rem;
+  font-size: 2.25rem;
+  color: rgba(255, 255, 255, 0.28);
+  line-height: 1;
+  margin: 0 0 0.2rem 0;
   text-align: left;
 }
 
-.portfolio .pillars .pillar-title {
-  position: relative;
-  z-index: 1;
+/* --- Action word: bright white Bevan --- */
+.portfolio .pillar-action {
+  grid-column: 2;
+  grid-row: 2;
   display: block;
-  font-family: var(--font-ui); 
-  font-weight: 700; 
-  text-transform: uppercase; 
-  letter-spacing: 1px;
-  color: var(--color-navy); 
-  font-size: 1rem; 
-  line-height: 1.2;
-  margin: 0 0 0.5rem 0; /* Decreased from 1.5rem to 0.5rem to pull the text up */
+  font-family: var(--font-display);
+  color: #ffffff;
+  font-size: clamp(1.85rem, 2.2vw, 2.25rem);
+  line-height: 1.1;
+  margin: 0 0 0.75rem 0;
   text-align: left;
 }
 
+/* --- Label --- */
+.portfolio .pillars .pillar-title {
+  grid-column: 2;
+  grid-row: 3;
+  display: block;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.76rem;
+  line-height: 1.3;
+  margin: 0 0 0.6rem 0;
+  text-align: left;
+}
+
+/* --- Description --- */
 .pillar-description {
-  position: relative;
-  z-index: 1;
+  grid-column: 2;
+  grid-row: 4;
+  display: block;
   font-family: var(--font-body);
-  color: var(--color-ink);
-  font-size: 1.05rem;
-  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1rem;
+  line-height: 1.65;
   margin: 0;
-  flex-grow: 1;
+  max-width: 62ch;
+  text-align: left;
 }
 
 /* =========================================
-   DESKTOP SHAPES & OVERLAPS
-   ========================================= */
-
-/* 1. First Block: Sticks out to the right */
-.pillar--research {
-  clip-path: polygon(0 0, calc(100% - 2.5rem) 0, 100% 50%, calc(100% - 2.5rem) 100%, 0 100%);
-  border-radius: 2rem 0 0 2rem;
-  padding-right: 4rem; 
-}
-
-/* 2. Second Block: Indent on left, sticks out on right */
-.pillar--visual {
-  clip-path: polygon(0 0, calc(100% - 2.5rem) 0, 100% 50%, calc(100% - 2.5rem) 100%, 0 100%, 2.5rem 50%);
-  margin-left: -2.5rem; 
-  padding-left: 4rem;   
-  padding-right: 4rem;  
-  border-radius: 0;
-  z-index: 2; 
-}
-
-/* 3. Third Block: Indent on left, flat right */
-.pillar--mobilization {
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 2.5rem 50%);
-  margin-left: -2.5rem; 
-  padding-left: 4rem;
-  border-radius: 0 2rem 2rem 0;
-  z-index: 3; 
-}
-
-/* =========================================
-   PILLAR THEMES
-   ========================================= */
-.pillar--research { --pillar-bg: var(--color-yellow-hint); }
-.pillar--visual { --pillar-bg: var(--color-yellow); }
-.pillar--mobilization { --pillar-bg: var(--color-yellow-dark); }
-
-/* =========================================
-   MOBILE (Resets to clean vertical stack)
+   MOBILE — Stacked: Icon above text
    ========================================= */
 @media (max-width: 850px) {
   .pillars {
-    padding: 3rem 1.5rem 4rem;
+    padding: 2rem 1.5rem 3rem;
   }
 
-  .pillars-grid {
-    flex-direction: column;
-  }
-
-  /* Strip away the desktop overlaps and shapes */
   .pillar {
-    clip-path: none !important;
-    margin-left: 0 !important;
-    padding: 2.5rem 1.5rem !important;
-    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 0;
+    column-gap: 0;
   }
 
-  /* Re-apply rounded corners to the top and bottom of the stack */
-  .pillar--research { border-radius: 2rem 2rem 0 0; }
-  .pillar--mobilization { border-radius: 0 0 2rem 2rem; }
+  /* Preserve cascade: 01 → icon → Investigate → label → prose */
+  .portfolio .pillar-number {
+    order: 1;
+    font-size: 1.85rem;
+    margin: 0 0 0.5rem 0;
+  }
 
-  /* FIXED: Target the action word to be smaller on mobile */
-  .portfolio .pillar-action { font-size: 1.5rem; } 
-  .pillar-title { font-size: 0.85rem; } /* Make the subtitle smaller */
-  .pillar-number { font-size: 2.4rem; }
-}
+  .pillar-icon {
+    order: 2;
+    width: 64px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0 0 1rem 0;
+  }
 
-
-/* =========================================
-   PILLAR ACTION WORD (Investigate/Explain/Apply)
-   ========================================= */
-.portfolio .pillar-action {
-  position: relative;
-  z-index: 1;
-  font-family: var(--font-display); /* Bevan */
-  color: var(--color-orange);
-  font-size: clamp(2rem, 2.5vw, 2.5rem);
-  line-height: 1.2;
-  margin: 0 0 1.25rem 0; /* Less space at the bottom */
-  text-align: left;
-}
-
-/* Mobile adjustment for the action word */
-@media (max-width: 850px) {
   .portfolio .pillar-action {
-    font-size: 1.1rem;
+    order: 3;
+    font-size: 1.55rem;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .portfolio .pillars .pillar-title {
+    order: 4;
+    font-size: 0.68rem;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .pillar-description {
+    order: 5;
+    font-size: 0.95rem;
   }
 }
+
+
 
 /* =========================================
    CASE STUDY CARDS (Tall Columns)
