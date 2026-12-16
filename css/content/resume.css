@@ -1,92 +1,218 @@
-/*#region RESUME STYLES */
-.page-resume .resume-content {
-  position: relative;
-  z-index: 1; 
-  padding: 4rem 2rem;
-  border-radius: 2rem;
-  max-width: 1000px;
-  margin-left: auto;
-  margin-right: auto;
+/* =========================================
+   RESUME PAGE — Editorial on White
+   Shared shell lives in css/portfolio.css
+   ========================================= */
+
+/* --- Page header variables --- */
+.page-resume .portfolio {
+  --page-title:    var(--color-orange-light);
+  --page-subtitle: var(--color-slate);
 }
 
-.resume-content {
-  padding-top: 6rem; 
-  padding-left: 2rem;
-  padding-right: 2rem;
-  padding-bottom: 4rem;
-  max-width: 900px; 
-  margin: 0 auto;
+/* Title "Nicole Nascimento MSc BMC" */
+.page-resume .portfolio h1 {
+  font-family: var(--font-display);
+  color: var(--page-title);
+  font-size: 2.5rem;
+  line-height: 1.1;
+  font-weight: 400;
+  margin: 0 0 1rem 0;
 }
-.resume-content h1 {
-  color: var(--color-turquoise);
-  font-size: 3.25rem;
-  margin-bottom: 0.5rem;
-  font-weight: 100;
-}
-.resume-content h1 span {
-  font-size: 1.2rem;
-  color: var(--color-slate); 
-}
-.resume-content ul {
+
+.page-resume .portfolio h1 span {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
   color: var(--color-slate);
-  margin-top: 0;
-  margin-bottom: 1.5rem;
-  list-style-type: none;  
-  padding-left: 1.8rem;
+  vertical-align: middle;
+  margin-left: 0.75rem;
 }
-.resume-content li strong {
-  color: var(--color-turquoise);
-  font-weight: 600;
+
+/* --- Resume container --- */
+.page-resume .resume-content {
+  max-width: 720px;
+  margin: 3rem auto 4rem auto;
+  padding: 0;
+  text-align: left;
 }
-.resume-section {
-  margin-bottom: 3rem; 
-}
-.resume-section h2 {
-  color: var(--color-turquoise);
-  font-size: 2.25rem;
-  font-weight: 100;
-  border-bottom: 2px solid var(--color-turquoise); 
-  padding-bottom: 0.3rem;
-  margin-bottom: 1.5rem;
-}
-.resume-content h3 {
-  color: var(--color-orange);
-  margin-top: 0;
-  margin-bottom: 0.2rem;
-}
-.resume-content h4 {
-  color: var(--color-turquoise);
-  margin-top: 0;
-  margin-bottom: 0.2rem;
-}
-.resume-content p,
-.resume-content li {
+
+.page-resume .resume-content p {
+  font-family: var(--font-body);
   color: var(--color-slate);
-  line-height: 1.6; 
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0 0 1.25rem 0;
 }
-.resume-content p span {
-  font-size: 1.2rem;
+
+.page-resume .resume-content p span {
   font-weight: 600;
   color: var(--color-orange);
+  font-size: 1rem;
 }
-.job-header {
+
+/* --- Section chapter bars (SKILLS / PROFESSIONAL EXPERIENCE / EDUCATION) --- */
+.page-resume .resume-content h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-navy);
+  background-color: transparent;
+  border-bottom: 1px solid var(--color-navy);
+  margin: 4rem 0 2rem 0;
+  padding: 0.5rem 0;
+  text-align: left;
+  max-width: none;
+}
+
+.page-resume .resume-content > .resume-section:first-of-type h2 {
+  margin-top: 2.5rem;
+}
+
+/* --- Primary anchors: Company / Degree / Skill Category (h3) ---
+   Orange uppercase UI label — anchors the section */
+.page-resume .resume-content h3 {
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-orange);
+  line-height: 1.35;
+  margin: 0 0 0.4rem 0;
+  text-align: left;
+}
+
+/* --- Supporting sub-headings: Roles / Sub-sections (h4) ---
+   Slate uppercase UI label */
+.page-resume .resume-content h4 {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-ink);
+  line-height: 1.4;
+  margin: 0 0 0.5rem 0;
+  text-align: left;
+}
+
+/* --- Job / Degree header row (orange title + slate dates) --- */
+.page-resume .resume-content .job-header {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin-bottom: 0.5rem;
+  gap: 1.5rem;
+  margin-bottom: 0.35rem;
 }
-.job-institution {
-  font-weight: 600;
-  color: var(--color-turquoise); 
-  margin-top: -0.5rem; 
-}
-.role-dates {
-  font-size: 0.9rem;
-  color: var(--color-slate);
+
+.page-resume .resume-content .role-dates {
   font-family: var(--font-ui);
-  font-weight: normal;
-  margin-left: 0.5rem; 
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-slate);
+  flex-shrink: 0;
+  margin-left: 0;
+  white-space: nowrap;
 }
-/*#endregion RESUME STYLES */
 
+/* --- Institution / Location under degrees --- */
+.page-resume .resume-content .job-institution {
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-slate);
+  margin: 0 0 0.85rem 0;
+}
 
+/* --- Spacing between entries --- */
+.page-resume .resume-content .resume-section > div {
+  margin-bottom: 2.25rem;
+}
+
+.page-resume .resume-content .job-role {
+  margin-bottom: 1.5rem;
+}
+
+/* --- Lists --- */
+.page-resume .resume-content ul {
+  list-style-type: none;
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 1.25rem 0;
+}
+
+.page-resume .resume-content li {
+  font-family: var(--font-body);
+  color: var(--color-slate);
+  font-size: 1rem;
+  line-height: 1.65;
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+.page-resume .resume-content li::before {
+  content: "—";
+  position: absolute;
+  left: -1.25rem;
+  color: var(--color-slate-a30);
+}
+
+.page-resume .resume-content li strong {
+  color: var(--color-navy);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  margin-right: 0.15em;
+}
+
+.page-resume .resume-content em {
+  font-family: var(--font-body);
+  font-style: italic;
+  color: var(--color-slate);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+/* --- Mobile --- */
+@media (max-width: 850px) {
+  .page-resume .portfolio h1 {
+    font-size: 1.85rem;
+  }
+  .page-resume .portfolio h1 span {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.5rem;
+    font-size: 0.7rem;
+  }
+  .page-resume .resume-content {
+    padding: 0 1.25rem;
+    margin: 2rem auto 3rem auto;
+  }
+  .page-resume .resume-content h2 {
+    font-size: 1rem;
+    margin: 3rem 0 1.5rem 0;
+  }
+  .page-resume .resume-content h3 {
+    font-size: 0.85rem;
+  }
+  .page-resume .resume-content h4 {
+    font-size: 0.7rem;
+  }
+  .page-resume .resume-content .job-header {
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+  .page-resume .resume-content .role-dates {
+    font-size: 0.68rem;
+  }
+}

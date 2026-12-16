@@ -65,7 +65,7 @@
   .page-design .portfolio      { margin-top: 0rem; }
   .page-access .portfolio      { margin-top: 0rem; }
   .page-awards .portfolio      { margin-top: -10rem; }
-  .page-resume .resume-content { margin-top: -30rem; }
+  .page-resume .portfolio      { margin-top: -22rem; }
 }
 
 /* 2. MID-SIZE (Tablets / Small Laptops 851px to 1199px) */
@@ -75,7 +75,7 @@
   .page-design .portfolio      { margin-top: -8rem; }
   .page-access .portfolio      { margin-top: -4rem; }
   .page-awards .portfolio      { margin-top: -15rem; }
-  .page-resume .resume-content { margin-top: -27rem; }
+  .page-resume .portfolio { margin-top: -27rem; }
 }
 
 /* 3. STANDARD DESKTOP (1200px to 1599px) */
@@ -85,7 +85,7 @@
   .page-design .portfolio      { margin-top: -12rem; }
   .page-access .portfolio      { margin-top: -6rem; }
   .page-awards .portfolio      { margin-top: -20rem; }
-  .page-resume .resume-content { margin-top: -36rem; }
+  .page-resume .portfolio { margin-top: -36rem; }
 }
 
 /* 4. LARGE MONITORS (1600px and up) */
@@ -95,7 +95,7 @@
   .page-design .portfolio      { margin-top: -16rem; }
   .page-access .portfolio      { margin-top: -12rem; }
   .page-awards .portfolio      { margin-top: -30rem; }
-  .page-resume .resume-content { margin-top: -36rem; }
+  .page-resume .portfolio { margin-top: -36rem; }
 }
 
 
