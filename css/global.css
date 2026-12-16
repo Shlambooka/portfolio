@@ -351,20 +351,29 @@ details[open] .open-text   { display: inline-block; }
 .award-link {
   display: inline-block;
   font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
   color: white;
-  font-weight: 600;
-  font-size: 1rem;
   text-decoration: none;
-  padding: 0.75rem 1.5rem;
-  border: 2px solid white;
-  border-radius: 50px; 
-  transition: all 0.2s ease;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 0;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .award-link:hover,
 .award-link:focus-visible {
   background-color: white;
-  color: var(--color-orange); /* Turns orange when hovered */
+  color: var(--color-orange);
+  border-color: white;
+}
+
+.award-link:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 4px;
 }
 
 
@@ -496,7 +505,7 @@ html {
   .closing-statement { font-size: 1.8rem; }
   .closing-subtext { font-size: 1rem; margin-top: 1rem; }
   .btn-wrapper { margin-top: 0; }
-  .adventure-btn { font-size: 1rem; padding: 0.8rem 1.5rem; }
+  .adventure-btn { font-size: 0.78rem; padding: 0.85rem 1.5rem; }
   .copyright { margin-top: 2.5rem; }
   .footer-frog {
     width: 150px;
@@ -515,41 +524,43 @@ html {
 .adventure-btn {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  background-color: var(--color-white);
-  color: var(--color-orange);
+  gap: 0.75rem;
+  background-color: transparent;
+  color: var(--color-white);
   font-family: var(--font-ui);
-  font-weight: 700; /* Made bolder to match your UI text */
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
   text-decoration: none;
-  padding: 1.25rem 2.5rem; /* Slightly more vertical padding */
-  border-radius: 2rem; /* Matches your .case-card and .stat-hero */
-  font-size: 1.1rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Soft, deep shadow like your cards */
+  padding: 0.9rem 1.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 0;
+  box-shadow: none;
   margin-bottom: 2rem;
-  border: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-
 .adventure-btn .arrow {
-  color: var(--color-orange);
+  color: inherit;
   font-size: 1rem;
   line-height: 1;
   position: relative;
-  display: inline-block; 
-  transform: translateY(0.1rem) rotate(-90deg); 
+  display: inline-block;
+  transform: translateY(0.1rem) rotate(-90deg);
 }
 
 .adventure-btn:hover,
 .adventure-btn:focus-visible {
-  transform: translateY(-4px); /* Slightly larger lift on hover */
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2); /* Deepens the shadow */
-  color: var(--color-orange-dark); 
+  background-color: var(--color-white);
+  color: var(--color-orange);
+  border-color: var(--color-white);
+  transform: none;
+  box-shadow: none;
 }
 
-/* Accessibility focus ring */
 .adventure-btn:focus-visible {
-  outline: 3px solid var(--color-pale-blue);
+  outline: 2px solid var(--color-white);
   outline-offset: 4px;
 }
 /*#endregion BACK TO TOP BUTTON */

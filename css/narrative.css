@@ -271,6 +271,7 @@
 /*#endregion SPEECH BUBBLES */
 
 /*#region ROUND BUTTONS & ARROWS */
+/*#region ROUND BUTTONS & ARROWS */
 .scene-button {
   position: absolute;
   width: 6cqw;     
@@ -282,9 +283,22 @@
   justify-content: center;
   text-decoration: none;
   z-index: 20;
-  box-shadow: 4px 4px 2px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18);
   overflow: hidden;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.scene-button:hover,
+.scene-button:focus-visible {
+  background-color: var(--color-pink-dark); 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+}
+
+.scene-button:focus-visible {
+  outline: 3px solid var(--color-pale-blue);
+  outline-offset: 3px;
 }
 .arrow {
   color: white;
@@ -294,11 +308,6 @@
   display: inline-block; 
 }
 
-.scene-button:hover,
-.scene-button:focus-visible {
-  background-color: var(--color-pink-dark); 
-  transform: scale(1.08);
-} 
 .page-home .button-research {
   top: 79.5%;        
   left: 31.5%;  
