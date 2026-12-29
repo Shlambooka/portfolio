@@ -60,6 +60,7 @@
 
 /* 1. MOBILE (Up to 850px) */
 @media (max-width: 850px) {
+  .page-home .portfolio        { margin-top: 5rem; }
   .page-research .portfolio    { margin-top: -10rem; }
   .page-library .portfolio     { margin-top: -9rem; }
   .page-design .portfolio      { margin-top: 0rem; }
@@ -70,6 +71,7 @@
 
 /* 2. MID-SIZE (Tablets / Small Laptops 851px to 1199px) */
 @media (min-width: 851px) and (max-width: 1199px) {
+  .page-home .portfolio        { margin-top: 6rem; }
   .page-research .portfolio    { margin-top: -12rem; }
   .page-library .portfolio     { margin-top: -4rem; }
   .page-design .portfolio      { margin-top: -8rem; }
@@ -80,6 +82,7 @@
 
 /* 3. STANDARD DESKTOP (1200px to 1599px) */
 @media (min-width: 1200px) and (max-width: 1599px) {
+  .page-home .portfolio        { margin-top: 0rem; }
   .page-research .portfolio    { margin-top: -19rem; }
   .page-library .portfolio     { margin-top: -6rem; }
   .page-design .portfolio      { margin-top: -12rem; }
@@ -90,6 +93,7 @@
 
 /* 4. LARGE MONITORS (1600px and up) */
 @media (min-width: 1600px) {
+  .page-home .portfolio        { margin-top: -2rem; }
   .page-research .portfolio    { margin-top: -25rem; }
   .page-library .portfolio     { margin-top: -12rem; }
   .page-design .portfolio      { margin-top: -16rem; }
@@ -255,5 +259,74 @@
   .portfolio .editorial-description {
     order: 5;
     font-size: 0.95rem;
+  }
+}
+
+
+/* =========================================
+   HOME PAGE — SKILLS HIGHLIGHT
+   Reuses .editorial-column; adds grid + theme
+   ========================================= */
+
+.skills-highlight {
+  --ed-divider: rgba(90, 114, 123, 0.25);
+  --ed-icon-filter: none;
+  --ed-number: var(--color-orange-light);
+  --ed-title: var(--color-navy);
+  --ed-label: var(--color-slate);
+  --ed-prose: var(--color-ink);
+  margin-bottom: 2rem;
+}
+
+/* 2 × 2 grid on desktop — generous gutters, balanced measure */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 4rem;
+  row-gap: 0;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Each cell becomes its own editorial row.
+   Override the base left-padding so icons sit in a tight rail
+   and prose keeps a comfortable measure inside the grid cell. */
+.skills-grid .editorial-column {
+  max-width: none;
+  padding: 2.5rem 0 2.5rem 9rem;
+}
+
+.skills-grid .editorial-icon {
+  width: 7rem;
+  height: 130px;
+  bottom: 2.5rem;
+}
+
+/* Remove the top hairline on the first two (top row) cells only */
+.skills-grid .editorial-column:nth-child(-n+2) {
+  border-top: none;
+}
+
+/* Mobile: single column, centered icon (matches your existing mobile editorial) */
+@media (max-width: 850px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid .editorial-column {
+    padding: 2rem 1.25rem;
+  }
+
+  .skills-grid .editorial-column + .editorial-column {
+    border-top: 1px solid var(--ed-divider);
+  }
+
+  .skills-grid .editorial-icon {
+    position: static;
+    width: 40cqw;
+    height: auto;
+    max-width: 180px;
+    align-self: center;
+    margin: 0 0 1.25rem 0;
   }
 }
